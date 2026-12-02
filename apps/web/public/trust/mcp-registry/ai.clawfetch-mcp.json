@@ -1,19 +1,19 @@
 {
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ai.clawfetch-mcp",
-  "artifactDigest": "sha256:550147964c245dbf66f8f505e88a7dca363c080f334d4d2c5102c716e25cc0df",
-  "pageDigest": "sha256:7c26884efa79433185895dd70c82810a824035ac6dcee3b75fbb5bf9f4a69a67",
+  "artifactDigest": "sha256:6d624aab508fe26c7033cebd64136982987ae4bd2819db27e403e31e98dd96c2",
+  "pageDigest": "sha256:5ff2a0935fc87626a6ecabecd2cd5ba9984da5d0f721d97b60d892958ce24e5d",
   "verdict": "SAFE",
   "verdictLabel": "No blockers observed",
-  "observedAt": "2026-11-02T01:27:20.000Z",
+  "observedAt": "2026-12-02T02:26:30.000Z",
   "completeness": "complete",
   "status": {
     "verdict": "SAFE",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:7c26884efa79433185895dd70c82810a824035ac6dcee3b75fbb5bf9f4a69a67",
-      "observedAt": "2026-11-02T01:27:20.000Z"
+      "pageDigest": "sha256:5ff2a0935fc87626a6ecabecd2cd5ba9984da5d0f721d97b60d892958ce24e5d",
+      "observedAt": "2026-12-02T02:26:30.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -21,14 +21,14 @@
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
   "reproduction": {
     "command": "npx calllint scan official-mcp-registry:ai.clawfetch/mcp",
-    "artifactDigest": "sha256:550147964c245dbf66f8f505e88a7dca363c080f334d4d2c5102c716e25cc0df",
+    "artifactDigest": "sha256:6d624aab508fe26c7033cebd64136982987ae4bd2819db27e403e31e98dd96c2",
     "note": "Re-running this scan reproduces the verdict observed at the pinned artifact digest. It is a point-in-time observation, not a guarantee of future behavior."
   },
   "scanHistory": [
     {
-      "observedAt": "2026-11-02T01:27:20.000Z",
-      "pageDigest": "sha256:7c26884efa79433185895dd70c82810a824035ac6dcee3b75fbb5bf9f4a69a67",
-      "artifactDigest": "sha256:550147964c245dbf66f8f505e88a7dca363c080f334d4d2c5102c716e25cc0df"
+      "observedAt": "2026-12-02T02:26:30.000Z",
+      "pageDigest": "sha256:5ff2a0935fc87626a6ecabecd2cd5ba9984da5d0f721d97b60d892958ce24e5d",
+      "artifactDigest": "sha256:6d624aab508fe26c7033cebd64136982987ae4bd2819db27e403e31e98dd96c2"
     }
   ],
   "preparation": {
@@ -38,16 +38,16 @@
       "sourceType": "mcp-config",
       "source": "official-mcp-registry:ai.clawfetch/mcp",
       "requestedRef": null,
-      "resolvedRef": "sha256:550147964c245dbf66f8f505e88a7dca363c080f334d4d2c5102c716e25cc0df",
-      "digest": "sha256:550147964c245dbf66f8f505e88a7dca363c080f334d4d2c5102c716e25cc0df",
-      "resolvedAt": "2026-11-02T01:27:20.000Z",
+      "resolvedRef": "sha256:6d624aab508fe26c7033cebd64136982987ae4bd2819db27e403e31e98dd96c2",
+      "digest": "sha256:6d624aab508fe26c7033cebd64136982987ae4bd2819db27e403e31e98dd96c2",
+      "resolvedAt": "2026-12-02T02:26:30.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
     "authority": {
       "schema": "calllint.authority.v0",
       "subject": {
-        "artifactDigest": "sha256:550147964c245dbf66f8f505e88a7dca363c080f334d4d2c5102c716e25cc0df"
+        "artifactDigest": "sha256:6d624aab508fe26c7033cebd64136982987ae4bd2819db27e403e31e98dd96c2"
       },
       "capabilities": [
         {
@@ -74,7 +74,7 @@
       },
       "unknowns": [],
       "completeness": "complete",
-      "digest": "sha256:8d0c5296d1fd40b49d56be0a34ad42032cb6848ff5be5f1d7ab230a8a88b1188"
+      "digest": "sha256:cb9dc206286a60ea0dd42647a375d8a9dd5c15231aaac066c1887d7e0294a329"
     },
     "decision": null,
     "plan": null,
@@ -83,7 +83,7 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 1 capability"
     ],
-    "preparedAt": "2026-11-02T01:27:20.000Z"
+    "preparedAt": "2026-12-02T02:26:30.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
@@ -105,7 +105,7 @@
           "name": "package",
           "kind": "mcp-servers",
           "source": "@clawfetch/mcp",
-          "version": "0.4.0",
+          "version": "0.4.2",
           "configPath": "official-mcp-registry:ai.clawfetch/mcp"
         },
         "verdict": "SAFE",
@@ -129,16 +129,16 @@
           "sandbox": "none"
         },
         "fingerprints": {
-          "configHash": "sha256:8e6b2f9a42b03b89b6f6b1fb4c09042e4b7b3955df6d603386da6364e0a2d74d",
-          "targetSpecHash": "sha256:3308ebad1a0227d7c377571ad473f575b3cf37ecc66f777f13ed2fde4a3783ac",
+          "configHash": "sha256:4f0b1ce9d155450ebc0e9d8216a84cccb59eb3350a918a4693eb78a924b4f11d",
+          "targetSpecHash": "sha256:55928364a7cf569486811ad6adad153144dfb6daf95d8d3f94d4ecdf44ca116d",
           "riskSurfaceHash": "sha256:69aae84c996fe93d537b08d906cb339866bd43f10876be403a0f4793915bef33",
-          "packageSpecHash": "sha256:6496a8c2ec1b8d1347f9357adebbac35683638f18947f408c5c53ed18a2c34b4"
+          "packageSpecHash": "sha256:0956c052202ac1f3aa8a45379ea49ca84a8251d82dc3db27387c1179241cf7ad"
         },
         "diagnostics": [],
-        "generatedAt": "2026-11-02T01:27:20.000Z"
+        "generatedAt": "2026-12-02T02:26:30.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-11-02T01:27:20.000Z"
+    "generatedAt": "2026-12-02T02:26:30.000Z"
   }
 }

@@ -1,20 +1,20 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:58dbe2fd769548c90880b04b146757a9ff58b6ac5d326a0985d5af1ff9ef2eb3",
-    "generatedAt": "2026-11-02T01:27:20.000Z",
+    "contractDigest": "sha256:665ab898a22d064b9d27e308367129c7f5c7281d80303fcbe33349b61019dfbe",
+    "generatedAt": "2026-12-02T02:26:30.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d"
+    "snapshotDigest": "sha256:cd60e575afceb9ae6b7bb70fdbdd64f26ce580d8fcaa393f888a43d52c1a645b"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.anyforge-anyforge",
     "canonicalSlug": "mcp-registry/ai.anyforge-anyforge",
     "packageType": "npm",
     "packageName": "@anyforge/mcp-server",
-    "version": "3.15.0",
-    "artifactDigest": "sha256:6d99750af8d5cfcaac0325d7e86ef43b7df86d1e8693c072ff72bfbf0691fe27",
-    "sourceLocator": "npm:@anyforge/mcp-server@3.15.0"
+    "version": "3.29.0",
+    "artifactDigest": "sha256:8a0a0cc0ab3dc63a72dd9dab6c1ffd539527e2fec2280f5c6d78d925baa10d55",
+    "sourceLocator": "npm:@anyforge/mcp-server@3.29.0"
   },
   "publicObservation": {
     "verdict": "REVIEW",
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "evidenceDigest": "sha256:0c2f404d94be0abb9127e73b1b9a082d4830c84bf9359472149c405d0748d5c3",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,8 +44,8 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "registrySnapshotDigest": "sha256:cd60e575afceb9ae6b7bb70fdbdd64f26ce580d8fcaa393f888a43d52c1a645b",
+    "evidenceDigest": "sha256:0c2f404d94be0abb9127e73b1b9a082d4830c84bf9359472149c405d0748d5c3",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
@@ -57,9 +57,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.anyforge-anyforge",
-      "expectedVersion": "3.15.0",
-      "expectedArtifactDigest": "sha256:6d99750af8d5cfcaac0325d7e86ef43b7df86d1e8693c072ff72bfbf0691fe27",
-      "expectedContractDigest": "sha256:58dbe2fd769548c90880b04b146757a9ff58b6ac5d326a0985d5af1ff9ef2eb3",
+      "expectedVersion": "3.29.0",
+      "expectedArtifactDigest": "sha256:8a0a0cc0ab3dc63a72dd9dab6c1ffd539527e2fec2280f5c6d78d925baa10d55",
+      "expectedContractDigest": "sha256:665ab898a22d064b9d27e308367129c7f5c7281d80303fcbe33349b61019dfbe",
       "host": null
     }
   },

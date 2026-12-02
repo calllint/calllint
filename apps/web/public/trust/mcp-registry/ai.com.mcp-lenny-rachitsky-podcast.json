@@ -2,18 +2,18 @@
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ai.com.mcp-lenny-rachitsky-podcast",
   "artifactDigest": "sha256:93b362af2edcf7752ad084d4795fec82afbdcea421d3348b135c812a94aee2e1",
-  "pageDigest": "sha256:5d9c0b787beaa3344c8ccc20fb5d66640cf0539e6e9e8f07b8f60219f8a4b21d",
-  "verdict": "REVIEW",
-  "verdictLabel": "Review required",
-  "observedAt": "2026-11-02T01:27:20.000Z",
+  "pageDigest": "sha256:83988ba0df3deead8b51dd3ed98b69e5a9893dd21eeb7696af4de4c4f5342327",
+  "verdict": "UNKNOWN",
+  "verdictLabel": "Insufficient evidence",
+  "observedAt": "2026-12-02T02:26:30.000Z",
   "completeness": "complete",
   "status": {
-    "verdict": "REVIEW",
+    "verdict": "UNKNOWN",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:5d9c0b787beaa3344c8ccc20fb5d66640cf0539e6e9e8f07b8f60219f8a4b21d",
-      "observedAt": "2026-11-02T01:27:20.000Z"
+      "pageDigest": "sha256:83988ba0df3deead8b51dd3ed98b69e5a9893dd21eeb7696af4de4c4f5342327",
+      "observedAt": "2026-12-02T02:26:30.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -26,8 +26,8 @@
   },
   "scanHistory": [
     {
-      "observedAt": "2026-11-02T01:27:20.000Z",
-      "pageDigest": "sha256:5d9c0b787beaa3344c8ccc20fb5d66640cf0539e6e9e8f07b8f60219f8a4b21d",
+      "observedAt": "2026-12-02T02:26:30.000Z",
+      "pageDigest": "sha256:83988ba0df3deead8b51dd3ed98b69e5a9893dd21eeb7696af4de4c4f5342327",
       "artifactDigest": "sha256:93b362af2edcf7752ad084d4795fec82afbdcea421d3348b135c812a94aee2e1"
     }
   ],
@@ -40,7 +40,7 @@
       "requestedRef": null,
       "resolvedRef": "sha256:93b362af2edcf7752ad084d4795fec82afbdcea421d3348b135c812a94aee2e1",
       "digest": "sha256:93b362af2edcf7752ad084d4795fec82afbdcea421d3348b135c812a94aee2e1",
-      "resolvedAt": "2026-11-02T01:27:20.000Z",
+      "resolvedAt": "2026-12-02T02:26:30.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
@@ -84,19 +84,19 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 1 capability, approvals required: external-network-access"
     ],
-    "preparedAt": "2026-11-02T01:27:20.000Z"
+    "preparedAt": "2026-12-02T02:26:30.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
     "reportKind": "config-summary",
     "configPath": "official-mcp-registry:ai.com.mcp/lenny-rachitsky-podcast",
-    "verdict": "REVIEW",
-    "publicVerdictLabel": "Review required",
+    "verdict": "UNKNOWN",
+    "publicVerdictLabel": "Insufficient evidence",
     "counts": {
       "SAFE": 0,
-      "REVIEW": 1,
+      "REVIEW": 0,
       "BLOCK": 0,
-      "UNKNOWN": 0
+      "UNKNOWN": 1
     },
     "reports": [
       {
@@ -108,8 +108,8 @@
           "source": "https://lenny-rachitsky.run.mcp.com.ai/mcp",
           "configPath": "official-mcp-registry:ai.com.mcp/lenny-rachitsky-podcast"
         },
-        "verdict": "REVIEW",
-        "publicVerdictLabel": "Review required",
+        "verdict": "UNKNOWN",
+        "publicVerdictLabel": "Insufficient evidence",
         "policyApplied": false,
         "riskClass": "S1",
         "symbols": [
@@ -117,10 +117,9 @@
         ],
         "confidence": "high",
         "reproducibility": {
-          "level": "LOW",
+          "level": "MEDIUM",
           "reasons": [
-            "Remote endpoint domain ownership not verified",
-            "Remote endpoint identity verified; tool surface not analyzed"
+            "Remote endpoint could not be verified"
           ]
         },
         "summary": "\"remote\" could not be verified (insufficient evidence). Risk: Network (S1 Read-only utility).",
@@ -213,17 +212,11 @@
           "targetSpecHash": "sha256:10aa033fe5541a150093e82b843d08c389769f1ff07d8457ac435d9019439c23",
           "riskSurfaceHash": "sha256:47e9d20255a346b95323c2cb9e092621521638b987bbcd036e68e4aee12dcaf3"
         },
-        "diagnostics": [
-          {
-            "level": "info",
-            "code": "evidence.remote-identity-verified",
-            "message": "Remote endpoint identity verified; tool surface not analyzed (evidence: https://lenny-rachitsky.run.mcp.com.ai/mcp)"
-          }
-        ],
-        "generatedAt": "2026-11-02T01:27:20.000Z"
+        "diagnostics": [],
+        "generatedAt": "2026-12-02T02:26:30.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-11-02T01:27:20.000Z"
+    "generatedAt": "2026-12-02T02:26:30.000Z"
   }
 }

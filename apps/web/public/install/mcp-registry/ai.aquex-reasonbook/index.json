@@ -1,27 +1,27 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:b36ff309dc04a505e95a54dba33feaa02a353035ae4033a152679c91e029b82c",
-    "generatedAt": "2026-11-02T01:27:20.000Z",
+    "contractDigest": "sha256:dc547f752560e9cc1651369884075f85a880e91a4c949be3adabe202dfb7efe9",
+    "generatedAt": "2026-12-02T02:26:30.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d"
+    "snapshotDigest": "sha256:cd60e575afceb9ae6b7bb70fdbdd64f26ce580d8fcaa393f888a43d52c1a645b"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.aquex-reasonbook",
     "canonicalSlug": "mcp-registry/ai.aquex-reasonbook",
     "packageType": "npm",
     "packageName": "@aquex/reasonbook",
-    "version": "4.10.0",
-    "artifactDigest": "sha256:031da28abd01cc0278fe4028ee1257ed00f472a78ad13f606ea3ff67c6aa80c2",
-    "sourceLocator": "npm:@aquex/reasonbook@4.10.0"
+    "version": "4.15.0",
+    "artifactDigest": "sha256:e67e200a37e8b9a324a6f3e194882ee2051eadeb5a8ea8bf86e013e0f607e30d",
+    "sourceLocator": "npm:@aquex/reasonbook@4.15.0"
   },
   "publicObservation": {
     "verdict": "SAFE",
     "publicLabel": "No blockers observed",
     "reasonCodes": [],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "evidenceDigest": "sha256:0c2f404d94be0abb9127e73b1b9a082d4830c84bf9359472149c405d0748d5c3",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -39,8 +39,8 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "registrySnapshotDigest": "sha256:cd60e575afceb9ae6b7bb70fdbdd64f26ce580d8fcaa393f888a43d52c1a645b",
+    "evidenceDigest": "sha256:0c2f404d94be0abb9127e73b1b9a082d4830c84bf9359472149c405d0748d5c3",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
@@ -52,9 +52,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.aquex-reasonbook",
-      "expectedVersion": "4.10.0",
-      "expectedArtifactDigest": "sha256:031da28abd01cc0278fe4028ee1257ed00f472a78ad13f606ea3ff67c6aa80c2",
-      "expectedContractDigest": "sha256:b36ff309dc04a505e95a54dba33feaa02a353035ae4033a152679c91e029b82c",
+      "expectedVersion": "4.15.0",
+      "expectedArtifactDigest": "sha256:e67e200a37e8b9a324a6f3e194882ee2051eadeb5a8ea8bf86e013e0f607e30d",
+      "expectedContractDigest": "sha256:dc547f752560e9cc1651369884075f85a880e91a4c949be3adabe202dfb7efe9",
       "host": null
     }
   },

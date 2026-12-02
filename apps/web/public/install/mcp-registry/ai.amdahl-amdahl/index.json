@@ -1,18 +1,18 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:b1ff4952ed18c6a3bef9e1e6a0c88b6a0330b03d75a5915d132097e0fa625aac",
-    "generatedAt": "2026-11-02T01:27:20.000Z",
+    "contractDigest": "sha256:3f8d952ae0366f476559cb26c43c0ad40646bebcb189a7e305f72d67730a3ec9",
+    "generatedAt": "2026-12-02T02:26:30.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d"
+    "snapshotDigest": "sha256:cd60e575afceb9ae6b7bb70fdbdd64f26ce580d8fcaa393f888a43d52c1a645b"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.amdahl-amdahl",
     "canonicalSlug": "mcp-registry/ai.amdahl-amdahl",
     "packageType": null,
     "packageName": null,
-    "version": "1.0.0",
+    "version": "2.0.0",
     "artifactDigest": "sha256:2ae174e86fef7b8cde5f4b10a28224767c3e46e50e91d9302e4a615bcc1054f3",
     "sourceLocator": "https://app.amdahl.ai/mcp"
   },
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "evidenceDigest": "sha256:0c2f404d94be0abb9127e73b1b9a082d4830c84bf9359472149c405d0748d5c3",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,12 +44,12 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "registrySnapshotDigest": "sha256:cd60e575afceb9ae6b7bb70fdbdd64f26ce580d8fcaa393f888a43d52c1a645b",
+    "evidenceDigest": "sha256:0c2f404d94be0abb9127e73b1b9a082d4830c84bf9359472149c405d0748d5c3",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
-    "description": "Sales drafts in the sender's voice, and answers from your own customer calls, notes and CRM deals.",
+    "description": "Outbound optimization: messages in the sender's voice, and answers from your calls and CRM deals.",
     "usedForSafetyDecision": false
   },
   "recommendedNextAction": {
@@ -57,9 +57,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.amdahl-amdahl",
-      "expectedVersion": "1.0.0",
+      "expectedVersion": "2.0.0",
       "expectedArtifactDigest": "sha256:2ae174e86fef7b8cde5f4b10a28224767c3e46e50e91d9302e4a615bcc1054f3",
-      "expectedContractDigest": "sha256:b1ff4952ed18c6a3bef9e1e6a0c88b6a0330b03d75a5915d132097e0fa625aac",
+      "expectedContractDigest": "sha256:3f8d952ae0366f476559cb26c43c0ad40646bebcb189a7e305f72d67730a3ec9",
       "host": null
     }
   },

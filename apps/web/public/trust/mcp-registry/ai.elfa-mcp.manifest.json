@@ -2,28 +2,30 @@
   "schema": "calllint.evidence-manifest.v1",
   "subject": {
     "canonicalName": "mcp-registry/ai.elfa-mcp",
-    "artifactDigest": "sha256:358a7eba33201013f18d05de1ce0892c4043bbc0730d68cb75c5f53d7826f68e"
+    "artifactDigest": "sha256:157e6d6bb66578f53fc504fb02cd4197550e40219aa2abbe86883823c1213af2"
   },
-  "verdict": "SAFE",
-  "verdictLabel": "No blockers observed",
+  "verdict": "REVIEW",
+  "verdictLabel": "Review required",
   "completeness": "complete",
   "evidenceLevel": "E2",
   "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page.",
   "status": {
-    "verdict": "SAFE",
+    "verdict": "REVIEW",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:2ced9115083784c6910e96cf8c088e02e255587f5303ca7dc02050ebf391f018",
-      "observedAt": "2026-11-02T01:27:20.000Z"
+      "pageDigest": "sha256:8b4dfb0b9c69c0cfe29be9edaa17f1498c6a71f75cefd852039391db8a4403cb",
+      "observedAt": "2026-12-02T02:26:30.000Z"
     },
     "evidenceLevel": "E2"
   },
   "authority": {
-    "digest": "sha256:6cd621136f2c463ba059e957783e3b911c5f77c2b45d41c255d84003151d284d",
+    "digest": "sha256:5dead50d7ca56bf099d3c05d1e67b21f37c3d17de246850c2b3d2e3fc3b24ddb",
     "completeness": "complete",
-    "capabilityCount": 1,
-    "approvalRequired": [],
+    "capabilityCount": 2,
+    "approvalRequired": [
+      "external-network-access"
+    ],
     "capabilities": [
       {
         "action": "execute",
@@ -31,18 +33,25 @@
         "mutability": "mutating",
         "reversibility": "irreversible",
         "approvalRequirement": "none"
+      },
+      {
+        "action": "connect",
+        "resource": "network",
+        "mutability": "mutating",
+        "reversibility": "irreversible",
+        "approvalRequirement": "review"
       }
     ]
   },
   "policyDigest": null,
   "reproducibility": {
-    "pageDigest": "sha256:2ced9115083784c6910e96cf8c088e02e255587f5303ca7dc02050ebf391f018",
-    "observedAt": "2026-11-02T01:27:20.000Z"
+    "pageDigest": "sha256:8b4dfb0b9c69c0cfe29be9edaa17f1498c6a71f75cefd852039391db8a4403cb",
+    "observedAt": "2026-12-02T02:26:30.000Z"
   },
   "engine": {
     "name": "calllint"
   },
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
-  "generatedAt": "2026-11-02T01:27:20.000Z",
+  "generatedAt": "2026-12-02T02:26:30.000Z",
   "signature": null
 }

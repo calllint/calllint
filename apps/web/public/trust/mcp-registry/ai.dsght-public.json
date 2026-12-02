@@ -1,19 +1,19 @@
 {
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ai.dsght-public",
-  "artifactDigest": "sha256:678f53cf5893a73c971828cdcfc8af7f63de78b66b2f1e5fc3d2e9fe2ecec88b",
-  "pageDigest": "sha256:ce0a677e08b60fbbacb88a57e407a3ae3a9f10a7f0dd81c95ba44f6421fe2b0d",
+  "artifactDigest": "sha256:e0c592bc3abbf1b785b445d9ebebd24b2cefc84b5df0c614142599ebb888e111",
+  "pageDigest": "sha256:e697cc525a1940a9ba072cf24a3b0d5638e94a15c3fc4fb112a74fbdfc47e325",
   "verdict": "REVIEW",
   "verdictLabel": "Review required",
-  "observedAt": "2026-11-02T01:27:20.000Z",
+  "observedAt": "2026-12-02T02:26:30.000Z",
   "completeness": "complete",
   "status": {
     "verdict": "REVIEW",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:ce0a677e08b60fbbacb88a57e407a3ae3a9f10a7f0dd81c95ba44f6421fe2b0d",
-      "observedAt": "2026-11-02T01:27:20.000Z"
+      "pageDigest": "sha256:e697cc525a1940a9ba072cf24a3b0d5638e94a15c3fc4fb112a74fbdfc47e325",
+      "observedAt": "2026-12-02T02:26:30.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -21,14 +21,14 @@
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
   "reproduction": {
     "command": "npx calllint scan official-mcp-registry:ai.dsght/public",
-    "artifactDigest": "sha256:678f53cf5893a73c971828cdcfc8af7f63de78b66b2f1e5fc3d2e9fe2ecec88b",
+    "artifactDigest": "sha256:e0c592bc3abbf1b785b445d9ebebd24b2cefc84b5df0c614142599ebb888e111",
     "note": "Re-running this scan reproduces the verdict observed at the pinned artifact digest. It is a point-in-time observation, not a guarantee of future behavior."
   },
   "scanHistory": [
     {
-      "observedAt": "2026-11-02T01:27:20.000Z",
-      "pageDigest": "sha256:ce0a677e08b60fbbacb88a57e407a3ae3a9f10a7f0dd81c95ba44f6421fe2b0d",
-      "artifactDigest": "sha256:678f53cf5893a73c971828cdcfc8af7f63de78b66b2f1e5fc3d2e9fe2ecec88b"
+      "observedAt": "2026-12-02T02:26:30.000Z",
+      "pageDigest": "sha256:e697cc525a1940a9ba072cf24a3b0d5638e94a15c3fc4fb112a74fbdfc47e325",
+      "artifactDigest": "sha256:e0c592bc3abbf1b785b445d9ebebd24b2cefc84b5df0c614142599ebb888e111"
     }
   ],
   "preparation": {
@@ -38,23 +38,23 @@
       "sourceType": "mcp-config",
       "source": "official-mcp-registry:ai.dsght/public",
       "requestedRef": null,
-      "resolvedRef": "sha256:678f53cf5893a73c971828cdcfc8af7f63de78b66b2f1e5fc3d2e9fe2ecec88b",
-      "digest": "sha256:678f53cf5893a73c971828cdcfc8af7f63de78b66b2f1e5fc3d2e9fe2ecec88b",
-      "resolvedAt": "2026-11-02T01:27:20.000Z",
+      "resolvedRef": "sha256:e0c592bc3abbf1b785b445d9ebebd24b2cefc84b5df0c614142599ebb888e111",
+      "digest": "sha256:e0c592bc3abbf1b785b445d9ebebd24b2cefc84b5df0c614142599ebb888e111",
+      "resolvedAt": "2026-12-02T02:26:30.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
     "authority": {
       "schema": "calllint.authority.v0",
       "subject": {
-        "artifactDigest": "sha256:678f53cf5893a73c971828cdcfc8af7f63de78b66b2f1e5fc3d2e9fe2ecec88b"
+        "artifactDigest": "sha256:e0c592bc3abbf1b785b445d9ebebd24b2cefc84b5df0c614142599ebb888e111"
       },
       "capabilities": [
         {
           "action": "connect",
           "resource": "network",
-          "scope": "www.dsght.ai",
-          "destination": "www.dsght.ai",
+          "scope": "dsght.ai",
+          "destination": "dsght.ai",
           "mutability": "mutating",
           "reversibility": "irreversible",
           "monetaryLimit": null,
@@ -75,7 +75,7 @@
       },
       "unknowns": [],
       "completeness": "complete",
-      "digest": "sha256:7bb5b66bfccabdcf74c2736fed40793f7c959eeb39e38759dea66f740dd4b0b8"
+      "digest": "sha256:8dc1925107e84e3f184323bc41163792bdc9e58ea1c575b6a47134b6034ea215"
     },
     "decision": null,
     "plan": null,
@@ -84,7 +84,7 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 1 capability, approvals required: external-network-access"
     ],
-    "preparedAt": "2026-11-02T01:27:20.000Z"
+    "preparedAt": "2026-12-02T02:26:30.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
@@ -105,7 +105,7 @@
         "target": {
           "name": "remote",
           "kind": "mcp-servers",
-          "source": "https://www.dsght.ai/mcp",
+          "source": "https://dsght.ai/mcp",
           "configPath": "official-mcp-registry:ai.dsght/public"
         },
         "verdict": "REVIEW",
@@ -140,7 +140,7 @@
                 "type": "runtime-binding",
                 "path": "official-mcp-registry:ai.dsght/public",
                 "key": "url",
-                "value": "https://www.dsght.ai/mcp",
+                "value": "https://dsght.ai/mcp",
                 "line": 5,
                 "column": 7
               }
@@ -167,7 +167,7 @@
                 "type": "runtime-binding",
                 "path": "official-mcp-registry:ai.dsght/public",
                 "key": "url",
-                "value": "https://www.dsght.ai/mcp",
+                "value": "https://dsght.ai/mcp",
                 "line": 5,
                 "column": 7
               }
@@ -193,7 +193,7 @@
                 "type": "runtime-binding",
                 "path": "official-mcp-registry:ai.dsght/public",
                 "key": "url",
-                "value": "https://www.dsght.ai/mcp",
+                "value": "https://dsght.ai/mcp",
                 "line": 5,
                 "column": 7
               }
@@ -209,21 +209,21 @@
           "sandbox": "required"
         },
         "fingerprints": {
-          "configHash": "sha256:1fbb24dd311487026def5c01316ac01f422015e1fcf1ef5cbe0b54743db2d4da",
-          "targetSpecHash": "sha256:e0be9c536733c7a3b4a71349e6df45afd748b69ceffb4280b1205c78f3448113",
+          "configHash": "sha256:cd838407d92affefc93fdc63671251dc8a203486ed6a889730f8f23d0c205679",
+          "targetSpecHash": "sha256:cde2e65c4c53352932c202ff8832a5422e9d29b798a574d4689a10d50b834ad8",
           "riskSurfaceHash": "sha256:47e9d20255a346b95323c2cb9e092621521638b987bbcd036e68e4aee12dcaf3"
         },
         "diagnostics": [
           {
             "level": "info",
             "code": "evidence.remote-identity-verified",
-            "message": "Remote endpoint identity verified; tool surface not analyzed (evidence: https://www.dsght.ai/mcp)"
+            "message": "Remote endpoint identity verified; tool surface not analyzed (evidence: https://dsght.ai/mcp)"
           }
         ],
-        "generatedAt": "2026-11-02T01:27:20.000Z"
+        "generatedAt": "2026-12-02T02:26:30.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-11-02T01:27:20.000Z"
+    "generatedAt": "2026-12-02T02:26:30.000Z"
   }
 }

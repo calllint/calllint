@@ -1,27 +1,27 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:94d433b421c3d917ef7be104d431d577be9542c6d5f233bd89a52940bc2644fe",
-    "generatedAt": "2026-11-02T01:27:20.000Z",
+    "contractDigest": "sha256:5f1ed76df9bf652657428b28c52b20df9afb1ea9e96a7055ced42724f1f6bf9e",
+    "generatedAt": "2026-12-02T02:26:30.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d"
+    "snapshotDigest": "sha256:cd60e575afceb9ae6b7bb70fdbdd64f26ce580d8fcaa393f888a43d52c1a645b"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.clawfetch-mcp",
     "canonicalSlug": "mcp-registry/ai.clawfetch-mcp",
     "packageType": "npm",
     "packageName": "@clawfetch/mcp",
-    "version": "0.4.0",
-    "artifactDigest": "sha256:550147964c245dbf66f8f505e88a7dca363c080f334d4d2c5102c716e25cc0df",
-    "sourceLocator": "npm:@clawfetch/mcp@0.4.0"
+    "version": "0.4.2",
+    "artifactDigest": "sha256:6d624aab508fe26c7033cebd64136982987ae4bd2819db27e403e31e98dd96c2",
+    "sourceLocator": "npm:@clawfetch/mcp@0.4.2"
   },
   "publicObservation": {
     "verdict": "SAFE",
     "publicLabel": "No blockers observed",
     "reasonCodes": [],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "evidenceDigest": "sha256:0c2f404d94be0abb9127e73b1b9a082d4830c84bf9359472149c405d0748d5c3",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -39,8 +39,8 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "registrySnapshotDigest": "sha256:cd60e575afceb9ae6b7bb70fdbdd64f26ce580d8fcaa393f888a43d52c1a645b",
+    "evidenceDigest": "sha256:0c2f404d94be0abb9127e73b1b9a082d4830c84bf9359472149c405d0748d5c3",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
@@ -52,9 +52,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.clawfetch-mcp",
-      "expectedVersion": "0.4.0",
-      "expectedArtifactDigest": "sha256:550147964c245dbf66f8f505e88a7dca363c080f334d4d2c5102c716e25cc0df",
-      "expectedContractDigest": "sha256:94d433b421c3d917ef7be104d431d577be9542c6d5f233bd89a52940bc2644fe",
+      "expectedVersion": "0.4.2",
+      "expectedArtifactDigest": "sha256:6d624aab508fe26c7033cebd64136982987ae4bd2819db27e403e31e98dd96c2",
+      "expectedContractDigest": "sha256:5f1ed76df9bf652657428b28c52b20df9afb1ea9e96a7055ced42724f1f6bf9e",
       "host": null
     }
   },

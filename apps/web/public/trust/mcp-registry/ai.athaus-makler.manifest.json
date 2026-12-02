@@ -4,18 +4,18 @@
     "canonicalName": "mcp-registry/ai.athaus-makler",
     "artifactDigest": "sha256:89fc5237c61aead6023e271fc7f521725be3d549e0a3de30ab6f19dac10fce32"
   },
-  "verdict": "REVIEW",
-  "verdictLabel": "Review required",
+  "verdict": "UNKNOWN",
+  "verdictLabel": "Insufficient evidence",
   "completeness": "complete",
   "evidenceLevel": "E2",
   "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page.",
   "status": {
-    "verdict": "REVIEW",
+    "verdict": "UNKNOWN",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:215deb660835c3b1fa5b6339dc2cc38b84f28fe07f5997845e8fef8e4bc82d49",
-      "observedAt": "2026-11-02T01:27:20.000Z"
+      "pageDigest": "sha256:766bb3bce31ecdc08a22026f858f1dcc2c3f58fcabc38ca410c54f2d2977a909",
+      "observedAt": "2026-12-02T02:26:30.000Z"
     },
     "evidenceLevel": "E2"
   },
@@ -38,13 +38,13 @@
   },
   "policyDigest": null,
   "reproducibility": {
-    "pageDigest": "sha256:215deb660835c3b1fa5b6339dc2cc38b84f28fe07f5997845e8fef8e4bc82d49",
-    "observedAt": "2026-11-02T01:27:20.000Z"
+    "pageDigest": "sha256:766bb3bce31ecdc08a22026f858f1dcc2c3f58fcabc38ca410c54f2d2977a909",
+    "observedAt": "2026-12-02T02:26:30.000Z"
   },
   "engine": {
     "name": "calllint"
   },
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
-  "generatedAt": "2026-11-02T01:27:20.000Z",
+  "generatedAt": "2026-12-02T02:26:30.000Z",
   "signature": null
 }

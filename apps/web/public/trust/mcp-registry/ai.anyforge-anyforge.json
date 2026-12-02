@@ -1,19 +1,19 @@
 {
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ai.anyforge-anyforge",
-  "artifactDigest": "sha256:6d99750af8d5cfcaac0325d7e86ef43b7df86d1e8693c072ff72bfbf0691fe27",
-  "pageDigest": "sha256:5bc4a4860f94f3233d18a2700c3e0408ce7922ab8f52991f5c9936987874ef0b",
+  "artifactDigest": "sha256:8a0a0cc0ab3dc63a72dd9dab6c1ffd539527e2fec2280f5c6d78d925baa10d55",
+  "pageDigest": "sha256:e97b431e759b9e9374d5bc9d3c0f72c440d6fb576a4db389c3476909ec387289",
   "verdict": "REVIEW",
   "verdictLabel": "Review required",
-  "observedAt": "2026-11-02T01:27:20.000Z",
+  "observedAt": "2026-12-02T02:26:30.000Z",
   "completeness": "complete",
   "status": {
     "verdict": "REVIEW",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:5bc4a4860f94f3233d18a2700c3e0408ce7922ab8f52991f5c9936987874ef0b",
-      "observedAt": "2026-11-02T01:27:20.000Z"
+      "pageDigest": "sha256:e97b431e759b9e9374d5bc9d3c0f72c440d6fb576a4db389c3476909ec387289",
+      "observedAt": "2026-12-02T02:26:30.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -21,14 +21,14 @@
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
   "reproduction": {
     "command": "npx calllint scan official-mcp-registry:ai.anyforge/anyforge",
-    "artifactDigest": "sha256:6d99750af8d5cfcaac0325d7e86ef43b7df86d1e8693c072ff72bfbf0691fe27",
+    "artifactDigest": "sha256:8a0a0cc0ab3dc63a72dd9dab6c1ffd539527e2fec2280f5c6d78d925baa10d55",
     "note": "Re-running this scan reproduces the verdict observed at the pinned artifact digest. It is a point-in-time observation, not a guarantee of future behavior."
   },
   "scanHistory": [
     {
-      "observedAt": "2026-11-02T01:27:20.000Z",
-      "pageDigest": "sha256:5bc4a4860f94f3233d18a2700c3e0408ce7922ab8f52991f5c9936987874ef0b",
-      "artifactDigest": "sha256:6d99750af8d5cfcaac0325d7e86ef43b7df86d1e8693c072ff72bfbf0691fe27"
+      "observedAt": "2026-12-02T02:26:30.000Z",
+      "pageDigest": "sha256:e97b431e759b9e9374d5bc9d3c0f72c440d6fb576a4db389c3476909ec387289",
+      "artifactDigest": "sha256:8a0a0cc0ab3dc63a72dd9dab6c1ffd539527e2fec2280f5c6d78d925baa10d55"
     }
   ],
   "preparation": {
@@ -38,16 +38,16 @@
       "sourceType": "mcp-config",
       "source": "official-mcp-registry:ai.anyforge/anyforge",
       "requestedRef": null,
-      "resolvedRef": "sha256:6d99750af8d5cfcaac0325d7e86ef43b7df86d1e8693c072ff72bfbf0691fe27",
-      "digest": "sha256:6d99750af8d5cfcaac0325d7e86ef43b7df86d1e8693c072ff72bfbf0691fe27",
-      "resolvedAt": "2026-11-02T01:27:20.000Z",
+      "resolvedRef": "sha256:8a0a0cc0ab3dc63a72dd9dab6c1ffd539527e2fec2280f5c6d78d925baa10d55",
+      "digest": "sha256:8a0a0cc0ab3dc63a72dd9dab6c1ffd539527e2fec2280f5c6d78d925baa10d55",
+      "resolvedAt": "2026-12-02T02:26:30.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
     "authority": {
       "schema": "calllint.authority.v0",
       "subject": {
-        "artifactDigest": "sha256:6d99750af8d5cfcaac0325d7e86ef43b7df86d1e8693c072ff72bfbf0691fe27"
+        "artifactDigest": "sha256:8a0a0cc0ab3dc63a72dd9dab6c1ffd539527e2fec2280f5c6d78d925baa10d55"
       },
       "capabilities": [
         {
@@ -89,7 +89,7 @@
       },
       "unknowns": [],
       "completeness": "complete",
-      "digest": "sha256:e51c3b2fe94a9f92b9d94368c946db6f5b7e634ff18c1ca54a8aa8d6c89471bb"
+      "digest": "sha256:b251e619d2e4211b6dc8f68bfaee0f06ec2c6b7f16454028639db8352ce3797f"
     },
     "decision": null,
     "plan": null,
@@ -98,7 +98,7 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 2 capabilities, approvals required: external-network-access"
     ],
-    "preparedAt": "2026-11-02T01:27:20.000Z"
+    "preparedAt": "2026-12-02T02:26:30.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
@@ -120,7 +120,7 @@
           "name": "package",
           "kind": "mcp-servers",
           "source": "@anyforge/mcp-server",
-          "version": "3.15.0",
+          "version": "3.29.0",
           "configPath": "official-mcp-registry:ai.anyforge/anyforge"
         },
         "verdict": "SAFE",
@@ -144,13 +144,13 @@
           "sandbox": "none"
         },
         "fingerprints": {
-          "configHash": "sha256:fe2a0a25b7258ea0ed73b67522fd17a17977d0df34416f02037dbfdaf3a34cb6",
-          "targetSpecHash": "sha256:774d507084145460b125b3d57e04bd657faf75b491930c4757d08b3375bb9f1a",
+          "configHash": "sha256:cc148757a60a1f84bb4d4cb1e66e7a920ab19b47b7dad670696fb604f8139cdc",
+          "targetSpecHash": "sha256:78444af6ffcf26795962d471020de1d03b9e60e2eb2590677e5e98cee11d0f72",
           "riskSurfaceHash": "sha256:69aae84c996fe93d537b08d906cb339866bd43f10876be403a0f4793915bef33",
-          "packageSpecHash": "sha256:4d5dae3ec93ad2ca515b286f79beb007793cbe8860f222ca5554ca457b8f6ea7"
+          "packageSpecHash": "sha256:2e9d1a77d6645dd234d805eb81fbfb72509d970d4c2989ad41b6e9160614996f"
         },
         "diagnostics": [],
-        "generatedAt": "2026-11-02T01:27:20.000Z"
+        "generatedAt": "2026-12-02T02:26:30.000Z"
       },
       {
         "schemaVersion": "calllint.report.v0",
@@ -273,10 +273,10 @@
             "message": "Remote endpoint identity verified; tool surface not analyzed (evidence: https://crew.anyforge.ai/api/mcp)"
           }
         ],
-        "generatedAt": "2026-11-02T01:27:20.000Z"
+        "generatedAt": "2026-12-02T02:26:30.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-11-02T01:27:20.000Z"
+    "generatedAt": "2026-12-02T02:26:30.000Z"
   }
 }
