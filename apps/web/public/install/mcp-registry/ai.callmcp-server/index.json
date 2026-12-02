@@ -1,31 +1,37 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:f82c616971503df8ec392010cd0b9fa30fa1696214faac68b266184155f56254",
-    "generatedAt": "2026-11-02T01:27:20.000Z",
+    "contractDigest": "sha256:8eb988adea3ec977906e97e06201d7ccc535fff14dafbe0e96fc47b7d2ea3c92",
+    "generatedAt": "2026-12-02T02:26:30.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d"
+    "snapshotDigest": "sha256:cd60e575afceb9ae6b7bb70fdbdd64f26ce580d8fcaa393f888a43d52c1a645b"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.callmcp-server",
     "canonicalSlug": "mcp-registry/ai.callmcp-server",
     "packageType": "npm",
     "packageName": "@callmcp/server",
-    "version": "0.1.2",
-    "artifactDigest": "sha256:503628fdfb09400549bd705198c687a10c2aaf0153014fb58291556e7c4f58de",
-    "sourceLocator": "npm:@callmcp/server@0.1.2"
+    "version": "0.1.5",
+    "artifactDigest": "sha256:81bd2257ee9ccbc7195ae9088301dbb51af16cd72d27d6271a70fa8c168ba033",
+    "sourceLocator": "npm:@callmcp/server@0.1.5"
   },
   "publicObservation": {
-    "verdict": "SAFE",
-    "publicLabel": "No blockers observed",
-    "reasonCodes": [],
+    "verdict": "REVIEW",
+    "publicLabel": "Review required",
+    "reasonCodes": [
+      "UNKNOWN_REMOTE"
+    ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "evidenceDigest": "sha256:0c2f404d94be0abb9127e73b1b9a082d4830c84bf9359472149c405d0748d5c3",
     "completeness": "complete"
   },
   "authorityDelta": {
-    "adds": [],
+    "adds": [
+      {
+        "authority": "network_egress"
+      }
+    ],
     "notObserved": [
       "financial_action",
       "secret_access",
@@ -34,17 +40,16 @@
       "external_mutation",
       "messaging_send",
       "oauth_scope",
-      "gateway_runtime",
-      "network_egress"
+      "gateway_runtime"
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "registrySnapshotDigest": "sha256:cd60e575afceb9ae6b7bb70fdbdd64f26ce580d8fcaa393f888a43d52c1a645b",
+    "evidenceDigest": "sha256:0c2f404d94be0abb9127e73b1b9a082d4830c84bf9359472149c405d0748d5c3",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
-    "description": "One MCP tool contract for telephony — any call provider, hosted, local, or BYOK.",
+    "description": "Phone call MCP server: AI agents place and answer real calls, text, email and WhatsApp via KaiCalls.",
     "usedForSafetyDecision": false
   },
   "recommendedNextAction": {
@@ -52,9 +57,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.callmcp-server",
-      "expectedVersion": "0.1.2",
-      "expectedArtifactDigest": "sha256:503628fdfb09400549bd705198c687a10c2aaf0153014fb58291556e7c4f58de",
-      "expectedContractDigest": "sha256:f82c616971503df8ec392010cd0b9fa30fa1696214faac68b266184155f56254",
+      "expectedVersion": "0.1.5",
+      "expectedArtifactDigest": "sha256:81bd2257ee9ccbc7195ae9088301dbb51af16cd72d27d6271a70fa8c168ba033",
+      "expectedContractDigest": "sha256:8eb988adea3ec977906e97e06201d7ccc535fff14dafbe0e96fc47b7d2ea3c92",
       "host": null
     }
   },

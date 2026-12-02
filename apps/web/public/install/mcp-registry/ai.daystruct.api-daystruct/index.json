@@ -1,18 +1,18 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:e077c5e1deaf494dd885dcacffbea5d0f37495f95d2816b86ce0fcceaf728c10",
-    "generatedAt": "2026-11-02T01:27:20.000Z",
+    "contractDigest": "sha256:35e255dd1a08e6381a6e1948ccb1342fe250279eb07ea14c380f656746fcb3c0",
+    "generatedAt": "2026-12-02T02:26:30.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d"
+    "snapshotDigest": "sha256:cd60e575afceb9ae6b7bb70fdbdd64f26ce580d8fcaa393f888a43d52c1a645b"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.daystruct.api-daystruct",
     "canonicalSlug": "mcp-registry/ai.daystruct.api-daystruct",
     "packageType": null,
     "packageName": null,
-    "version": "1.2.0",
+    "version": "1.3.0",
     "artifactDigest": "sha256:761560a611c21b1de82d834ccc3b10df09e0724653a7cb3eba3adbaaa82698a2",
     "sourceLocator": "https://api.daystruct.ai/mcp"
   },
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "evidenceDigest": "sha256:0c2f404d94be0abb9127e73b1b9a082d4830c84bf9359472149c405d0748d5c3",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,12 +44,12 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "registrySnapshotDigest": "sha256:cd60e575afceb9ae6b7bb70fdbdd64f26ce580d8fcaa393f888a43d52c1a645b",
+    "evidenceDigest": "sha256:0c2f404d94be0abb9127e73b1b9a082d4830c84bf9359472149c405d0748d5c3",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
-    "description": "Find source-package workflows, inspect live prices and evidence, and connect with a scoped key.",
+    "description": "Discover reusable source, data and memory capabilities; inspect release evidence and compatibility.",
     "usedForSafetyDecision": false
   },
   "recommendedNextAction": {
@@ -57,9 +57,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.daystruct.api-daystruct",
-      "expectedVersion": "1.2.0",
+      "expectedVersion": "1.3.0",
       "expectedArtifactDigest": "sha256:761560a611c21b1de82d834ccc3b10df09e0724653a7cb3eba3adbaaa82698a2",
-      "expectedContractDigest": "sha256:e077c5e1deaf494dd885dcacffbea5d0f37495f95d2816b86ce0fcceaf728c10",
+      "expectedContractDigest": "sha256:35e255dd1a08e6381a6e1948ccb1342fe250279eb07ea14c380f656746fcb3c0",
       "host": null
     }
   },

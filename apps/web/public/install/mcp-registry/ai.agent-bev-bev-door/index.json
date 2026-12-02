@@ -1,20 +1,20 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:1302892543ffa7b08bac0c6e43e2a2d91213a72cef3db3bcd98d8a6a663228f1",
-    "generatedAt": "2026-11-02T01:27:20.000Z",
+    "contractDigest": "sha256:860db4a44ae09cf84274dbeda84088f1d50c51ed4e1fc8716ce2ce5d63c8c108",
+    "generatedAt": "2026-12-02T02:26:30.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d"
+    "snapshotDigest": "sha256:cd60e575afceb9ae6b7bb70fdbdd64f26ce580d8fcaa393f888a43d52c1a645b"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.agent-bev-bev-door",
     "canonicalSlug": "mcp-registry/ai.agent-bev-bev-door",
     "packageType": "npm",
     "packageName": "@agent-bev/mcp-server",
-    "version": "0.2.5",
-    "artifactDigest": "sha256:2b890099961512884b0f6156faca8e255c26561769ad39c1a766295cf7e91ea0",
-    "sourceLocator": "npm:@agent-bev/mcp-server@0.2.5"
+    "version": "0.2.6",
+    "artifactDigest": "sha256:952e6ede40696ba488c829f2bdbe772ba091c40caaa40ee58036e25449fcc197",
+    "sourceLocator": "npm:@agent-bev/mcp-server@0.2.6"
   },
   "publicObservation": {
     "verdict": "REVIEW",
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "evidenceDigest": "sha256:0c2f404d94be0abb9127e73b1b9a082d4830c84bf9359472149c405d0748d5c3",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,8 +44,8 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "registrySnapshotDigest": "sha256:cd60e575afceb9ae6b7bb70fdbdd64f26ce580d8fcaa393f888a43d52c1a645b",
+    "evidenceDigest": "sha256:0c2f404d94be0abb9127e73b1b9a082d4830c84bf9359472149c405d0748d5c3",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
@@ -57,9 +57,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.agent-bev-bev-door",
-      "expectedVersion": "0.2.5",
-      "expectedArtifactDigest": "sha256:2b890099961512884b0f6156faca8e255c26561769ad39c1a766295cf7e91ea0",
-      "expectedContractDigest": "sha256:1302892543ffa7b08bac0c6e43e2a2d91213a72cef3db3bcd98d8a6a663228f1",
+      "expectedVersion": "0.2.6",
+      "expectedArtifactDigest": "sha256:952e6ede40696ba488c829f2bdbe772ba091c40caaa40ee58036e25449fcc197",
+      "expectedContractDigest": "sha256:860db4a44ae09cf84274dbeda84088f1d50c51ed4e1fc8716ce2ce5d63c8c108",
       "host": null
     }
   },

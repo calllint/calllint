@@ -2,7 +2,7 @@
   "schema": "calllint.evidence-manifest.v1",
   "subject": {
     "canonicalName": "mcp-registry/ai.ankimcp-anki-mcp-server",
-    "artifactDigest": "sha256:ad7667d74b8350697b39b36ea08d19a111f731aad1d9dcacaa34af7037dd4c35"
+    "artifactDigest": "sha256:e8de708c24f3f3dff18a81a964a1b1eb37219341741628e5a15f8e69ccc828b1"
   },
   "verdict": "SAFE",
   "verdictLabel": "No blockers observed",
@@ -14,13 +14,13 @@
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:a3cd201abd8ab8db30ba31d4bca478b63d53b83c14717674ee21623d2e1eedc9",
-      "observedAt": "2026-11-02T01:27:20.000Z"
+      "pageDigest": "sha256:ba213026a46f229c4f4c4c6402a16bad815ccd9b68ccf5f43b23e4c9c5653d7d",
+      "observedAt": "2026-12-02T02:26:30.000Z"
     },
     "evidenceLevel": "E2"
   },
   "authority": {
-    "digest": "sha256:ab6c2aca445dfaf99277dbd74dfaa83d0f53ba9d79d8ddfe7dce9a6acf8bf6de",
+    "digest": "sha256:e04dbd06b8529b598059b890873850dfac794738bdd6432910bbb08a2e679e78",
     "completeness": "complete",
     "capabilityCount": 1,
     "approvalRequired": [],
@@ -36,13 +36,13 @@
   },
   "policyDigest": null,
   "reproducibility": {
-    "pageDigest": "sha256:a3cd201abd8ab8db30ba31d4bca478b63d53b83c14717674ee21623d2e1eedc9",
-    "observedAt": "2026-11-02T01:27:20.000Z"
+    "pageDigest": "sha256:ba213026a46f229c4f4c4c6402a16bad815ccd9b68ccf5f43b23e4c9c5653d7d",
+    "observedAt": "2026-12-02T02:26:30.000Z"
   },
   "engine": {
     "name": "calllint"
   },
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
-  "generatedAt": "2026-11-02T01:27:20.000Z",
+  "generatedAt": "2026-12-02T02:26:30.000Z",
   "signature": null
 }

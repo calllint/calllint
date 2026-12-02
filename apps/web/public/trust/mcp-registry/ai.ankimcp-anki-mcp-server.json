@@ -1,19 +1,19 @@
 {
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ai.ankimcp-anki-mcp-server",
-  "artifactDigest": "sha256:ad7667d74b8350697b39b36ea08d19a111f731aad1d9dcacaa34af7037dd4c35",
-  "pageDigest": "sha256:a3cd201abd8ab8db30ba31d4bca478b63d53b83c14717674ee21623d2e1eedc9",
+  "artifactDigest": "sha256:e8de708c24f3f3dff18a81a964a1b1eb37219341741628e5a15f8e69ccc828b1",
+  "pageDigest": "sha256:ba213026a46f229c4f4c4c6402a16bad815ccd9b68ccf5f43b23e4c9c5653d7d",
   "verdict": "SAFE",
   "verdictLabel": "No blockers observed",
-  "observedAt": "2026-11-02T01:27:20.000Z",
+  "observedAt": "2026-12-02T02:26:30.000Z",
   "completeness": "complete",
   "status": {
     "verdict": "SAFE",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:a3cd201abd8ab8db30ba31d4bca478b63d53b83c14717674ee21623d2e1eedc9",
-      "observedAt": "2026-11-02T01:27:20.000Z"
+      "pageDigest": "sha256:ba213026a46f229c4f4c4c6402a16bad815ccd9b68ccf5f43b23e4c9c5653d7d",
+      "observedAt": "2026-12-02T02:26:30.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -21,14 +21,14 @@
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
   "reproduction": {
     "command": "npx calllint scan official-mcp-registry:ai.ankimcp/anki-mcp-server",
-    "artifactDigest": "sha256:ad7667d74b8350697b39b36ea08d19a111f731aad1d9dcacaa34af7037dd4c35",
+    "artifactDigest": "sha256:e8de708c24f3f3dff18a81a964a1b1eb37219341741628e5a15f8e69ccc828b1",
     "note": "Re-running this scan reproduces the verdict observed at the pinned artifact digest. It is a point-in-time observation, not a guarantee of future behavior."
   },
   "scanHistory": [
     {
-      "observedAt": "2026-11-02T01:27:20.000Z",
-      "pageDigest": "sha256:a3cd201abd8ab8db30ba31d4bca478b63d53b83c14717674ee21623d2e1eedc9",
-      "artifactDigest": "sha256:ad7667d74b8350697b39b36ea08d19a111f731aad1d9dcacaa34af7037dd4c35"
+      "observedAt": "2026-12-02T02:26:30.000Z",
+      "pageDigest": "sha256:ba213026a46f229c4f4c4c6402a16bad815ccd9b68ccf5f43b23e4c9c5653d7d",
+      "artifactDigest": "sha256:e8de708c24f3f3dff18a81a964a1b1eb37219341741628e5a15f8e69ccc828b1"
     }
   ],
   "preparation": {
@@ -38,16 +38,16 @@
       "sourceType": "mcp-config",
       "source": "official-mcp-registry:ai.ankimcp/anki-mcp-server",
       "requestedRef": null,
-      "resolvedRef": "sha256:ad7667d74b8350697b39b36ea08d19a111f731aad1d9dcacaa34af7037dd4c35",
-      "digest": "sha256:ad7667d74b8350697b39b36ea08d19a111f731aad1d9dcacaa34af7037dd4c35",
-      "resolvedAt": "2026-11-02T01:27:20.000Z",
+      "resolvedRef": "sha256:e8de708c24f3f3dff18a81a964a1b1eb37219341741628e5a15f8e69ccc828b1",
+      "digest": "sha256:e8de708c24f3f3dff18a81a964a1b1eb37219341741628e5a15f8e69ccc828b1",
+      "resolvedAt": "2026-12-02T02:26:30.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
     "authority": {
       "schema": "calllint.authority.v0",
       "subject": {
-        "artifactDigest": "sha256:ad7667d74b8350697b39b36ea08d19a111f731aad1d9dcacaa34af7037dd4c35"
+        "artifactDigest": "sha256:e8de708c24f3f3dff18a81a964a1b1eb37219341741628e5a15f8e69ccc828b1"
       },
       "capabilities": [
         {
@@ -74,7 +74,7 @@
       },
       "unknowns": [],
       "completeness": "complete",
-      "digest": "sha256:ab6c2aca445dfaf99277dbd74dfaa83d0f53ba9d79d8ddfe7dce9a6acf8bf6de"
+      "digest": "sha256:e04dbd06b8529b598059b890873850dfac794738bdd6432910bbb08a2e679e78"
     },
     "decision": null,
     "plan": null,
@@ -83,7 +83,7 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 1 capability"
     ],
-    "preparedAt": "2026-11-02T01:27:20.000Z"
+    "preparedAt": "2026-12-02T02:26:30.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
@@ -105,7 +105,7 @@
           "name": "package",
           "kind": "mcp-servers",
           "source": "@ankimcp/anki-mcp-server",
-          "version": "0.27.0",
+          "version": "0.28.0",
           "configPath": "official-mcp-registry:ai.ankimcp/anki-mcp-server"
         },
         "verdict": "SAFE",
@@ -129,16 +129,16 @@
           "sandbox": "none"
         },
         "fingerprints": {
-          "configHash": "sha256:8f9f9cb7f16a75aaffcab907ea956b13dff6395f33337fe25514a18fe940bacf",
-          "targetSpecHash": "sha256:49e160f619731f65c663f8b1764c2e22ae116764a7759d45b84bb118504be6cc",
+          "configHash": "sha256:762aebd63ffd7bf0029087b012d698ee38c4dfa21d0c52f1aa22361feac92422",
+          "targetSpecHash": "sha256:c792c482d3a91697fe50cfdddf59d583434dde1660409b7d2af2a5acbb97856e",
           "riskSurfaceHash": "sha256:69aae84c996fe93d537b08d906cb339866bd43f10876be403a0f4793915bef33",
-          "packageSpecHash": "sha256:4dbbeb081745e08fa5ff7257397014a122c570ad81d6d686088c95197ce2ff42"
+          "packageSpecHash": "sha256:7b6bdae28e0f4c1cefeb4b5d7f2c1f9ca09fd3ad348d15a4d37f320ac2bc35d4"
         },
         "diagnostics": [],
-        "generatedAt": "2026-11-02T01:27:20.000Z"
+        "generatedAt": "2026-12-02T02:26:30.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-11-02T01:27:20.000Z"
+    "generatedAt": "2026-12-02T02:26:30.000Z"
   }
 }
