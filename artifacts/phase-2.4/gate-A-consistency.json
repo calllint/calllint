@@ -4,9 +4,91 @@
   "gate": "2.4-A",
   "status": "PASSED",
   "engine": "1.7.3",
-  "identitiesEvaluated": 497,
+  "identitiesEvaluated": 499,
   "surfacesPerIdentity": 6,
   "identities": [
+    {
+      "canonicalName": "mcp-registry/ac.colleague-meeting-polls",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.colleague-meeting-polls.json",
+          "artifactDigest": "sha256:78d71040ec767010d7a99aba7cc3d849aaedee5f63dbc160c2eb34973bd8ca75",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.colleague-meeting-polls.manifest.json",
+          "artifactDigest": "sha256:78d71040ec767010d7a99aba7cc3d849aaedee5f63dbc160c2eb34973bd8ca75",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.colleague-meeting-polls/index.json",
+          "artifactDigest": "sha256:78d71040ec767010d7a99aba7cc3d849aaedee5f63dbc160c2eb34973bd8ca75",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.colleague-meeting-polls.html",
+          "artifactDigest": "sha256:78d71040ec767010d7a99aba7cc3d849aaedee5f63dbc160c2eb34973bd8ca75",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.colleague-meeting-polls/index.html",
+          "artifactDigest": "sha256:78d71040ec767010d7a99aba7cc3d849aaedee5f63dbc160c2eb34973bd8ca75",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:78d71040ec767010d7a99aba7cc3d849aaedee5f63dbc160c2eb34973bd8ca75",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.compare-air-conditioners",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.compare-air-conditioners.json",
+          "artifactDigest": "sha256:952e405585d059c1a5f54c9b75a93eaaa5ea60ff9eb9654ab9b2e7b9ee281103",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.compare-air-conditioners.manifest.json",
+          "artifactDigest": "sha256:952e405585d059c1a5f54c9b75a93eaaa5ea60ff9eb9654ab9b2e7b9ee281103",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.compare-air-conditioners/index.json",
+          "artifactDigest": "sha256:952e405585d059c1a5f54c9b75a93eaaa5ea60ff9eb9654ab9b2e7b9ee281103",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.compare-air-conditioners.html",
+          "artifactDigest": "sha256:952e405585d059c1a5f54c9b75a93eaaa5ea60ff9eb9654ab9b2e7b9ee281103",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.compare-air-conditioners/index.html",
+          "artifactDigest": "sha256:952e405585d059c1a5f54c9b75a93eaaa5ea60ff9eb9654ab9b2e7b9ee281103",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:952e405585d059c1a5f54c9b75a93eaaa5ea60ff9eb9654ab9b2e7b9ee281103",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
     {
       "canonicalName": "mcp-registry/ac.inference.sh-mcp",
       "surfaces": [
@@ -43,6 +125,662 @@
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:52303e395caa843ebbf693030656a78abe8ad59285fcbd0fc51389a9609c9e25",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.mizan-registry",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.mizan-registry.json",
+          "artifactDigest": "sha256:568b80cb4e994f0136b2f0c7d8a5a0e137c323c5aeee5758574f283848ef5f0a",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.mizan-registry.manifest.json",
+          "artifactDigest": "sha256:568b80cb4e994f0136b2f0c7d8a5a0e137c323c5aeee5758574f283848ef5f0a",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.mizan-registry/index.json",
+          "artifactDigest": "sha256:568b80cb4e994f0136b2f0c7d8a5a0e137c323c5aeee5758574f283848ef5f0a",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.mizan-registry.html",
+          "artifactDigest": "sha256:568b80cb4e994f0136b2f0c7d8a5a0e137c323c5aeee5758574f283848ef5f0a",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.mizan-registry/index.html",
+          "artifactDigest": "sha256:568b80cb4e994f0136b2f0c7d8a5a0e137c323c5aeee5758574f283848ef5f0a",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:568b80cb4e994f0136b2f0c7d8a5a0e137c323c5aeee5758574f283848ef5f0a",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.newscience-biotech-acquisitions-2026",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-biotech-acquisitions-2026.json",
+          "artifactDigest": "sha256:53660f1aa877620a38b36f8fece108be70bf58361b184a0e50cb833301c3a050",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-biotech-acquisitions-2026.manifest.json",
+          "artifactDigest": "sha256:53660f1aa877620a38b36f8fece108be70bf58361b184a0e50cb833301c3a050",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-biotech-acquisitions-2026/index.json",
+          "artifactDigest": "sha256:53660f1aa877620a38b36f8fece108be70bf58361b184a0e50cb833301c3a050",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-biotech-acquisitions-2026.html",
+          "artifactDigest": "sha256:53660f1aa877620a38b36f8fece108be70bf58361b184a0e50cb833301c3a050",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-biotech-acquisitions-2026/index.html",
+          "artifactDigest": "sha256:53660f1aa877620a38b36f8fece108be70bf58361b184a0e50cb833301c3a050",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:53660f1aa877620a38b36f8fece108be70bf58361b184a0e50cb833301c3a050",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.newscience-biotech-catalyst-calendar",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-biotech-catalyst-calendar.json",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-biotech-catalyst-calendar.manifest.json",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-biotech-catalyst-calendar/index.json",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-biotech-catalyst-calendar.html",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-biotech-catalyst-calendar/index.html",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.newscience-biotech-licensing-deals-2026",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-biotech-licensing-deals-2026.json",
+          "artifactDigest": "sha256:2242090c36eaba06bb6d88d1c074d7747902569e8c65f601a92545abf4ee686d",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-biotech-licensing-deals-2026.manifest.json",
+          "artifactDigest": "sha256:2242090c36eaba06bb6d88d1c074d7747902569e8c65f601a92545abf4ee686d",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-biotech-licensing-deals-2026/index.json",
+          "artifactDigest": "sha256:2242090c36eaba06bb6d88d1c074d7747902569e8c65f601a92545abf4ee686d",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-biotech-licensing-deals-2026.html",
+          "artifactDigest": "sha256:2242090c36eaba06bb6d88d1c074d7747902569e8c65f601a92545abf4ee686d",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-biotech-licensing-deals-2026/index.html",
+          "artifactDigest": "sha256:2242090c36eaba06bb6d88d1c074d7747902569e8c65f601a92545abf4ee686d",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:2242090c36eaba06bb6d88d1c074d7747902569e8c65f601a92545abf4ee686d",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.newscience-biotech-stock-screener",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-biotech-stock-screener.json",
+          "artifactDigest": "sha256:e4cab0d11b4303afd563c7b9a7ee45458a8e7826ac77b12d260e00000e7edb40",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-biotech-stock-screener.manifest.json",
+          "artifactDigest": "sha256:e4cab0d11b4303afd563c7b9a7ee45458a8e7826ac77b12d260e00000e7edb40",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-biotech-stock-screener/index.json",
+          "artifactDigest": "sha256:e4cab0d11b4303afd563c7b9a7ee45458a8e7826ac77b12d260e00000e7edb40",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-biotech-stock-screener.html",
+          "artifactDigest": "sha256:e4cab0d11b4303afd563c7b9a7ee45458a8e7826ac77b12d260e00000e7edb40",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-biotech-stock-screener/index.html",
+          "artifactDigest": "sha256:e4cab0d11b4303afd563c7b9a7ee45458a8e7826ac77b12d260e00000e7edb40",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:e4cab0d11b4303afd563c7b9a7ee45458a8e7826ac77b12d260e00000e7edb40",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.newscience-biotech-watchlist",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-biotech-watchlist.json",
+          "artifactDigest": "sha256:7ed4abfb9855c3550f216f07dcbb72bb73ebf15a649d599730f075203d42ad3d",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-biotech-watchlist.manifest.json",
+          "artifactDigest": "sha256:7ed4abfb9855c3550f216f07dcbb72bb73ebf15a649d599730f075203d42ad3d",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-biotech-watchlist/index.json",
+          "artifactDigest": "sha256:7ed4abfb9855c3550f216f07dcbb72bb73ebf15a649d599730f075203d42ad3d",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-biotech-watchlist.html",
+          "artifactDigest": "sha256:7ed4abfb9855c3550f216f07dcbb72bb73ebf15a649d599730f075203d42ad3d",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-biotech-watchlist/index.html",
+          "artifactDigest": "sha256:7ed4abfb9855c3550f216f07dcbb72bb73ebf15a649d599730f075203d42ad3d",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:7ed4abfb9855c3550f216f07dcbb72bb73ebf15a649d599730f075203d42ad3d",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.newscience-clinical-evidence",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-clinical-evidence.json",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-clinical-evidence.manifest.json",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-clinical-evidence/index.json",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-clinical-evidence.html",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-clinical-evidence/index.html",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.newscience-clinical-trial-failures-2026",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-clinical-trial-failures-2026.json",
+          "artifactDigest": "sha256:ee84a55cc676f933ca358381c7b97c95e1b355283737cf44dab786d24e73e890",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-clinical-trial-failures-2026.manifest.json",
+          "artifactDigest": "sha256:ee84a55cc676f933ca358381c7b97c95e1b355283737cf44dab786d24e73e890",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-clinical-trial-failures-2026/index.json",
+          "artifactDigest": "sha256:ee84a55cc676f933ca358381c7b97c95e1b355283737cf44dab786d24e73e890",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-clinical-trial-failures-2026.html",
+          "artifactDigest": "sha256:ee84a55cc676f933ca358381c7b97c95e1b355283737cf44dab786d24e73e890",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-clinical-trial-failures-2026/index.html",
+          "artifactDigest": "sha256:ee84a55cc676f933ca358381c7b97c95e1b355283737cf44dab786d24e73e890",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:ee84a55cc676f933ca358381c7b97c95e1b355283737cf44dab786d24e73e890",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.newscience-clinical-trial-readouts",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-clinical-trial-readouts.json",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-clinical-trial-readouts.manifest.json",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-clinical-trial-readouts/index.json",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-clinical-trial-readouts.html",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-clinical-trial-readouts/index.html",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.newscience-drugs-in-development",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-drugs-in-development.json",
+          "artifactDigest": "sha256:5482b198f063e72107b1ed03d40b01acc946c6cd3aff9190a1609b654641ff6a",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-drugs-in-development.manifest.json",
+          "artifactDigest": "sha256:5482b198f063e72107b1ed03d40b01acc946c6cd3aff9190a1609b654641ff6a",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-drugs-in-development/index.json",
+          "artifactDigest": "sha256:5482b198f063e72107b1ed03d40b01acc946c6cd3aff9190a1609b654641ff6a",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-drugs-in-development.html",
+          "artifactDigest": "sha256:5482b198f063e72107b1ed03d40b01acc946c6cd3aff9190a1609b654641ff6a",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-drugs-in-development/index.html",
+          "artifactDigest": "sha256:5482b198f063e72107b1ed03d40b01acc946c6cd3aff9190a1609b654641ff6a",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:5482b198f063e72107b1ed03d40b01acc946c6cd3aff9190a1609b654641ff6a",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.newscience-expected-trial-results",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-expected-trial-results.json",
+          "artifactDigest": "sha256:0a11dbd7cb6f4ccd1ef24cfb5e3f8b48f00f63401865695b0b0690b502127abe",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-expected-trial-results.manifest.json",
+          "artifactDigest": "sha256:0a11dbd7cb6f4ccd1ef24cfb5e3f8b48f00f63401865695b0b0690b502127abe",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-expected-trial-results/index.json",
+          "artifactDigest": "sha256:0a11dbd7cb6f4ccd1ef24cfb5e3f8b48f00f63401865695b0b0690b502127abe",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-expected-trial-results.html",
+          "artifactDigest": "sha256:0a11dbd7cb6f4ccd1ef24cfb5e3f8b48f00f63401865695b0b0690b502127abe",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-expected-trial-results/index.html",
+          "artifactDigest": "sha256:0a11dbd7cb6f4ccd1ef24cfb5e3f8b48f00f63401865695b0b0690b502127abe",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:0a11dbd7cb6f4ccd1ef24cfb5e3f8b48f00f63401865695b0b0690b502127abe",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.newscience-fda-complete-response-letters",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-fda-complete-response-letters.json",
+          "artifactDigest": "sha256:79a8decd15f6be14ef6a031a714b70df72334d6513d8fc1e5f784bcdbf528c1d",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-fda-complete-response-letters.manifest.json",
+          "artifactDigest": "sha256:79a8decd15f6be14ef6a031a714b70df72334d6513d8fc1e5f784bcdbf528c1d",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-fda-complete-response-letters/index.json",
+          "artifactDigest": "sha256:79a8decd15f6be14ef6a031a714b70df72334d6513d8fc1e5f784bcdbf528c1d",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-fda-complete-response-letters.html",
+          "artifactDigest": "sha256:79a8decd15f6be14ef6a031a714b70df72334d6513d8fc1e5f784bcdbf528c1d",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-fda-complete-response-letters/index.html",
+          "artifactDigest": "sha256:79a8decd15f6be14ef6a031a714b70df72334d6513d8fc1e5f784bcdbf528c1d",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:79a8decd15f6be14ef6a031a714b70df72334d6513d8fc1e5f784bcdbf528c1d",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.newscience-jpm-healthcare-conference-2027",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-jpm-healthcare-conference-2027.json",
+          "artifactDigest": "sha256:df36a010b4a99844c8960e1f886dadd1544113d0910337dd941b95539fa55fad",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-jpm-healthcare-conference-2027.manifest.json",
+          "artifactDigest": "sha256:df36a010b4a99844c8960e1f886dadd1544113d0910337dd941b95539fa55fad",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-jpm-healthcare-conference-2027/index.json",
+          "artifactDigest": "sha256:df36a010b4a99844c8960e1f886dadd1544113d0910337dd941b95539fa55fad",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-jpm-healthcare-conference-2027.html",
+          "artifactDigest": "sha256:df36a010b4a99844c8960e1f886dadd1544113d0910337dd941b95539fa55fad",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-jpm-healthcare-conference-2027/index.html",
+          "artifactDigest": "sha256:df36a010b4a99844c8960e1f886dadd1544113d0910337dd941b95539fa55fad",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:df36a010b4a99844c8960e1f886dadd1544113d0910337dd941b95539fa55fad",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.newscience-nct-to-pubmed",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-nct-to-pubmed.json",
+          "artifactDigest": "sha256:6013b6ea38772578321f6f75314e44e56987d0a9b27343ee19c7493bed939d9b",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-nct-to-pubmed.manifest.json",
+          "artifactDigest": "sha256:6013b6ea38772578321f6f75314e44e56987d0a9b27343ee19c7493bed939d9b",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-nct-to-pubmed/index.json",
+          "artifactDigest": "sha256:6013b6ea38772578321f6f75314e44e56987d0a9b27343ee19c7493bed939d9b",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-nct-to-pubmed.html",
+          "artifactDigest": "sha256:6013b6ea38772578321f6f75314e44e56987d0a9b27343ee19c7493bed939d9b",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-nct-to-pubmed/index.html",
+          "artifactDigest": "sha256:6013b6ea38772578321f6f75314e44e56987d0a9b27343ee19c7493bed939d9b",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:6013b6ea38772578321f6f75314e44e56987d0a9b27343ee19c7493bed939d9b",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.newscience-pdufa-calendar",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-pdufa-calendar.json",
+          "artifactDigest": "sha256:0a436ee4d49a1739d476a2b50085c0887fc10c70928164e16befe65aed22f372",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-pdufa-calendar.manifest.json",
+          "artifactDigest": "sha256:0a436ee4d49a1739d476a2b50085c0887fc10c70928164e16befe65aed22f372",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-pdufa-calendar/index.json",
+          "artifactDigest": "sha256:0a436ee4d49a1739d476a2b50085c0887fc10c70928164e16befe65aed22f372",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-pdufa-calendar.html",
+          "artifactDigest": "sha256:0a436ee4d49a1739d476a2b50085c0887fc10c70928164e16befe65aed22f372",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-pdufa-calendar/index.html",
+          "artifactDigest": "sha256:0a436ee4d49a1739d476a2b50085c0887fc10c70928164e16befe65aed22f372",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:0a436ee4d49a1739d476a2b50085c0887fc10c70928164e16befe65aed22f372",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/ac.newscience-trial-delays",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-trial-delays.json",
+          "artifactDigest": "sha256:764c645d30d6ff6ef21bb3a12926c3f885e4c82cb6b789365fde2f0815362bfa",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-trial-delays.manifest.json",
+          "artifactDigest": "sha256:764c645d30d6ff6ef21bb3a12926c3f885e4c82cb6b789365fde2f0815362bfa",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-trial-delays/index.json",
+          "artifactDigest": "sha256:764c645d30d6ff6ef21bb3a12926c3f885e4c82cb6b789365fde2f0815362bfa",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ac.newscience-trial-delays.html",
+          "artifactDigest": "sha256:764c645d30d6ff6ef21bb3a12926c3f885e4c82cb6b789365fde2f0815362bfa",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ac.newscience-trial-delays/index.html",
+          "artifactDigest": "sha256:764c645d30d6ff6ef21bb3a12926c3f885e4c82cb6b789365fde2f0815362bfa",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:764c645d30d6ff6ef21bb3a12926c3f885e4c82cb6b789365fde2f0815362bfa",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -207,6 +945,47 @@
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:9c754131393a4dcb02aec05fede80f3bbed8aa2d94c8d98f847b8024b75ff067",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        }
+      ]
+    },
+    {
+      "canonicalName": "mcp-registry/academy.careercopilot-career-co-pilot",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/academy.careercopilot-career-co-pilot.json",
+          "artifactDigest": "sha256:5ac204d0f6499ada937e18f04083ec4cf847a9f30b2ccc89fb269935dfd32271",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/academy.careercopilot-career-co-pilot.manifest.json",
+          "artifactDigest": "sha256:5ac204d0f6499ada937e18f04083ec4cf847a9f30b2ccc89fb269935dfd32271",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/academy.careercopilot-career-co-pilot/index.json",
+          "artifactDigest": "sha256:5ac204d0f6499ada937e18f04083ec4cf847a9f30b2ccc89fb269935dfd32271",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/academy.careercopilot-career-co-pilot.html",
+          "artifactDigest": "sha256:5ac204d0f6499ada937e18f04083ec4cf847a9f30b2ccc89fb269935dfd32271",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/academy.careercopilot-career-co-pilot/index.html",
+          "artifactDigest": "sha256:5ac204d0f6499ada937e18f04083ec4cf847a9f30b2ccc89fb269935dfd32271",
+          "verdict": null,
+          "verdictLabel": "Review required"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:5ac204d0f6499ada937e18f04083ec4cf847a9f30b2ccc89fb269935dfd32271",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -382,38 +1161,38 @@
         {
           "surface": "apps/web/public/trust/mcp-registry/ae.datadubai-dubai-real-estate.json",
           "artifactDigest": "sha256:7513c0ac345e307426dcadbf33e51caba6cd5cf9fad023b4fbcd7515b2737707",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ae.datadubai-dubai-real-estate.manifest.json",
           "artifactDigest": "sha256:7513c0ac345e307426dcadbf33e51caba6cd5cf9fad023b4fbcd7515b2737707",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ae.datadubai-dubai-real-estate/index.json",
           "artifactDigest": "sha256:7513c0ac345e307426dcadbf33e51caba6cd5cf9fad023b4fbcd7515b2737707",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ae.datadubai-dubai-real-estate.html",
           "artifactDigest": "sha256:7513c0ac345e307426dcadbf33e51caba6cd5cf9fad023b4fbcd7515b2737707",
           "verdict": null,
-          "verdictLabel": "Insufficient evidence"
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ae.datadubai-dubai-real-estate/index.html",
           "artifactDigest": "sha256:7513c0ac345e307426dcadbf33e51caba6cd5cf9fad023b4fbcd7515b2737707",
           "verdict": null,
-          "verdictLabel": "Insufficient evidence"
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:7513c0ac345e307426dcadbf33e51caba6cd5cf9fad023b4fbcd7515b2737707",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         }
       ]
     },
@@ -505,38 +1284,38 @@
         {
           "surface": "apps/web/public/trust/mcp-registry/ae.grovisor-grotax.json",
           "artifactDigest": "sha256:6de85dff0bed2cdc05bddd95db0f51901ce65918b28a428b79672991ae738929",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ae.grovisor-grotax.manifest.json",
           "artifactDigest": "sha256:6de85dff0bed2cdc05bddd95db0f51901ce65918b28a428b79672991ae738929",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ae.grovisor-grotax/index.json",
           "artifactDigest": "sha256:6de85dff0bed2cdc05bddd95db0f51901ce65918b28a428b79672991ae738929",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ae.grovisor-grotax.html",
           "artifactDigest": "sha256:6de85dff0bed2cdc05bddd95db0f51901ce65918b28a428b79672991ae738929",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ae.grovisor-grotax/index.html",
           "artifactDigest": "sha256:6de85dff0bed2cdc05bddd95db0f51901ce65918b28a428b79672991ae738929",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:6de85dff0bed2cdc05bddd95db0f51901ce65918b28a428b79672991ae738929",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         }
       ]
     },
@@ -1115,47 +1894,6 @@
       ]
     },
     {
-      "canonicalName": "mcp-registry/agency.ottobot-licensed-house-painters",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/agency.ottobot-licensed-house-painters.json",
-          "artifactDigest": "sha256:226c6fabf560b68c9badc8f7fc37d9ed120b50811599872292a6fcbeeb00b50c",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/agency.ottobot-licensed-house-painters.manifest.json",
-          "artifactDigest": "sha256:226c6fabf560b68c9badc8f7fc37d9ed120b50811599872292a6fcbeeb00b50c",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/agency.ottobot-licensed-house-painters/index.json",
-          "artifactDigest": "sha256:226c6fabf560b68c9badc8f7fc37d9ed120b50811599872292a6fcbeeb00b50c",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/agency.ottobot-licensed-house-painters.html",
-          "artifactDigest": "sha256:226c6fabf560b68c9badc8f7fc37d9ed120b50811599872292a6fcbeeb00b50c",
-          "verdict": null,
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/agency.ottobot-licensed-house-painters/index.html",
-          "artifactDigest": "sha256:226c6fabf560b68c9badc8f7fc37d9ed120b50811599872292a6fcbeeb00b50c",
-          "verdict": null,
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:226c6fabf560b68c9badc8f7fc37d9ed120b50811599872292a6fcbeeb00b50c",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        }
-      ]
-    },
-    {
       "canonicalName": "mcp-registry/agency.thebureauoflostcontext-bureau-public",
       "surfaces": [
         {
@@ -1447,37 +2185,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.2kw-mcp-server.json",
-          "artifactDigest": "sha256:6477b38d70cbd169eb291a6a72ce850e37edc9a3b77fb7b567d4d2ebcdc3bfae",
+          "artifactDigest": "sha256:915e371df7cbdcfef46974dcca5840da8e99419e1690b74e877a0ca3d8343551",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.2kw-mcp-server.manifest.json",
-          "artifactDigest": "sha256:6477b38d70cbd169eb291a6a72ce850e37edc9a3b77fb7b567d4d2ebcdc3bfae",
+          "artifactDigest": "sha256:915e371df7cbdcfef46974dcca5840da8e99419e1690b74e877a0ca3d8343551",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.2kw-mcp-server/index.json",
-          "artifactDigest": "sha256:6477b38d70cbd169eb291a6a72ce850e37edc9a3b77fb7b567d4d2ebcdc3bfae",
+          "artifactDigest": "sha256:915e371df7cbdcfef46974dcca5840da8e99419e1690b74e877a0ca3d8343551",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.2kw-mcp-server.html",
-          "artifactDigest": "sha256:6477b38d70cbd169eb291a6a72ce850e37edc9a3b77fb7b567d4d2ebcdc3bfae",
+          "artifactDigest": "sha256:915e371df7cbdcfef46974dcca5840da8e99419e1690b74e877a0ca3d8343551",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.2kw-mcp-server/index.html",
-          "artifactDigest": "sha256:6477b38d70cbd169eb291a6a72ce850e37edc9a3b77fb7b567d4d2ebcdc3bfae",
+          "artifactDigest": "sha256:915e371df7cbdcfef46974dcca5840da8e99419e1690b74e877a0ca3d8343551",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:6477b38d70cbd169eb291a6a72ce850e37edc9a3b77fb7b567d4d2ebcdc3bfae",
+          "artifactDigest": "sha256:915e371df7cbdcfef46974dcca5840da8e99419e1690b74e877a0ca3d8343551",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         }
@@ -1530,38 +2268,38 @@
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.69ai-69ai.json",
           "artifactDigest": "sha256:65f4e37ca509f36693d384740dd552aa10263d4a24bd3fbeee1d6d5a1bb32300",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.69ai-69ai.manifest.json",
           "artifactDigest": "sha256:65f4e37ca509f36693d384740dd552aa10263d4a24bd3fbeee1d6d5a1bb32300",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.69ai-69ai/index.json",
           "artifactDigest": "sha256:65f4e37ca509f36693d384740dd552aa10263d4a24bd3fbeee1d6d5a1bb32300",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.69ai-69ai.html",
           "artifactDigest": "sha256:65f4e37ca509f36693d384740dd552aa10263d4a24bd3fbeee1d6d5a1bb32300",
           "verdict": null,
-          "verdictLabel": "Insufficient evidence"
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.69ai-69ai/index.html",
           "artifactDigest": "sha256:65f4e37ca509f36693d384740dd552aa10263d4a24bd3fbeee1d6d5a1bb32300",
           "verdict": null,
-          "verdictLabel": "Insufficient evidence"
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:65f4e37ca509f36693d384740dd552aa10263d4a24bd3fbeee1d6d5a1bb32300",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         }
       ]
     },
@@ -1612,38 +2350,38 @@
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.aarna-atars-mcp.json",
           "artifactDigest": "sha256:da6927a2f653489b9d12fe80b1d71d7c9abfc8cd505cd5fd226a67361efad4c6",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.aarna-atars-mcp.manifest.json",
           "artifactDigest": "sha256:da6927a2f653489b9d12fe80b1d71d7c9abfc8cd505cd5fd226a67361efad4c6",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.aarna-atars-mcp/index.json",
           "artifactDigest": "sha256:da6927a2f653489b9d12fe80b1d71d7c9abfc8cd505cd5fd226a67361efad4c6",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.aarna-atars-mcp.html",
           "artifactDigest": "sha256:da6927a2f653489b9d12fe80b1d71d7c9abfc8cd505cd5fd226a67361efad4c6",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.aarna-atars-mcp/index.html",
           "artifactDigest": "sha256:da6927a2f653489b9d12fe80b1d71d7c9abfc8cd505cd5fd226a67361efad4c6",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:da6927a2f653489b9d12fe80b1d71d7c9abfc8cd505cd5fd226a67361efad4c6",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         }
       ]
     },
@@ -1693,37 +2431,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.achromat-mcp-server.json",
-          "artifactDigest": "sha256:81b0225a92c415c1e5496f5af7b7f2f0d26e1b1b09a22fb6ddc709f1de073ed7",
+          "artifactDigest": "sha256:11b95fcc6074c8e131331fbacd4181c4c60ab9320221c634fb34e8cd90d9d316",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.achromat-mcp-server.manifest.json",
-          "artifactDigest": "sha256:81b0225a92c415c1e5496f5af7b7f2f0d26e1b1b09a22fb6ddc709f1de073ed7",
+          "artifactDigest": "sha256:11b95fcc6074c8e131331fbacd4181c4c60ab9320221c634fb34e8cd90d9d316",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.achromat-mcp-server/index.json",
-          "artifactDigest": "sha256:81b0225a92c415c1e5496f5af7b7f2f0d26e1b1b09a22fb6ddc709f1de073ed7",
+          "artifactDigest": "sha256:11b95fcc6074c8e131331fbacd4181c4c60ab9320221c634fb34e8cd90d9d316",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.achromat-mcp-server.html",
-          "artifactDigest": "sha256:81b0225a92c415c1e5496f5af7b7f2f0d26e1b1b09a22fb6ddc709f1de073ed7",
+          "artifactDigest": "sha256:11b95fcc6074c8e131331fbacd4181c4c60ab9320221c634fb34e8cd90d9d316",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.achromat-mcp-server/index.html",
-          "artifactDigest": "sha256:81b0225a92c415c1e5496f5af7b7f2f0d26e1b1b09a22fb6ddc709f1de073ed7",
+          "artifactDigest": "sha256:11b95fcc6074c8e131331fbacd4181c4c60ab9320221c634fb34e8cd90d9d316",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:81b0225a92c415c1e5496f5af7b7f2f0d26e1b1b09a22fb6ddc709f1de073ed7",
+          "artifactDigest": "sha256:11b95fcc6074c8e131331fbacd4181c4c60ab9320221c634fb34e8cd90d9d316",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -2473,38 +3211,38 @@
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.aetherya-mcp.json",
           "artifactDigest": "sha256:aa69932ebb933fc102df36f99b0dcbc7e02966b4a5c2aa0248155f0569772f65",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.aetherya-mcp.manifest.json",
           "artifactDigest": "sha256:aa69932ebb933fc102df36f99b0dcbc7e02966b4a5c2aa0248155f0569772f65",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.aetherya-mcp/index.json",
           "artifactDigest": "sha256:aa69932ebb933fc102df36f99b0dcbc7e02966b4a5c2aa0248155f0569772f65",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.aetherya-mcp.html",
           "artifactDigest": "sha256:aa69932ebb933fc102df36f99b0dcbc7e02966b4a5c2aa0248155f0569772f65",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.aetherya-mcp/index.html",
           "artifactDigest": "sha256:aa69932ebb933fc102df36f99b0dcbc7e02966b4a5c2aa0248155f0569772f65",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:aa69932ebb933fc102df36f99b0dcbc7e02966b4a5c2aa0248155f0569772f65",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         }
       ]
     },
@@ -2677,37 +3415,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.agent-bev-bev-door.json",
-          "artifactDigest": "sha256:2b890099961512884b0f6156faca8e255c26561769ad39c1a766295cf7e91ea0",
+          "artifactDigest": "sha256:952e6ede40696ba488c829f2bdbe772ba091c40caaa40ee58036e25449fcc197",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.agent-bev-bev-door.manifest.json",
-          "artifactDigest": "sha256:2b890099961512884b0f6156faca8e255c26561769ad39c1a766295cf7e91ea0",
+          "artifactDigest": "sha256:952e6ede40696ba488c829f2bdbe772ba091c40caaa40ee58036e25449fcc197",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.agent-bev-bev-door/index.json",
-          "artifactDigest": "sha256:2b890099961512884b0f6156faca8e255c26561769ad39c1a766295cf7e91ea0",
+          "artifactDigest": "sha256:952e6ede40696ba488c829f2bdbe772ba091c40caaa40ee58036e25449fcc197",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.agent-bev-bev-door.html",
-          "artifactDigest": "sha256:2b890099961512884b0f6156faca8e255c26561769ad39c1a766295cf7e91ea0",
+          "artifactDigest": "sha256:952e6ede40696ba488c829f2bdbe772ba091c40caaa40ee58036e25449fcc197",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.agent-bev-bev-door/index.html",
-          "artifactDigest": "sha256:2b890099961512884b0f6156faca8e255c26561769ad39c1a766295cf7e91ea0",
+          "artifactDigest": "sha256:952e6ede40696ba488c829f2bdbe772ba091c40caaa40ee58036e25449fcc197",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:2b890099961512884b0f6156faca8e255c26561769ad39c1a766295cf7e91ea0",
+          "artifactDigest": "sha256:952e6ede40696ba488c829f2bdbe772ba091c40caaa40ee58036e25449fcc197",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -2872,47 +3610,6 @@
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:d5a3cbc59b56d5516424f77bc966b927c6b01a3e036a47e8144436d84869d1fe",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        }
-      ]
-    },
-    {
-      "canonicalName": "mcp-registry/ai.agentgates-mcp",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.agentgates-mcp.json",
-          "artifactDigest": "sha256:a4bcb274a60879c355511418f638dbcc740751613dd64c212d0d24d3b6da0810",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.agentgates-mcp.manifest.json",
-          "artifactDigest": "sha256:a4bcb274a60879c355511418f638dbcc740751613dd64c212d0d24d3b6da0810",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.agentgates-mcp/index.json",
-          "artifactDigest": "sha256:a4bcb274a60879c355511418f638dbcc740751613dd64c212d0d24d3b6da0810",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.agentgates-mcp.html",
-          "artifactDigest": "sha256:a4bcb274a60879c355511418f638dbcc740751613dd64c212d0d24d3b6da0810",
-          "verdict": null,
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.agentgates-mcp/index.html",
-          "artifactDigest": "sha256:a4bcb274a60879c355511418f638dbcc740751613dd64c212d0d24d3b6da0810",
-          "verdict": null,
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:a4bcb274a60879c355511418f638dbcc740751613dd64c212d0d24d3b6da0810",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -4559,6 +5256,47 @@
       ]
     },
     {
+      "canonicalName": "mcp-registry/ai.agentxray-amazon-seller-mcp",
+      "surfaces": [
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ai.agentxray-amazon-seller-mcp.json",
+          "artifactDigest": "sha256:6540dffc3199c93596ac7c7ed1d10e997cc87c8a0734bf2d41f988c8cf2b094f",
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ai.agentxray-amazon-seller-mcp.manifest.json",
+          "artifactDigest": "sha256:6540dffc3199c93596ac7c7ed1d10e997cc87c8a0734bf2d41f988c8cf2b094f",
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ai.agentxray-amazon-seller-mcp/index.json",
+          "artifactDigest": "sha256:6540dffc3199c93596ac7c7ed1d10e997cc87c8a0734bf2d41f988c8cf2b094f",
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
+        },
+        {
+          "surface": "apps/web/public/trust/mcp-registry/ai.agentxray-amazon-seller-mcp.html",
+          "artifactDigest": "sha256:6540dffc3199c93596ac7c7ed1d10e997cc87c8a0734bf2d41f988c8cf2b094f",
+          "verdict": null,
+          "verdictLabel": "Insufficient evidence"
+        },
+        {
+          "surface": "apps/web/public/install/mcp-registry/ai.agentxray-amazon-seller-mcp/index.html",
+          "artifactDigest": "sha256:6540dffc3199c93596ac7c7ed1d10e997cc87c8a0734bf2d41f988c8cf2b094f",
+          "verdict": null,
+          "verdictLabel": "Insufficient evidence"
+        },
+        {
+          "surface": "apps/web/public/trust/lookup-index.json",
+          "artifactDigest": "sha256:6540dffc3199c93596ac7c7ed1d10e997cc87c8a0734bf2d41f988c8cf2b094f",
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
+        }
+      ]
+    },
+    {
       "canonicalName": "mcp-registry/ai.agentxray-mcp",
       "surfaces": [
         {
@@ -5588,37 +6326,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.alphabazaar-arena.json",
-          "artifactDigest": "sha256:6486622dcc9f5587659b87e4628648068985ec60ecced0a7bdd8ef8a64940460",
+          "artifactDigest": "sha256:69e1eed51b19d46b0f1fd3bae8742d9cdd1b1328f441a9a37b14a67777f71fe7",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.alphabazaar-arena.manifest.json",
-          "artifactDigest": "sha256:6486622dcc9f5587659b87e4628648068985ec60ecced0a7bdd8ef8a64940460",
+          "artifactDigest": "sha256:69e1eed51b19d46b0f1fd3bae8742d9cdd1b1328f441a9a37b14a67777f71fe7",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.alphabazaar-arena/index.json",
-          "artifactDigest": "sha256:6486622dcc9f5587659b87e4628648068985ec60ecced0a7bdd8ef8a64940460",
+          "artifactDigest": "sha256:69e1eed51b19d46b0f1fd3bae8742d9cdd1b1328f441a9a37b14a67777f71fe7",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.alphabazaar-arena.html",
-          "artifactDigest": "sha256:6486622dcc9f5587659b87e4628648068985ec60ecced0a7bdd8ef8a64940460",
+          "artifactDigest": "sha256:69e1eed51b19d46b0f1fd3bae8742d9cdd1b1328f441a9a37b14a67777f71fe7",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.alphabazaar-arena/index.html",
-          "artifactDigest": "sha256:6486622dcc9f5587659b87e4628648068985ec60ecced0a7bdd8ef8a64940460",
+          "artifactDigest": "sha256:69e1eed51b19d46b0f1fd3bae8742d9cdd1b1328f441a9a37b14a67777f71fe7",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:6486622dcc9f5587659b87e4628648068985ec60ecced0a7bdd8ef8a64940460",
+          "artifactDigest": "sha256:69e1eed51b19d46b0f1fd3bae8742d9cdd1b1328f441a9a37b14a67777f71fe7",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -6203,37 +6941,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.ankimcp-anki-mcp-server.json",
-          "artifactDigest": "sha256:ad7667d74b8350697b39b36ea08d19a111f731aad1d9dcacaa34af7037dd4c35",
+          "artifactDigest": "sha256:49d622d0dd32b8d2746958abeecc01b7f67aedb58f807ae626dd40a9eff90d02",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.ankimcp-anki-mcp-server.manifest.json",
-          "artifactDigest": "sha256:ad7667d74b8350697b39b36ea08d19a111f731aad1d9dcacaa34af7037dd4c35",
+          "artifactDigest": "sha256:49d622d0dd32b8d2746958abeecc01b7f67aedb58f807ae626dd40a9eff90d02",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.ankimcp-anki-mcp-server/index.json",
-          "artifactDigest": "sha256:ad7667d74b8350697b39b36ea08d19a111f731aad1d9dcacaa34af7037dd4c35",
+          "artifactDigest": "sha256:49d622d0dd32b8d2746958abeecc01b7f67aedb58f807ae626dd40a9eff90d02",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.ankimcp-anki-mcp-server.html",
-          "artifactDigest": "sha256:ad7667d74b8350697b39b36ea08d19a111f731aad1d9dcacaa34af7037dd4c35",
+          "artifactDigest": "sha256:49d622d0dd32b8d2746958abeecc01b7f67aedb58f807ae626dd40a9eff90d02",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.ankimcp-anki-mcp-server/index.html",
-          "artifactDigest": "sha256:ad7667d74b8350697b39b36ea08d19a111f731aad1d9dcacaa34af7037dd4c35",
+          "artifactDigest": "sha256:49d622d0dd32b8d2746958abeecc01b7f67aedb58f807ae626dd40a9eff90d02",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:ad7667d74b8350697b39b36ea08d19a111f731aad1d9dcacaa34af7037dd4c35",
+          "artifactDigest": "sha256:49d622d0dd32b8d2746958abeecc01b7f67aedb58f807ae626dd40a9eff90d02",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         }
@@ -6285,37 +7023,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.annsa-annsa.json",
-          "artifactDigest": "sha256:de6c2fcde0708cef258ad5a7c9012a6b03c58e4943de7de56d7edca946cac9f3",
+          "artifactDigest": "sha256:598e760f56056e1bd181bd55d56bd80a87f06a559812fb53e5b0ab68f4caf472",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.annsa-annsa.manifest.json",
-          "artifactDigest": "sha256:de6c2fcde0708cef258ad5a7c9012a6b03c58e4943de7de56d7edca946cac9f3",
+          "artifactDigest": "sha256:598e760f56056e1bd181bd55d56bd80a87f06a559812fb53e5b0ab68f4caf472",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.annsa-annsa/index.json",
-          "artifactDigest": "sha256:de6c2fcde0708cef258ad5a7c9012a6b03c58e4943de7de56d7edca946cac9f3",
+          "artifactDigest": "sha256:598e760f56056e1bd181bd55d56bd80a87f06a559812fb53e5b0ab68f4caf472",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.annsa-annsa.html",
-          "artifactDigest": "sha256:de6c2fcde0708cef258ad5a7c9012a6b03c58e4943de7de56d7edca946cac9f3",
+          "artifactDigest": "sha256:598e760f56056e1bd181bd55d56bd80a87f06a559812fb53e5b0ab68f4caf472",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.annsa-annsa/index.html",
-          "artifactDigest": "sha256:de6c2fcde0708cef258ad5a7c9012a6b03c58e4943de7de56d7edca946cac9f3",
+          "artifactDigest": "sha256:598e760f56056e1bd181bd55d56bd80a87f06a559812fb53e5b0ab68f4caf472",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:de6c2fcde0708cef258ad5a7c9012a6b03c58e4943de7de56d7edca946cac9f3",
+          "artifactDigest": "sha256:598e760f56056e1bd181bd55d56bd80a87f06a559812fb53e5b0ab68f4caf472",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -6367,37 +7105,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.anyforge-anyforge.json",
-          "artifactDigest": "sha256:6d99750af8d5cfcaac0325d7e86ef43b7df86d1e8693c072ff72bfbf0691fe27",
+          "artifactDigest": "sha256:864f7a2eba8ba9f908c98fb391ea867ecdf9bce74bb1205e0a0d95350825944f",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.anyforge-anyforge.manifest.json",
-          "artifactDigest": "sha256:6d99750af8d5cfcaac0325d7e86ef43b7df86d1e8693c072ff72bfbf0691fe27",
+          "artifactDigest": "sha256:864f7a2eba8ba9f908c98fb391ea867ecdf9bce74bb1205e0a0d95350825944f",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.anyforge-anyforge/index.json",
-          "artifactDigest": "sha256:6d99750af8d5cfcaac0325d7e86ef43b7df86d1e8693c072ff72bfbf0691fe27",
+          "artifactDigest": "sha256:864f7a2eba8ba9f908c98fb391ea867ecdf9bce74bb1205e0a0d95350825944f",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.anyforge-anyforge.html",
-          "artifactDigest": "sha256:6d99750af8d5cfcaac0325d7e86ef43b7df86d1e8693c072ff72bfbf0691fe27",
+          "artifactDigest": "sha256:864f7a2eba8ba9f908c98fb391ea867ecdf9bce74bb1205e0a0d95350825944f",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.anyforge-anyforge/index.html",
-          "artifactDigest": "sha256:6d99750af8d5cfcaac0325d7e86ef43b7df86d1e8693c072ff72bfbf0691fe27",
+          "artifactDigest": "sha256:864f7a2eba8ba9f908c98fb391ea867ecdf9bce74bb1205e0a0d95350825944f",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:6d99750af8d5cfcaac0325d7e86ef43b7df86d1e8693c072ff72bfbf0691fe27",
+          "artifactDigest": "sha256:864f7a2eba8ba9f908c98fb391ea867ecdf9bce74bb1205e0a0d95350825944f",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -6777,37 +7515,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.aquex-reasonbook.json",
-          "artifactDigest": "sha256:031da28abd01cc0278fe4028ee1257ed00f472a78ad13f606ea3ff67c6aa80c2",
+          "artifactDigest": "sha256:ed32097655d526074521984513c96ce8d144d3ec79e569185aad18bf1e6d6dde",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.aquex-reasonbook.manifest.json",
-          "artifactDigest": "sha256:031da28abd01cc0278fe4028ee1257ed00f472a78ad13f606ea3ff67c6aa80c2",
+          "artifactDigest": "sha256:ed32097655d526074521984513c96ce8d144d3ec79e569185aad18bf1e6d6dde",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.aquex-reasonbook/index.json",
-          "artifactDigest": "sha256:031da28abd01cc0278fe4028ee1257ed00f472a78ad13f606ea3ff67c6aa80c2",
+          "artifactDigest": "sha256:ed32097655d526074521984513c96ce8d144d3ec79e569185aad18bf1e6d6dde",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.aquex-reasonbook.html",
-          "artifactDigest": "sha256:031da28abd01cc0278fe4028ee1257ed00f472a78ad13f606ea3ff67c6aa80c2",
+          "artifactDigest": "sha256:ed32097655d526074521984513c96ce8d144d3ec79e569185aad18bf1e6d6dde",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.aquex-reasonbook/index.html",
-          "artifactDigest": "sha256:031da28abd01cc0278fe4028ee1257ed00f472a78ad13f606ea3ff67c6aa80c2",
+          "artifactDigest": "sha256:ed32097655d526074521984513c96ce8d144d3ec79e569185aad18bf1e6d6dde",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:031da28abd01cc0278fe4028ee1257ed00f472a78ad13f606ea3ff67c6aa80c2",
+          "artifactDigest": "sha256:ed32097655d526074521984513c96ce8d144d3ec79e569185aad18bf1e6d6dde",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         }
@@ -6818,37 +7556,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.aquex-stage1.json",
-          "artifactDigest": "sha256:b17972ae2f8d387b664175372403d760536534912c2e6ba810231ffb2ed294c1",
+          "artifactDigest": "sha256:35eec7bfd4992be66cb881a43083d7d41c547ab698ae07bb4597234f40966852",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.aquex-stage1.manifest.json",
-          "artifactDigest": "sha256:b17972ae2f8d387b664175372403d760536534912c2e6ba810231ffb2ed294c1",
+          "artifactDigest": "sha256:35eec7bfd4992be66cb881a43083d7d41c547ab698ae07bb4597234f40966852",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.aquex-stage1/index.json",
-          "artifactDigest": "sha256:b17972ae2f8d387b664175372403d760536534912c2e6ba810231ffb2ed294c1",
+          "artifactDigest": "sha256:35eec7bfd4992be66cb881a43083d7d41c547ab698ae07bb4597234f40966852",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.aquex-stage1.html",
-          "artifactDigest": "sha256:b17972ae2f8d387b664175372403d760536534912c2e6ba810231ffb2ed294c1",
+          "artifactDigest": "sha256:35eec7bfd4992be66cb881a43083d7d41c547ab698ae07bb4597234f40966852",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.aquex-stage1/index.html",
-          "artifactDigest": "sha256:b17972ae2f8d387b664175372403d760536534912c2e6ba810231ffb2ed294c1",
+          "artifactDigest": "sha256:35eec7bfd4992be66cb881a43083d7d41c547ab698ae07bb4597234f40966852",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:b17972ae2f8d387b664175372403d760536534912c2e6ba810231ffb2ed294c1",
+          "artifactDigest": "sha256:35eec7bfd4992be66cb881a43083d7d41c547ab698ae07bb4597234f40966852",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         }
@@ -7229,38 +7967,38 @@
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.arpi-arpi-mcp.json",
           "artifactDigest": "sha256:24188b7f32b356d41fded2fc3b8b738f01107f8444549941601baac73d868b38",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.arpi-arpi-mcp.manifest.json",
           "artifactDigest": "sha256:24188b7f32b356d41fded2fc3b8b738f01107f8444549941601baac73d868b38",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.arpi-arpi-mcp/index.json",
           "artifactDigest": "sha256:24188b7f32b356d41fded2fc3b8b738f01107f8444549941601baac73d868b38",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.arpi-arpi-mcp.html",
           "artifactDigest": "sha256:24188b7f32b356d41fded2fc3b8b738f01107f8444549941601baac73d868b38",
           "verdict": null,
-          "verdictLabel": "Insufficient evidence"
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.arpi-arpi-mcp/index.html",
           "artifactDigest": "sha256:24188b7f32b356d41fded2fc3b8b738f01107f8444549941601baac73d868b38",
           "verdict": null,
-          "verdictLabel": "Insufficient evidence"
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:24188b7f32b356d41fded2fc3b8b738f01107f8444549941601baac73d868b38",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         }
       ]
     },
@@ -8172,38 +8910,38 @@
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.athaus-immobiliensuche.json",
           "artifactDigest": "sha256:ae8419cf4f5bdf3c9b82eed6de940b9d8fad2fe771464d420878de0e9790c72b",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.athaus-immobiliensuche.manifest.json",
           "artifactDigest": "sha256:ae8419cf4f5bdf3c9b82eed6de940b9d8fad2fe771464d420878de0e9790c72b",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.athaus-immobiliensuche/index.json",
           "artifactDigest": "sha256:ae8419cf4f5bdf3c9b82eed6de940b9d8fad2fe771464d420878de0e9790c72b",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.athaus-immobiliensuche.html",
           "artifactDigest": "sha256:ae8419cf4f5bdf3c9b82eed6de940b9d8fad2fe771464d420878de0e9790c72b",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.athaus-immobiliensuche/index.html",
           "artifactDigest": "sha256:ae8419cf4f5bdf3c9b82eed6de940b9d8fad2fe771464d420878de0e9790c72b",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:ae8419cf4f5bdf3c9b82eed6de940b9d8fad2fe771464d420878de0e9790c72b",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         }
       ]
     },
@@ -8213,38 +8951,38 @@
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.athaus-makler.json",
           "artifactDigest": "sha256:89fc5237c61aead6023e271fc7f521725be3d549e0a3de30ab6f19dac10fce32",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.athaus-makler.manifest.json",
           "artifactDigest": "sha256:89fc5237c61aead6023e271fc7f521725be3d549e0a3de30ab6f19dac10fce32",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.athaus-makler/index.json",
           "artifactDigest": "sha256:89fc5237c61aead6023e271fc7f521725be3d549e0a3de30ab6f19dac10fce32",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.athaus-makler.html",
           "artifactDigest": "sha256:89fc5237c61aead6023e271fc7f521725be3d549e0a3de30ab6f19dac10fce32",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.athaus-makler/index.html",
           "artifactDigest": "sha256:89fc5237c61aead6023e271fc7f521725be3d549e0a3de30ab6f19dac10fce32",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:89fc5237c61aead6023e271fc7f521725be3d549e0a3de30ab6f19dac10fce32",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         }
       ]
     },
@@ -8745,78 +9483,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.augmentev-fabric-verify.json",
-          "artifactDigest": "sha256:1811cbc683e6b9b3bb0faa4354a9e790ed89e32469ce35faa09156dcca338d32",
+          "artifactDigest": "sha256:a8d8d8f353a35c997c28d801cea586750b2f468d13af54c198f90557183a283a",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.augmentev-fabric-verify.manifest.json",
-          "artifactDigest": "sha256:1811cbc683e6b9b3bb0faa4354a9e790ed89e32469ce35faa09156dcca338d32",
+          "artifactDigest": "sha256:a8d8d8f353a35c997c28d801cea586750b2f468d13af54c198f90557183a283a",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.augmentev-fabric-verify/index.json",
-          "artifactDigest": "sha256:1811cbc683e6b9b3bb0faa4354a9e790ed89e32469ce35faa09156dcca338d32",
+          "artifactDigest": "sha256:a8d8d8f353a35c997c28d801cea586750b2f468d13af54c198f90557183a283a",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.augmentev-fabric-verify.html",
-          "artifactDigest": "sha256:1811cbc683e6b9b3bb0faa4354a9e790ed89e32469ce35faa09156dcca338d32",
+          "artifactDigest": "sha256:a8d8d8f353a35c997c28d801cea586750b2f468d13af54c198f90557183a283a",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.augmentev-fabric-verify/index.html",
-          "artifactDigest": "sha256:1811cbc683e6b9b3bb0faa4354a9e790ed89e32469ce35faa09156dcca338d32",
+          "artifactDigest": "sha256:a8d8d8f353a35c997c28d801cea586750b2f468d13af54c198f90557183a283a",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:1811cbc683e6b9b3bb0faa4354a9e790ed89e32469ce35faa09156dcca338d32",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        }
-      ]
-    },
-    {
-      "canonicalName": "mcp-registry/ai.augmentev-paseo",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.augmentev-paseo.json",
-          "artifactDigest": "sha256:5975b71c109affd476224a82ee0eb52b80de9cb9b270c55ceaaa886ada4b8372",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.augmentev-paseo.manifest.json",
-          "artifactDigest": "sha256:5975b71c109affd476224a82ee0eb52b80de9cb9b270c55ceaaa886ada4b8372",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.augmentev-paseo/index.json",
-          "artifactDigest": "sha256:5975b71c109affd476224a82ee0eb52b80de9cb9b270c55ceaaa886ada4b8372",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.augmentev-paseo.html",
-          "artifactDigest": "sha256:5975b71c109affd476224a82ee0eb52b80de9cb9b270c55ceaaa886ada4b8372",
-          "verdict": null,
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.augmentev-paseo/index.html",
-          "artifactDigest": "sha256:5975b71c109affd476224a82ee0eb52b80de9cb9b270c55ceaaa886ada4b8372",
-          "verdict": null,
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:5975b71c109affd476224a82ee0eb52b80de9cb9b270c55ceaaa886ada4b8372",
+          "artifactDigest": "sha256:a8d8d8f353a35c997c28d801cea586750b2f468d13af54c198f90557183a283a",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -9319,37 +10016,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.autonomad-travel.json",
-          "artifactDigest": "sha256:248ed373db653be6e447db25f627af65525fc9045d36792d2d3eb1d71df85c94",
+          "artifactDigest": "sha256:c3831692566427a1355f65463523c491948196aed9f1d428a57531ef954365ba",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.autonomad-travel.manifest.json",
-          "artifactDigest": "sha256:248ed373db653be6e447db25f627af65525fc9045d36792d2d3eb1d71df85c94",
+          "artifactDigest": "sha256:c3831692566427a1355f65463523c491948196aed9f1d428a57531ef954365ba",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.autonomad-travel/index.json",
-          "artifactDigest": "sha256:248ed373db653be6e447db25f627af65525fc9045d36792d2d3eb1d71df85c94",
+          "artifactDigest": "sha256:c3831692566427a1355f65463523c491948196aed9f1d428a57531ef954365ba",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.autonomad-travel.html",
-          "artifactDigest": "sha256:248ed373db653be6e447db25f627af65525fc9045d36792d2d3eb1d71df85c94",
+          "artifactDigest": "sha256:c3831692566427a1355f65463523c491948196aed9f1d428a57531ef954365ba",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.autonomad-travel/index.html",
-          "artifactDigest": "sha256:248ed373db653be6e447db25f627af65525fc9045d36792d2d3eb1d71df85c94",
+          "artifactDigest": "sha256:c3831692566427a1355f65463523c491948196aed9f1d428a57531ef954365ba",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:248ed373db653be6e447db25f627af65525fc9045d36792d2d3eb1d71df85c94",
+          "artifactDigest": "sha256:c3831692566427a1355f65463523c491948196aed9f1d428a57531ef954365ba",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -9689,38 +10386,38 @@
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.avasis-quant-research.json",
           "artifactDigest": "sha256:d9c94832e02557fffca48c811adee05a7e1c05043177e096d93b4d45f2dea7b0",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.avasis-quant-research.manifest.json",
           "artifactDigest": "sha256:d9c94832e02557fffca48c811adee05a7e1c05043177e096d93b4d45f2dea7b0",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.avasis-quant-research/index.json",
           "artifactDigest": "sha256:d9c94832e02557fffca48c811adee05a7e1c05043177e096d93b4d45f2dea7b0",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.avasis-quant-research.html",
           "artifactDigest": "sha256:d9c94832e02557fffca48c811adee05a7e1c05043177e096d93b4d45f2dea7b0",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.avasis-quant-research/index.html",
           "artifactDigest": "sha256:d9c94832e02557fffca48c811adee05a7e1c05043177e096d93b4d45f2dea7b0",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:d9c94832e02557fffca48c811adee05a7e1c05043177e096d93b4d45f2dea7b0",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         }
       ]
     },
@@ -9730,38 +10427,38 @@
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.avasis.agents-avasis.json",
           "artifactDigest": "sha256:e46706fcedff58ffc70db54f172fc2077b63c60994e8ded5bd978e1800241a4d",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.avasis.agents-avasis.manifest.json",
           "artifactDigest": "sha256:e46706fcedff58ffc70db54f172fc2077b63c60994e8ded5bd978e1800241a4d",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.avasis.agents-avasis/index.json",
           "artifactDigest": "sha256:e46706fcedff58ffc70db54f172fc2077b63c60994e8ded5bd978e1800241a4d",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.avasis.agents-avasis.html",
           "artifactDigest": "sha256:e46706fcedff58ffc70db54f172fc2077b63c60994e8ded5bd978e1800241a4d",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.avasis.agents-avasis/index.html",
           "artifactDigest": "sha256:e46706fcedff58ffc70db54f172fc2077b63c60994e8ded5bd978e1800241a4d",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:e46706fcedff58ffc70db54f172fc2077b63c60994e8ded5bd978e1800241a4d",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         }
       ]
     },
@@ -11939,47 +12636,6 @@
       ]
     },
     {
-      "canonicalName": "mcp-registry/ai.bolthub-mcp",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.bolthub-mcp.json",
-          "artifactDigest": "sha256:3c427865ef07cb8754340134d5afe06c53b98ab889b2d2db6631f80ca328666e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.bolthub-mcp.manifest.json",
-          "artifactDigest": "sha256:3c427865ef07cb8754340134d5afe06c53b98ab889b2d2db6631f80ca328666e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.bolthub-mcp/index.json",
-          "artifactDigest": "sha256:3c427865ef07cb8754340134d5afe06c53b98ab889b2d2db6631f80ca328666e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.bolthub-mcp.html",
-          "artifactDigest": "sha256:3c427865ef07cb8754340134d5afe06c53b98ab889b2d2db6631f80ca328666e",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.bolthub-mcp/index.html",
-          "artifactDigest": "sha256:3c427865ef07cb8754340134d5afe06c53b98ab889b2d2db6631f80ca328666e",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:3c427865ef07cb8754340134d5afe06c53b98ab889b2d2db6631f80ca328666e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        }
-      ]
-    },
-    {
       "canonicalName": "mcp-registry/ai.boolsai-directory",
       "surfaces": [
         {
@@ -12103,82 +12759,41 @@
       ]
     },
     {
-      "canonicalName": "mcp-registry/ai.boolsai-signals",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.boolsai-signals.json",
-          "artifactDigest": "sha256:d2b9b18c819987490389ba3feaa1759b5a5cb0b61f42620e99283a7445adb6f0",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.boolsai-signals.manifest.json",
-          "artifactDigest": "sha256:d2b9b18c819987490389ba3feaa1759b5a5cb0b61f42620e99283a7445adb6f0",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.boolsai-signals/index.json",
-          "artifactDigest": "sha256:d2b9b18c819987490389ba3feaa1759b5a5cb0b61f42620e99283a7445adb6f0",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.boolsai-signals.html",
-          "artifactDigest": "sha256:d2b9b18c819987490389ba3feaa1759b5a5cb0b61f42620e99283a7445adb6f0",
-          "verdict": null,
-          "verdictLabel": "Insufficient evidence"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.boolsai-signals/index.html",
-          "artifactDigest": "sha256:d2b9b18c819987490389ba3feaa1759b5a5cb0b61f42620e99283a7445adb6f0",
-          "verdict": null,
-          "verdictLabel": "Insufficient evidence"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:d2b9b18c819987490389ba3feaa1759b5a5cb0b61f42620e99283a7445adb6f0",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
-        }
-      ]
-    },
-    {
       "canonicalName": "mcp-registry/ai.borealhost-mcp",
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.borealhost-mcp.json",
-          "artifactDigest": "sha256:6ab7bb9466249e74c42e7e452c21f416982f456852596f4c160603b5c069128f",
+          "artifactDigest": "sha256:d9d5ef30e1d35027f77c3a909d5d61d5dc8075881fc024c42d3d32a29e895c9b",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.borealhost-mcp.manifest.json",
-          "artifactDigest": "sha256:6ab7bb9466249e74c42e7e452c21f416982f456852596f4c160603b5c069128f",
+          "artifactDigest": "sha256:d9d5ef30e1d35027f77c3a909d5d61d5dc8075881fc024c42d3d32a29e895c9b",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.borealhost-mcp/index.json",
-          "artifactDigest": "sha256:6ab7bb9466249e74c42e7e452c21f416982f456852596f4c160603b5c069128f",
+          "artifactDigest": "sha256:d9d5ef30e1d35027f77c3a909d5d61d5dc8075881fc024c42d3d32a29e895c9b",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.borealhost-mcp.html",
-          "artifactDigest": "sha256:6ab7bb9466249e74c42e7e452c21f416982f456852596f4c160603b5c069128f",
+          "artifactDigest": "sha256:d9d5ef30e1d35027f77c3a909d5d61d5dc8075881fc024c42d3d32a29e895c9b",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.borealhost-mcp/index.html",
-          "artifactDigest": "sha256:6ab7bb9466249e74c42e7e452c21f416982f456852596f4c160603b5c069128f",
+          "artifactDigest": "sha256:d9d5ef30e1d35027f77c3a909d5d61d5dc8075881fc024c42d3d32a29e895c9b",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:6ab7bb9466249e74c42e7e452c21f416982f456852596f4c160603b5c069128f",
+          "artifactDigest": "sha256:d9d5ef30e1d35027f77c3a909d5d61d5dc8075881fc024c42d3d32a29e895c9b",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -12271,37 +12886,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.bourdon-bourdon.json",
-          "artifactDigest": "sha256:25f09ff690ae3217e54b3e71ebd4419bde1a4c5036a2cce4a2216fe4433588ec",
+          "artifactDigest": "sha256:feb6621280e07ad63e5464e0b192a1c3e74b29a94892c449908ee7c234e34299",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.bourdon-bourdon.manifest.json",
-          "artifactDigest": "sha256:25f09ff690ae3217e54b3e71ebd4419bde1a4c5036a2cce4a2216fe4433588ec",
+          "artifactDigest": "sha256:feb6621280e07ad63e5464e0b192a1c3e74b29a94892c449908ee7c234e34299",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.bourdon-bourdon/index.json",
-          "artifactDigest": "sha256:25f09ff690ae3217e54b3e71ebd4419bde1a4c5036a2cce4a2216fe4433588ec",
+          "artifactDigest": "sha256:feb6621280e07ad63e5464e0b192a1c3e74b29a94892c449908ee7c234e34299",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.bourdon-bourdon.html",
-          "artifactDigest": "sha256:25f09ff690ae3217e54b3e71ebd4419bde1a4c5036a2cce4a2216fe4433588ec",
+          "artifactDigest": "sha256:feb6621280e07ad63e5464e0b192a1c3e74b29a94892c449908ee7c234e34299",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.bourdon-bourdon/index.html",
-          "artifactDigest": "sha256:25f09ff690ae3217e54b3e71ebd4419bde1a4c5036a2cce4a2216fe4433588ec",
+          "artifactDigest": "sha256:feb6621280e07ad63e5464e0b192a1c3e74b29a94892c449908ee7c234e34299",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:25f09ff690ae3217e54b3e71ebd4419bde1a4c5036a2cce4a2216fe4433588ec",
+          "artifactDigest": "sha256:feb6621280e07ad63e5464e0b192a1c3e74b29a94892c449908ee7c234e34299",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         }
@@ -12312,37 +12927,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.bowmark-bowmark.json",
-          "artifactDigest": "sha256:aee1f3c1f67b0c694e466ee1dd0d940320417344d93e2fcf97cab56d4c7f0224",
+          "artifactDigest": "sha256:6e3d75d79c091b9b214380ba8f38a89d00e7358301376e8b2b5e5f3f5512d189",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.bowmark-bowmark.manifest.json",
-          "artifactDigest": "sha256:aee1f3c1f67b0c694e466ee1dd0d940320417344d93e2fcf97cab56d4c7f0224",
+          "artifactDigest": "sha256:6e3d75d79c091b9b214380ba8f38a89d00e7358301376e8b2b5e5f3f5512d189",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.bowmark-bowmark/index.json",
-          "artifactDigest": "sha256:aee1f3c1f67b0c694e466ee1dd0d940320417344d93e2fcf97cab56d4c7f0224",
+          "artifactDigest": "sha256:6e3d75d79c091b9b214380ba8f38a89d00e7358301376e8b2b5e5f3f5512d189",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.bowmark-bowmark.html",
-          "artifactDigest": "sha256:aee1f3c1f67b0c694e466ee1dd0d940320417344d93e2fcf97cab56d4c7f0224",
+          "artifactDigest": "sha256:6e3d75d79c091b9b214380ba8f38a89d00e7358301376e8b2b5e5f3f5512d189",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.bowmark-bowmark/index.html",
-          "artifactDigest": "sha256:aee1f3c1f67b0c694e466ee1dd0d940320417344d93e2fcf97cab56d4c7f0224",
+          "artifactDigest": "sha256:6e3d75d79c091b9b214380ba8f38a89d00e7358301376e8b2b5e5f3f5512d189",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:aee1f3c1f67b0c694e466ee1dd0d940320417344d93e2fcf97cab56d4c7f0224",
+          "artifactDigest": "sha256:6e3d75d79c091b9b214380ba8f38a89d00e7358301376e8b2b5e5f3f5512d189",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -13009,39 +13624,39 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.callmcp-server.json",
-          "artifactDigest": "sha256:503628fdfb09400549bd705198c687a10c2aaf0153014fb58291556e7c4f58de",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
+          "artifactDigest": "sha256:81bd2257ee9ccbc7195ae9088301dbb51af16cd72d27d6271a70fa8c168ba033",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.callmcp-server.manifest.json",
-          "artifactDigest": "sha256:503628fdfb09400549bd705198c687a10c2aaf0153014fb58291556e7c4f58de",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
+          "artifactDigest": "sha256:81bd2257ee9ccbc7195ae9088301dbb51af16cd72d27d6271a70fa8c168ba033",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.callmcp-server/index.json",
-          "artifactDigest": "sha256:503628fdfb09400549bd705198c687a10c2aaf0153014fb58291556e7c4f58de",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
+          "artifactDigest": "sha256:81bd2257ee9ccbc7195ae9088301dbb51af16cd72d27d6271a70fa8c168ba033",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.callmcp-server.html",
-          "artifactDigest": "sha256:503628fdfb09400549bd705198c687a10c2aaf0153014fb58291556e7c4f58de",
+          "artifactDigest": "sha256:81bd2257ee9ccbc7195ae9088301dbb51af16cd72d27d6271a70fa8c168ba033",
           "verdict": null,
-          "verdictLabel": "No blockers observed"
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.callmcp-server/index.html",
-          "artifactDigest": "sha256:503628fdfb09400549bd705198c687a10c2aaf0153014fb58291556e7c4f58de",
+          "artifactDigest": "sha256:81bd2257ee9ccbc7195ae9088301dbb51af16cd72d27d6271a70fa8c168ba033",
           "verdict": null,
-          "verdictLabel": "No blockers observed"
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:503628fdfb09400549bd705198c687a10c2aaf0153014fb58291556e7c4f58de",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
+          "artifactDigest": "sha256:81bd2257ee9ccbc7195ae9088301dbb51af16cd72d27d6271a70fa8c168ba033",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         }
       ]
     },
@@ -13378,39 +13993,39 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.certscore-mcp.json",
-          "artifactDigest": "sha256:5d9b4b261877ad13a473b0f8b5412bcc8fc6cbb3e30dee0a1a0b79ef35f656a3",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
+          "artifactDigest": "sha256:eb8f58af1e161fd9ae1350ba8b472a14c35d3534be224bc6ae972fedad2dbc5c",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.certscore-mcp.manifest.json",
-          "artifactDigest": "sha256:5d9b4b261877ad13a473b0f8b5412bcc8fc6cbb3e30dee0a1a0b79ef35f656a3",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
+          "artifactDigest": "sha256:eb8f58af1e161fd9ae1350ba8b472a14c35d3534be224bc6ae972fedad2dbc5c",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.certscore-mcp/index.json",
-          "artifactDigest": "sha256:5d9b4b261877ad13a473b0f8b5412bcc8fc6cbb3e30dee0a1a0b79ef35f656a3",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
+          "artifactDigest": "sha256:eb8f58af1e161fd9ae1350ba8b472a14c35d3534be224bc6ae972fedad2dbc5c",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.certscore-mcp.html",
-          "artifactDigest": "sha256:5d9b4b261877ad13a473b0f8b5412bcc8fc6cbb3e30dee0a1a0b79ef35f656a3",
+          "artifactDigest": "sha256:eb8f58af1e161fd9ae1350ba8b472a14c35d3534be224bc6ae972fedad2dbc5c",
           "verdict": null,
-          "verdictLabel": "No blockers observed"
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.certscore-mcp/index.html",
-          "artifactDigest": "sha256:5d9b4b261877ad13a473b0f8b5412bcc8fc6cbb3e30dee0a1a0b79ef35f656a3",
+          "artifactDigest": "sha256:eb8f58af1e161fd9ae1350ba8b472a14c35d3534be224bc6ae972fedad2dbc5c",
           "verdict": null,
-          "verdictLabel": "No blockers observed"
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:5d9b4b261877ad13a473b0f8b5412bcc8fc6cbb3e30dee0a1a0b79ef35f656a3",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
+          "artifactDigest": "sha256:eb8f58af1e161fd9ae1350ba8b472a14c35d3534be224bc6ae972fedad2dbc5c",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         }
       ]
     },
@@ -13747,37 +14362,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.chronary-mcp.json",
-          "artifactDigest": "sha256:47f39c700c33d8740aa1ba41491a8d7e00a3586267ea3881dc2dd8d5c387b89c",
+          "artifactDigest": "sha256:64e7de2fc35cb455506e0f3837ba86bc03e974548c7f42ed995f61df48e1f217",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.chronary-mcp.manifest.json",
-          "artifactDigest": "sha256:47f39c700c33d8740aa1ba41491a8d7e00a3586267ea3881dc2dd8d5c387b89c",
+          "artifactDigest": "sha256:64e7de2fc35cb455506e0f3837ba86bc03e974548c7f42ed995f61df48e1f217",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.chronary-mcp/index.json",
-          "artifactDigest": "sha256:47f39c700c33d8740aa1ba41491a8d7e00a3586267ea3881dc2dd8d5c387b89c",
+          "artifactDigest": "sha256:64e7de2fc35cb455506e0f3837ba86bc03e974548c7f42ed995f61df48e1f217",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.chronary-mcp.html",
-          "artifactDigest": "sha256:47f39c700c33d8740aa1ba41491a8d7e00a3586267ea3881dc2dd8d5c387b89c",
+          "artifactDigest": "sha256:64e7de2fc35cb455506e0f3837ba86bc03e974548c7f42ed995f61df48e1f217",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.chronary-mcp/index.html",
-          "artifactDigest": "sha256:47f39c700c33d8740aa1ba41491a8d7e00a3586267ea3881dc2dd8d5c387b89c",
+          "artifactDigest": "sha256:64e7de2fc35cb455506e0f3837ba86bc03e974548c7f42ed995f61df48e1f217",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:47f39c700c33d8740aa1ba41491a8d7e00a3586267ea3881dc2dd8d5c387b89c",
+          "artifactDigest": "sha256:64e7de2fc35cb455506e0f3837ba86bc03e974548c7f42ed995f61df48e1f217",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -14034,37 +14649,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.clawfetch-mcp.json",
-          "artifactDigest": "sha256:550147964c245dbf66f8f505e88a7dca363c080f334d4d2c5102c716e25cc0df",
+          "artifactDigest": "sha256:cfaf2cdfd1318a371a365f0db65433593eee0fe4952d7bad833d4367407cedfd",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.clawfetch-mcp.manifest.json",
-          "artifactDigest": "sha256:550147964c245dbf66f8f505e88a7dca363c080f334d4d2c5102c716e25cc0df",
+          "artifactDigest": "sha256:cfaf2cdfd1318a371a365f0db65433593eee0fe4952d7bad833d4367407cedfd",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.clawfetch-mcp/index.json",
-          "artifactDigest": "sha256:550147964c245dbf66f8f505e88a7dca363c080f334d4d2c5102c716e25cc0df",
+          "artifactDigest": "sha256:cfaf2cdfd1318a371a365f0db65433593eee0fe4952d7bad833d4367407cedfd",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.clawfetch-mcp.html",
-          "artifactDigest": "sha256:550147964c245dbf66f8f505e88a7dca363c080f334d4d2c5102c716e25cc0df",
+          "artifactDigest": "sha256:cfaf2cdfd1318a371a365f0db65433593eee0fe4952d7bad833d4367407cedfd",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.clawfetch-mcp/index.html",
-          "artifactDigest": "sha256:550147964c245dbf66f8f505e88a7dca363c080f334d4d2c5102c716e25cc0df",
+          "artifactDigest": "sha256:cfaf2cdfd1318a371a365f0db65433593eee0fe4952d7bad833d4367407cedfd",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:550147964c245dbf66f8f505e88a7dca363c080f334d4d2c5102c716e25cc0df",
+          "artifactDigest": "sha256:cfaf2cdfd1318a371a365f0db65433593eee0fe4952d7bad833d4367407cedfd",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         }
@@ -14649,37 +15264,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.codenib-codenib.json",
-          "artifactDigest": "sha256:eff98685439d56b82d790a4f2fe087f04c5885088636d445cf8c04a7941ef5cf",
+          "artifactDigest": "sha256:f55c978173a44a2f35680fa6099e59b3dee523b5a3fa3032fd354ea5b1f0d013",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.codenib-codenib.manifest.json",
-          "artifactDigest": "sha256:eff98685439d56b82d790a4f2fe087f04c5885088636d445cf8c04a7941ef5cf",
+          "artifactDigest": "sha256:f55c978173a44a2f35680fa6099e59b3dee523b5a3fa3032fd354ea5b1f0d013",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.codenib-codenib/index.json",
-          "artifactDigest": "sha256:eff98685439d56b82d790a4f2fe087f04c5885088636d445cf8c04a7941ef5cf",
+          "artifactDigest": "sha256:f55c978173a44a2f35680fa6099e59b3dee523b5a3fa3032fd354ea5b1f0d013",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.codenib-codenib.html",
-          "artifactDigest": "sha256:eff98685439d56b82d790a4f2fe087f04c5885088636d445cf8c04a7941ef5cf",
+          "artifactDigest": "sha256:f55c978173a44a2f35680fa6099e59b3dee523b5a3fa3032fd354ea5b1f0d013",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.codenib-codenib/index.html",
-          "artifactDigest": "sha256:eff98685439d56b82d790a4f2fe087f04c5885088636d445cf8c04a7941ef5cf",
+          "artifactDigest": "sha256:f55c978173a44a2f35680fa6099e59b3dee523b5a3fa3032fd354ea5b1f0d013",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:eff98685439d56b82d790a4f2fe087f04c5885088636d445cf8c04a7941ef5cf",
+          "artifactDigest": "sha256:f55c978173a44a2f35680fa6099e59b3dee523b5a3fa3032fd354ea5b1f0d013",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         }
@@ -14731,37 +15346,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.coingraph-coingraph.json",
-          "artifactDigest": "sha256:334311c624275d4850885363f50f1a23f1733dad93575f26748de22659a34a7c",
+          "artifactDigest": "sha256:3f17a18e2e8ee1d4eb7665f468d3266d2e42393bd51d87bd53fad5845f9636a3",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.coingraph-coingraph.manifest.json",
-          "artifactDigest": "sha256:334311c624275d4850885363f50f1a23f1733dad93575f26748de22659a34a7c",
+          "artifactDigest": "sha256:3f17a18e2e8ee1d4eb7665f468d3266d2e42393bd51d87bd53fad5845f9636a3",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.coingraph-coingraph/index.json",
-          "artifactDigest": "sha256:334311c624275d4850885363f50f1a23f1733dad93575f26748de22659a34a7c",
+          "artifactDigest": "sha256:3f17a18e2e8ee1d4eb7665f468d3266d2e42393bd51d87bd53fad5845f9636a3",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.coingraph-coingraph.html",
-          "artifactDigest": "sha256:334311c624275d4850885363f50f1a23f1733dad93575f26748de22659a34a7c",
+          "artifactDigest": "sha256:3f17a18e2e8ee1d4eb7665f468d3266d2e42393bd51d87bd53fad5845f9636a3",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.coingraph-coingraph/index.html",
-          "artifactDigest": "sha256:334311c624275d4850885363f50f1a23f1733dad93575f26748de22659a34a7c",
+          "artifactDigest": "sha256:3f17a18e2e8ee1d4eb7665f468d3266d2e42393bd51d87bd53fad5845f9636a3",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:334311c624275d4850885363f50f1a23f1733dad93575f26748de22659a34a7c",
+          "artifactDigest": "sha256:3f17a18e2e8ee1d4eb7665f468d3266d2e42393bd51d87bd53fad5845f9636a3",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -14937,38 +15552,38 @@
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.com.mcp-lenny-rachitsky-podcast.json",
           "artifactDigest": "sha256:93b362af2edcf7752ad084d4795fec82afbdcea421d3348b135c812a94aee2e1",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.com.mcp-lenny-rachitsky-podcast.manifest.json",
           "artifactDigest": "sha256:93b362af2edcf7752ad084d4795fec82afbdcea421d3348b135c812a94aee2e1",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.com.mcp-lenny-rachitsky-podcast/index.json",
           "artifactDigest": "sha256:93b362af2edcf7752ad084d4795fec82afbdcea421d3348b135c812a94aee2e1",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.com.mcp-lenny-rachitsky-podcast.html",
           "artifactDigest": "sha256:93b362af2edcf7752ad084d4795fec82afbdcea421d3348b135c812a94aee2e1",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.com.mcp-lenny-rachitsky-podcast/index.html",
           "artifactDigest": "sha256:93b362af2edcf7752ad084d4795fec82afbdcea421d3348b135c812a94aee2e1",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:93b362af2edcf7752ad084d4795fec82afbdcea421d3348b135c812a94aee2e1",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         }
       ]
     },
@@ -16162,47 +16777,6 @@
       ]
     },
     {
-      "canonicalName": "mcp-registry/ai.creationloop-creationloop",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.creationloop-creationloop.json",
-          "artifactDigest": "sha256:e96f8a7b82c6c12a103968fed134cad8d97e9b6048fb5b7e89980cbd8455d6b0",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.creationloop-creationloop.manifest.json",
-          "artifactDigest": "sha256:e96f8a7b82c6c12a103968fed134cad8d97e9b6048fb5b7e89980cbd8455d6b0",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.creationloop-creationloop/index.json",
-          "artifactDigest": "sha256:e96f8a7b82c6c12a103968fed134cad8d97e9b6048fb5b7e89980cbd8455d6b0",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.creationloop-creationloop.html",
-          "artifactDigest": "sha256:e96f8a7b82c6c12a103968fed134cad8d97e9b6048fb5b7e89980cbd8455d6b0",
-          "verdict": null,
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.creationloop-creationloop/index.html",
-          "artifactDigest": "sha256:e96f8a7b82c6c12a103968fed134cad8d97e9b6048fb5b7e89980cbd8455d6b0",
-          "verdict": null,
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:e96f8a7b82c6c12a103968fed134cad8d97e9b6048fb5b7e89980cbd8455d6b0",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        }
-      ]
-    },
-    {
       "canonicalName": "mcp-registry/ai.creativescope-creative-intelligence",
       "surfaces": [
         {
@@ -16741,38 +17315,38 @@
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.datamerge-mcp.json",
           "artifactDigest": "sha256:a6bee6c1055aa68ec1178767a65692526ef282694936036eb1834e1c11e7f840",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.datamerge-mcp.manifest.json",
           "artifactDigest": "sha256:a6bee6c1055aa68ec1178767a65692526ef282694936036eb1834e1c11e7f840",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.datamerge-mcp/index.json",
           "artifactDigest": "sha256:a6bee6c1055aa68ec1178767a65692526ef282694936036eb1834e1c11e7f840",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.datamerge-mcp.html",
           "artifactDigest": "sha256:a6bee6c1055aa68ec1178767a65692526ef282694936036eb1834e1c11e7f840",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.datamerge-mcp/index.html",
           "artifactDigest": "sha256:a6bee6c1055aa68ec1178767a65692526ef282694936036eb1834e1c11e7f840",
           "verdict": null,
-          "verdictLabel": "Review required"
+          "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:a6bee6c1055aa68ec1178767a65692526ef282694936036eb1834e1c11e7f840",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
+          "verdict": "UNKNOWN",
+          "verdictLabel": "Insufficient evidence"
         }
       ]
     },
@@ -16945,37 +17519,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.decimal-registry.json",
-          "artifactDigest": "sha256:eeeb68ce4573b167e281f9cb493f68bfb36511279e195d898c0686342000f916",
+          "artifactDigest": "sha256:c2376698f312a5d789c40fa470a6430cbc6e77d02585522e5cb611a7ab9169cc",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.decimal-registry.manifest.json",
-          "artifactDigest": "sha256:eeeb68ce4573b167e281f9cb493f68bfb36511279e195d898c0686342000f916",
+          "artifactDigest": "sha256:c2376698f312a5d789c40fa470a6430cbc6e77d02585522e5cb611a7ab9169cc",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.decimal-registry/index.json",
-          "artifactDigest": "sha256:eeeb68ce4573b167e281f9cb493f68bfb36511279e195d898c0686342000f916",
+          "artifactDigest": "sha256:c2376698f312a5d789c40fa470a6430cbc6e77d02585522e5cb611a7ab9169cc",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.decimal-registry.html",
-          "artifactDigest": "sha256:eeeb68ce4573b167e281f9cb493f68bfb36511279e195d898c0686342000f916",
+          "artifactDigest": "sha256:c2376698f312a5d789c40fa470a6430cbc6e77d02585522e5cb611a7ab9169cc",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.decimal-registry/index.html",
-          "artifactDigest": "sha256:eeeb68ce4573b167e281f9cb493f68bfb36511279e195d898c0686342000f916",
+          "artifactDigest": "sha256:c2376698f312a5d789c40fa470a6430cbc6e77d02585522e5cb611a7ab9169cc",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:eeeb68ce4573b167e281f9cb493f68bfb36511279e195d898c0686342000f916",
+          "artifactDigest": "sha256:c2376698f312a5d789c40fa470a6430cbc6e77d02585522e5cb611a7ab9169cc",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         }
@@ -17597,88 +18171,6 @@
       ]
     },
     {
-      "canonicalName": "mcp-registry/ai.dinglebear-apprise-rmcp",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-apprise-rmcp.json",
-          "artifactDigest": "sha256:81eaf40c4b1a7f7a4aa4c0ce3fbd63fa29402668a887b9641d78970053b90304",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-apprise-rmcp.manifest.json",
-          "artifactDigest": "sha256:81eaf40c4b1a7f7a4aa4c0ce3fbd63fa29402668a887b9641d78970053b90304",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-apprise-rmcp/index.json",
-          "artifactDigest": "sha256:81eaf40c4b1a7f7a4aa4c0ce3fbd63fa29402668a887b9641d78970053b90304",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-apprise-rmcp.html",
-          "artifactDigest": "sha256:81eaf40c4b1a7f7a4aa4c0ce3fbd63fa29402668a887b9641d78970053b90304",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-apprise-rmcp/index.html",
-          "artifactDigest": "sha256:81eaf40c4b1a7f7a4aa4c0ce3fbd63fa29402668a887b9641d78970053b90304",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:81eaf40c4b1a7f7a4aa4c0ce3fbd63fa29402668a887b9641d78970053b90304",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        }
-      ]
-    },
-    {
-      "canonicalName": "mcp-registry/ai.dinglebear-arcane-rmcp",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-arcane-rmcp.json",
-          "artifactDigest": "sha256:3ba1235d1b4c5379f828178522e7d61fe6e42b5575e43d5fdc5da9cc9b3e957e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-arcane-rmcp.manifest.json",
-          "artifactDigest": "sha256:3ba1235d1b4c5379f828178522e7d61fe6e42b5575e43d5fdc5da9cc9b3e957e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-arcane-rmcp/index.json",
-          "artifactDigest": "sha256:3ba1235d1b4c5379f828178522e7d61fe6e42b5575e43d5fdc5da9cc9b3e957e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-arcane-rmcp.html",
-          "artifactDigest": "sha256:3ba1235d1b4c5379f828178522e7d61fe6e42b5575e43d5fdc5da9cc9b3e957e",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-arcane-rmcp/index.html",
-          "artifactDigest": "sha256:3ba1235d1b4c5379f828178522e7d61fe6e42b5575e43d5fdc5da9cc9b3e957e",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:3ba1235d1b4c5379f828178522e7d61fe6e42b5575e43d5fdc5da9cc9b3e957e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        }
-      ]
-    },
-    {
       "canonicalName": "mcp-registry/ai.dinglebear-cortex",
       "surfaces": [
         {
@@ -17720,123 +18212,41 @@
       ]
     },
     {
-      "canonicalName": "mcp-registry/ai.dinglebear-cortex-rmcp",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-cortex-rmcp.json",
-          "artifactDigest": "sha256:9e22105b72c4b161c9cb8dd932c1564e4afc7b9ff3e77bff829c5615517f9445",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-cortex-rmcp.manifest.json",
-          "artifactDigest": "sha256:9e22105b72c4b161c9cb8dd932c1564e4afc7b9ff3e77bff829c5615517f9445",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-cortex-rmcp/index.json",
-          "artifactDigest": "sha256:9e22105b72c4b161c9cb8dd932c1564e4afc7b9ff3e77bff829c5615517f9445",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-cortex-rmcp.html",
-          "artifactDigest": "sha256:9e22105b72c4b161c9cb8dd932c1564e4afc7b9ff3e77bff829c5615517f9445",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-cortex-rmcp/index.html",
-          "artifactDigest": "sha256:9e22105b72c4b161c9cb8dd932c1564e4afc7b9ff3e77bff829c5615517f9445",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:9e22105b72c4b161c9cb8dd932c1564e4afc7b9ff3e77bff829c5615517f9445",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        }
-      ]
-    },
-    {
-      "canonicalName": "mcp-registry/ai.dinglebear-gotify-rmcp",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-gotify-rmcp.json",
-          "artifactDigest": "sha256:8579b28bc775d5d14c22cab7c29f26ede0946eaa32588c7b29db595f1ea2903b",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-gotify-rmcp.manifest.json",
-          "artifactDigest": "sha256:8579b28bc775d5d14c22cab7c29f26ede0946eaa32588c7b29db595f1ea2903b",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-gotify-rmcp/index.json",
-          "artifactDigest": "sha256:8579b28bc775d5d14c22cab7c29f26ede0946eaa32588c7b29db595f1ea2903b",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-gotify-rmcp.html",
-          "artifactDigest": "sha256:8579b28bc775d5d14c22cab7c29f26ede0946eaa32588c7b29db595f1ea2903b",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-gotify-rmcp/index.html",
-          "artifactDigest": "sha256:8579b28bc775d5d14c22cab7c29f26ede0946eaa32588c7b29db595f1ea2903b",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:8579b28bc775d5d14c22cab7c29f26ede0946eaa32588c7b29db595f1ea2903b",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        }
-      ]
-    },
-    {
       "canonicalName": "mcp-registry/ai.dinglebear-labby",
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-labby.json",
-          "artifactDigest": "sha256:27eec39edea6044d675f4a7400a60af6a4f0ccda5aad188ff7c7f6b80a5fa039",
+          "artifactDigest": "sha256:110ca9e41f44cb67c9296f30bc1cb8601f83ecac9363caa19f8b307b37f86c3e",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-labby.manifest.json",
-          "artifactDigest": "sha256:27eec39edea6044d675f4a7400a60af6a4f0ccda5aad188ff7c7f6b80a5fa039",
+          "artifactDigest": "sha256:110ca9e41f44cb67c9296f30bc1cb8601f83ecac9363caa19f8b307b37f86c3e",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-labby/index.json",
-          "artifactDigest": "sha256:27eec39edea6044d675f4a7400a60af6a4f0ccda5aad188ff7c7f6b80a5fa039",
+          "artifactDigest": "sha256:110ca9e41f44cb67c9296f30bc1cb8601f83ecac9363caa19f8b307b37f86c3e",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-labby.html",
-          "artifactDigest": "sha256:27eec39edea6044d675f4a7400a60af6a4f0ccda5aad188ff7c7f6b80a5fa039",
+          "artifactDigest": "sha256:110ca9e41f44cb67c9296f30bc1cb8601f83ecac9363caa19f8b307b37f86c3e",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-labby/index.html",
-          "artifactDigest": "sha256:27eec39edea6044d675f4a7400a60af6a4f0ccda5aad188ff7c7f6b80a5fa039",
+          "artifactDigest": "sha256:110ca9e41f44cb67c9296f30bc1cb8601f83ecac9363caa19f8b307b37f86c3e",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:27eec39edea6044d675f4a7400a60af6a4f0ccda5aad188ff7c7f6b80a5fa039",
+          "artifactDigest": "sha256:110ca9e41f44cb67c9296f30bc1cb8601f83ecac9363caa19f8b307b37f86c3e",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         }
@@ -18171,129 +18581,6 @@
       ]
     },
     {
-      "canonicalName": "mcp-registry/ai.dinglebear-synapse-rmcp",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-synapse-rmcp.json",
-          "artifactDigest": "sha256:5f31c17f76b3d9caced553abb018bbfd54e1c1d0a5b4912269c6ae59cf09000e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-synapse-rmcp.manifest.json",
-          "artifactDigest": "sha256:5f31c17f76b3d9caced553abb018bbfd54e1c1d0a5b4912269c6ae59cf09000e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-synapse-rmcp/index.json",
-          "artifactDigest": "sha256:5f31c17f76b3d9caced553abb018bbfd54e1c1d0a5b4912269c6ae59cf09000e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-synapse-rmcp.html",
-          "artifactDigest": "sha256:5f31c17f76b3d9caced553abb018bbfd54e1c1d0a5b4912269c6ae59cf09000e",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-synapse-rmcp/index.html",
-          "artifactDigest": "sha256:5f31c17f76b3d9caced553abb018bbfd54e1c1d0a5b4912269c6ae59cf09000e",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:5f31c17f76b3d9caced553abb018bbfd54e1c1d0a5b4912269c6ae59cf09000e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        }
-      ]
-    },
-    {
-      "canonicalName": "mcp-registry/ai.dinglebear-tailscale-rmcp",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-tailscale-rmcp.json",
-          "artifactDigest": "sha256:da303dfd6491f3872e763dfbeef000d55471605e1f15d4e06fed120036a3902b",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-tailscale-rmcp.manifest.json",
-          "artifactDigest": "sha256:da303dfd6491f3872e763dfbeef000d55471605e1f15d4e06fed120036a3902b",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-tailscale-rmcp/index.json",
-          "artifactDigest": "sha256:da303dfd6491f3872e763dfbeef000d55471605e1f15d4e06fed120036a3902b",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-tailscale-rmcp.html",
-          "artifactDigest": "sha256:da303dfd6491f3872e763dfbeef000d55471605e1f15d4e06fed120036a3902b",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-tailscale-rmcp/index.html",
-          "artifactDigest": "sha256:da303dfd6491f3872e763dfbeef000d55471605e1f15d4e06fed120036a3902b",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:da303dfd6491f3872e763dfbeef000d55471605e1f15d4e06fed120036a3902b",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        }
-      ]
-    },
-    {
-      "canonicalName": "mcp-registry/ai.dinglebear-unifi-rmcp",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-unifi-rmcp.json",
-          "artifactDigest": "sha256:80ad83cb6ceda5a374e3f900c968320dba2b46f7ef49c0b6be1188bd54612415",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-unifi-rmcp.manifest.json",
-          "artifactDigest": "sha256:80ad83cb6ceda5a374e3f900c968320dba2b46f7ef49c0b6be1188bd54612415",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-unifi-rmcp/index.json",
-          "artifactDigest": "sha256:80ad83cb6ceda5a374e3f900c968320dba2b46f7ef49c0b6be1188bd54612415",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-unifi-rmcp.html",
-          "artifactDigest": "sha256:80ad83cb6ceda5a374e3f900c968320dba2b46f7ef49c0b6be1188bd54612415",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-unifi-rmcp/index.html",
-          "artifactDigest": "sha256:80ad83cb6ceda5a374e3f900c968320dba2b46f7ef49c0b6be1188bd54612415",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:80ad83cb6ceda5a374e3f900c968320dba2b46f7ef49c0b6be1188bd54612415",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        }
-      ]
-    },
-    {
       "canonicalName": "mcp-registry/ai.dinglebear-unraid",
       "surfaces": [
         {
@@ -18376,47 +18663,6 @@
       ]
     },
     {
-      "canonicalName": "mcp-registry/ai.dinglebear-unraid-rmcp",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-unraid-rmcp.json",
-          "artifactDigest": "sha256:6f6b7b19dc0a86c8a0e6fa660ac69aa749149a26675a9a50088afbcfa5f8612a",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-unraid-rmcp.manifest.json",
-          "artifactDigest": "sha256:6f6b7b19dc0a86c8a0e6fa660ac69aa749149a26675a9a50088afbcfa5f8612a",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-unraid-rmcp/index.json",
-          "artifactDigest": "sha256:6f6b7b19dc0a86c8a0e6fa660ac69aa749149a26675a9a50088afbcfa5f8612a",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-unraid-rmcp.html",
-          "artifactDigest": "sha256:6f6b7b19dc0a86c8a0e6fa660ac69aa749149a26675a9a50088afbcfa5f8612a",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-unraid-rmcp/index.html",
-          "artifactDigest": "sha256:6f6b7b19dc0a86c8a0e6fa660ac69aa749149a26675a9a50088afbcfa5f8612a",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:6f6b7b19dc0a86c8a0e6fa660ac69aa749149a26675a9a50088afbcfa5f8612a",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        }
-      ]
-    },
-    {
       "canonicalName": "mcp-registry/ai.dinglebear-yarr",
       "surfaces": [
         {
@@ -18452,88 +18698,6 @@
         {
           "surface": "apps/web/public/trust/lookup-index.json",
           "artifactDigest": "sha256:004e590fdce3e969d107f224629c8bd02a983fb175da802ccc19b0d36ace9861",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        }
-      ]
-    },
-    {
-      "canonicalName": "mcp-registry/ai.dinglebear-yarr-mcp",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-yarr-mcp.json",
-          "artifactDigest": "sha256:ae8477fc4c0f85d5105b11f312f7ec7de37cc98cc8ab1452fbc8d5820fe2359e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-yarr-mcp.manifest.json",
-          "artifactDigest": "sha256:ae8477fc4c0f85d5105b11f312f7ec7de37cc98cc8ab1452fbc8d5820fe2359e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-yarr-mcp/index.json",
-          "artifactDigest": "sha256:ae8477fc4c0f85d5105b11f312f7ec7de37cc98cc8ab1452fbc8d5820fe2359e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-yarr-mcp.html",
-          "artifactDigest": "sha256:ae8477fc4c0f85d5105b11f312f7ec7de37cc98cc8ab1452fbc8d5820fe2359e",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-yarr-mcp/index.html",
-          "artifactDigest": "sha256:ae8477fc4c0f85d5105b11f312f7ec7de37cc98cc8ab1452fbc8d5820fe2359e",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:ae8477fc4c0f85d5105b11f312f7ec7de37cc98cc8ab1452fbc8d5820fe2359e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        }
-      ]
-    },
-    {
-      "canonicalName": "mcp-registry/ai.dinglebear-ytdl-rmcp",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-ytdl-rmcp.json",
-          "artifactDigest": "sha256:8877f1539cf56aeb8ee16f0ba53f084afcd26cdeb836ee47239951cf4844051e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-ytdl-rmcp.manifest.json",
-          "artifactDigest": "sha256:8877f1539cf56aeb8ee16f0ba53f084afcd26cdeb836ee47239951cf4844051e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-ytdl-rmcp/index.json",
-          "artifactDigest": "sha256:8877f1539cf56aeb8ee16f0ba53f084afcd26cdeb836ee47239951cf4844051e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.dinglebear-ytdl-rmcp.html",
-          "artifactDigest": "sha256:8877f1539cf56aeb8ee16f0ba53f084afcd26cdeb836ee47239951cf4844051e",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.dinglebear-ytdl-rmcp/index.html",
-          "artifactDigest": "sha256:8877f1539cf56aeb8ee16f0ba53f084afcd26cdeb836ee47239951cf4844051e",
-          "verdict": null,
-          "verdictLabel": "No blockers observed"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:8877f1539cf56aeb8ee16f0ba53f084afcd26cdeb836ee47239951cf4844051e",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         }
@@ -18618,47 +18782,6 @@
           "artifactDigest": "sha256:cafd6e6a68f165d72593f1a6b492fb235b800250c64833a07ee1a5f65d5f1298",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
-        }
-      ]
-    },
-    {
-      "canonicalName": "mcp-registry/ai.djwizard-tvwizard",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.djwizard-tvwizard.json",
-          "artifactDigest": "sha256:ed5fc46fdf2c086f43551b104b1c50b08355245309243052ca04d613e5a847d7",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.djwizard-tvwizard.manifest.json",
-          "artifactDigest": "sha256:ed5fc46fdf2c086f43551b104b1c50b08355245309243052ca04d613e5a847d7",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.djwizard-tvwizard/index.json",
-          "artifactDigest": "sha256:ed5fc46fdf2c086f43551b104b1c50b08355245309243052ca04d613e5a847d7",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.djwizard-tvwizard.html",
-          "artifactDigest": "sha256:ed5fc46fdf2c086f43551b104b1c50b08355245309243052ca04d613e5a847d7",
-          "verdict": null,
-          "verdictLabel": "Insufficient evidence"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.djwizard-tvwizard/index.html",
-          "artifactDigest": "sha256:ed5fc46fdf2c086f43551b104b1c50b08355245309243052ca04d613e5a847d7",
-          "verdict": null,
-          "verdictLabel": "Insufficient evidence"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:ed5fc46fdf2c086f43551b104b1c50b08355245309243052ca04d613e5a847d7",
-          "verdict": "UNKNOWN",
-          "verdictLabel": "Insufficient evidence"
         }
       ]
     },
@@ -18946,47 +19069,6 @@
           "artifactDigest": "sha256:cc6d5b9d2f90e0d495124b604f5c4d580d1c0cf4289cbcd2836ce4601366f362",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
-        }
-      ]
-    },
-    {
-      "canonicalName": "mcp-registry/ai.draconic-market-intelligence",
-      "surfaces": [
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.draconic-market-intelligence.json",
-          "artifactDigest": "sha256:98e9b76f4bd071764f9de0b5cd49d453ec92e76c70a14c21f54b643aef950162",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.draconic-market-intelligence.manifest.json",
-          "artifactDigest": "sha256:98e9b76f4bd071764f9de0b5cd49d453ec92e76c70a14c21f54b643aef950162",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.draconic-market-intelligence/index.json",
-          "artifactDigest": "sha256:98e9b76f4bd071764f9de0b5cd49d453ec92e76c70a14c21f54b643aef950162",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/trust/mcp-registry/ai.draconic-market-intelligence.html",
-          "artifactDigest": "sha256:98e9b76f4bd071764f9de0b5cd49d453ec92e76c70a14c21f54b643aef950162",
-          "verdict": null,
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/install/mcp-registry/ai.draconic-market-intelligence/index.html",
-          "artifactDigest": "sha256:98e9b76f4bd071764f9de0b5cd49d453ec92e76c70a14c21f54b643aef950162",
-          "verdict": null,
-          "verdictLabel": "Review required"
-        },
-        {
-          "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:98e9b76f4bd071764f9de0b5cd49d453ec92e76c70a14c21f54b643aef950162",
-          "verdict": "REVIEW",
-          "verdictLabel": "Review required"
         }
       ]
     },
@@ -19282,37 +19364,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.dsght-public.json",
-          "artifactDigest": "sha256:678f53cf5893a73c971828cdcfc8af7f63de78b66b2f1e5fc3d2e9fe2ecec88b",
+          "artifactDigest": "sha256:e0c592bc3abbf1b785b445d9ebebd24b2cefc84b5df0c614142599ebb888e111",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.dsght-public.manifest.json",
-          "artifactDigest": "sha256:678f53cf5893a73c971828cdcfc8af7f63de78b66b2f1e5fc3d2e9fe2ecec88b",
+          "artifactDigest": "sha256:e0c592bc3abbf1b785b445d9ebebd24b2cefc84b5df0c614142599ebb888e111",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.dsght-public/index.json",
-          "artifactDigest": "sha256:678f53cf5893a73c971828cdcfc8af7f63de78b66b2f1e5fc3d2e9fe2ecec88b",
+          "artifactDigest": "sha256:e0c592bc3abbf1b785b445d9ebebd24b2cefc84b5df0c614142599ebb888e111",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.dsght-public.html",
-          "artifactDigest": "sha256:678f53cf5893a73c971828cdcfc8af7f63de78b66b2f1e5fc3d2e9fe2ecec88b",
+          "artifactDigest": "sha256:e0c592bc3abbf1b785b445d9ebebd24b2cefc84b5df0c614142599ebb888e111",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.dsght-public/index.html",
-          "artifactDigest": "sha256:678f53cf5893a73c971828cdcfc8af7f63de78b66b2f1e5fc3d2e9fe2ecec88b",
+          "artifactDigest": "sha256:e0c592bc3abbf1b785b445d9ebebd24b2cefc84b5df0c614142599ebb888e111",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:678f53cf5893a73c971828cdcfc8af7f63de78b66b2f1e5fc3d2e9fe2ecec88b",
+          "artifactDigest": "sha256:e0c592bc3abbf1b785b445d9ebebd24b2cefc84b5df0c614142599ebb888e111",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -19774,37 +19856,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.edgechat-edgepedia.json",
-          "artifactDigest": "sha256:03e589e403d0dcf06ba6bfd165fc6fac387bc4e4213de897eef7cd1d652005c8",
+          "artifactDigest": "sha256:3125934ddafe9d512c40e23d1638a5d2abceef404a5d753dc5bf548c63761221",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.edgechat-edgepedia.manifest.json",
-          "artifactDigest": "sha256:03e589e403d0dcf06ba6bfd165fc6fac387bc4e4213de897eef7cd1d652005c8",
+          "artifactDigest": "sha256:3125934ddafe9d512c40e23d1638a5d2abceef404a5d753dc5bf548c63761221",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.edgechat-edgepedia/index.json",
-          "artifactDigest": "sha256:03e589e403d0dcf06ba6bfd165fc6fac387bc4e4213de897eef7cd1d652005c8",
+          "artifactDigest": "sha256:3125934ddafe9d512c40e23d1638a5d2abceef404a5d753dc5bf548c63761221",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.edgechat-edgepedia.html",
-          "artifactDigest": "sha256:03e589e403d0dcf06ba6bfd165fc6fac387bc4e4213de897eef7cd1d652005c8",
+          "artifactDigest": "sha256:3125934ddafe9d512c40e23d1638a5d2abceef404a5d753dc5bf548c63761221",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.edgechat-edgepedia/index.html",
-          "artifactDigest": "sha256:03e589e403d0dcf06ba6bfd165fc6fac387bc4e4213de897eef7cd1d652005c8",
+          "artifactDigest": "sha256:3125934ddafe9d512c40e23d1638a5d2abceef404a5d753dc5bf548c63761221",
           "verdict": null,
           "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:03e589e403d0dcf06ba6bfd165fc6fac387bc4e4213de897eef7cd1d652005c8",
+          "artifactDigest": "sha256:3125934ddafe9d512c40e23d1638a5d2abceef404a5d753dc5bf548c63761221",
           "verdict": "REVIEW",
           "verdictLabel": "Review required"
         }
@@ -19897,37 +19979,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.ekwo-mcp.json",
-          "artifactDigest": "sha256:7ec037505037b5e21bc889dfe3e1b0b2c0531dbed0abe7a9fd94f7776ffd7850",
+          "artifactDigest": "sha256:008e84b1c5febed2cc3091e80ce2c75d08440a0641c706568c8e9c701a35b2c1",
           "verdict": "UNKNOWN",
           "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.ekwo-mcp.manifest.json",
-          "artifactDigest": "sha256:7ec037505037b5e21bc889dfe3e1b0b2c0531dbed0abe7a9fd94f7776ffd7850",
+          "artifactDigest": "sha256:008e84b1c5febed2cc3091e80ce2c75d08440a0641c706568c8e9c701a35b2c1",
           "verdict": "UNKNOWN",
           "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.ekwo-mcp/index.json",
-          "artifactDigest": "sha256:7ec037505037b5e21bc889dfe3e1b0b2c0531dbed0abe7a9fd94f7776ffd7850",
+          "artifactDigest": "sha256:008e84b1c5febed2cc3091e80ce2c75d08440a0641c706568c8e9c701a35b2c1",
           "verdict": "UNKNOWN",
           "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.ekwo-mcp.html",
-          "artifactDigest": "sha256:7ec037505037b5e21bc889dfe3e1b0b2c0531dbed0abe7a9fd94f7776ffd7850",
+          "artifactDigest": "sha256:008e84b1c5febed2cc3091e80ce2c75d08440a0641c706568c8e9c701a35b2c1",
           "verdict": null,
           "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.ekwo-mcp/index.html",
-          "artifactDigest": "sha256:7ec037505037b5e21bc889dfe3e1b0b2c0531dbed0abe7a9fd94f7776ffd7850",
+          "artifactDigest": "sha256:008e84b1c5febed2cc3091e80ce2c75d08440a0641c706568c8e9c701a35b2c1",
           "verdict": null,
           "verdictLabel": "Insufficient evidence"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:7ec037505037b5e21bc889dfe3e1b0b2c0531dbed0abe7a9fd94f7776ffd7850",
+          "artifactDigest": "sha256:008e84b1c5febed2cc3091e80ce2c75d08440a0641c706568c8e9c701a35b2c1",
           "verdict": "UNKNOWN",
           "verdictLabel": "Insufficient evidence"
         }
@@ -19979,39 +20061,39 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.elfa-mcp.json",
-          "artifactDigest": "sha256:358a7eba33201013f18d05de1ce0892c4043bbc0730d68cb75c5f53d7826f68e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
+          "artifactDigest": "sha256:07fa89c477ddc47143440a8d2e96cfddb65476ae0697c726cb8472137780510c",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.elfa-mcp.manifest.json",
-          "artifactDigest": "sha256:358a7eba33201013f18d05de1ce0892c4043bbc0730d68cb75c5f53d7826f68e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
+          "artifactDigest": "sha256:07fa89c477ddc47143440a8d2e96cfddb65476ae0697c726cb8472137780510c",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.elfa-mcp/index.json",
-          "artifactDigest": "sha256:358a7eba33201013f18d05de1ce0892c4043bbc0730d68cb75c5f53d7826f68e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
+          "artifactDigest": "sha256:07fa89c477ddc47143440a8d2e96cfddb65476ae0697c726cb8472137780510c",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.elfa-mcp.html",
-          "artifactDigest": "sha256:358a7eba33201013f18d05de1ce0892c4043bbc0730d68cb75c5f53d7826f68e",
+          "artifactDigest": "sha256:07fa89c477ddc47143440a8d2e96cfddb65476ae0697c726cb8472137780510c",
           "verdict": null,
-          "verdictLabel": "No blockers observed"
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.elfa-mcp/index.html",
-          "artifactDigest": "sha256:358a7eba33201013f18d05de1ce0892c4043bbc0730d68cb75c5f53d7826f68e",
+          "artifactDigest": "sha256:07fa89c477ddc47143440a8d2e96cfddb65476ae0697c726cb8472137780510c",
           "verdict": null,
-          "verdictLabel": "No blockers observed"
+          "verdictLabel": "Review required"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:358a7eba33201013f18d05de1ce0892c4043bbc0730d68cb75c5f53d7826f68e",
-          "verdict": "SAFE",
-          "verdictLabel": "No blockers observed"
+          "artifactDigest": "sha256:07fa89c477ddc47143440a8d2e96cfddb65476ae0697c726cb8472137780510c",
+          "verdict": "REVIEW",
+          "verdictLabel": "Review required"
         }
       ]
     },
@@ -20020,37 +20102,37 @@
       "surfaces": [
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.elicitly-elicitly.json",
-          "artifactDigest": "sha256:cee08c30054460ba285a363539425889a0ac0f02fce7086e5831a7a68e817b12",
+          "artifactDigest": "sha256:16b78f25b3b8825774a597e1a3b328bf6b8bb82d4602ea1644333cc069cc1581",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.elicitly-elicitly.manifest.json",
-          "artifactDigest": "sha256:cee08c30054460ba285a363539425889a0ac0f02fce7086e5831a7a68e817b12",
+          "artifactDigest": "sha256:16b78f25b3b8825774a597e1a3b328bf6b8bb82d4602ea1644333cc069cc1581",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.elicitly-elicitly/index.json",
-          "artifactDigest": "sha256:cee08c30054460ba285a363539425889a0ac0f02fce7086e5831a7a68e817b12",
+          "artifactDigest": "sha256:16b78f25b3b8825774a597e1a3b328bf6b8bb82d4602ea1644333cc069cc1581",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/mcp-registry/ai.elicitly-elicitly.html",
-          "artifactDigest": "sha256:cee08c30054460ba285a363539425889a0ac0f02fce7086e5831a7a68e817b12",
+          "artifactDigest": "sha256:16b78f25b3b8825774a597e1a3b328bf6b8bb82d4602ea1644333cc069cc1581",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/install/mcp-registry/ai.elicitly-elicitly/index.html",
-          "artifactDigest": "sha256:cee08c30054460ba285a363539425889a0ac0f02fce7086e5831a7a68e817b12",
+          "artifactDigest": "sha256:16b78f25b3b8825774a597e1a3b328bf6b8bb82d4602ea1644333cc069cc1581",
           "verdict": null,
           "verdictLabel": "No blockers observed"
         },
         {
           "surface": "apps/web/public/trust/lookup-index.json",
-          "artifactDigest": "sha256:cee08c30054460ba285a363539425889a0ac0f02fce7086e5831a7a68e817b12",
+          "artifactDigest": "sha256:16b78f25b3b8825774a597e1a3b328bf6b8bb82d4602ea1644333cc069cc1581",
           "verdict": "SAFE",
           "verdictLabel": "No blockers observed"
         }
@@ -20389,10 +20471,100 @@
     {
       "id": "cohort-size",
       "pass": true,
-      "observed": "497 identities (expected 497)"
+      "observed": "499 identities (expected 499)"
+    },
+    {
+      "id": "mcp-registry/ac.colleague-meeting-polls",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.compare-air-conditioners",
+      "pass": true,
+      "observed": "6 surfaces agree"
     },
     {
       "id": "mcp-registry/ac.inference.sh-mcp",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.mizan-registry",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.newscience-biotech-acquisitions-2026",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.newscience-biotech-catalyst-calendar",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.newscience-biotech-licensing-deals-2026",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.newscience-biotech-stock-screener",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.newscience-biotech-watchlist",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.newscience-clinical-evidence",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.newscience-clinical-trial-failures-2026",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.newscience-clinical-trial-readouts",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.newscience-drugs-in-development",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.newscience-expected-trial-results",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.newscience-fda-complete-response-letters",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.newscience-jpm-healthcare-conference-2027",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.newscience-nct-to-pubmed",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.newscience-pdufa-calendar",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ac.newscience-trial-delays",
       "pass": true,
       "observed": "6 surfaces agree"
     },
@@ -20413,6 +20585,11 @@
     },
     {
       "id": "mcp-registry/academy.ase-periodic-system",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/academy.careercopilot-career-co-pilot",
       "pass": true,
       "observed": "6 surfaces agree"
     },
@@ -20523,11 +20700,6 @@
     },
     {
       "id": "mcp-registry/agency.ottobot-contractor-license-changes",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
-      "id": "mcp-registry/agency.ottobot-licensed-house-painters",
       "pass": true,
       "observed": "6 surfaces agree"
     },
@@ -20742,11 +20914,6 @@
       "observed": "6 surfaces agree"
     },
     {
-      "id": "mcp-registry/ai.agentgates-mcp",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
       "id": "mcp-registry/ai.agentic-news-mcp",
       "pass": true,
       "observed": "6 surfaces agree"
@@ -20943,6 +21110,11 @@
     },
     {
       "id": "mcp-registry/ai.agentutility-mcp-wordmint",
+      "pass": true,
+      "observed": "6 surfaces agree"
+    },
+    {
+      "id": "mcp-registry/ai.agentxray-amazon-seller-mcp",
       "pass": true,
       "observed": "6 surfaces agree"
     },
@@ -21462,11 +21634,6 @@
       "observed": "6 surfaces agree"
     },
     {
-      "id": "mcp-registry/ai.augmentev-paseo",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
       "id": "mcp-registry/ai.augworlds-travel-world",
       "pass": true,
       "observed": "6 surfaces agree"
@@ -21847,11 +22014,6 @@
       "observed": "6 surfaces agree"
     },
     {
-      "id": "mcp-registry/ai.bolthub-mcp",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
       "id": "mcp-registry/ai.boolsai-directory",
       "pass": true,
       "observed": "6 surfaces agree"
@@ -21863,11 +22025,6 @@
     },
     {
       "id": "mcp-registry/ai.boolsai-scan",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
-      "id": "mcp-registry/ai.boolsai-signals",
       "pass": true,
       "observed": "6 surfaces agree"
     },
@@ -22362,11 +22519,6 @@
       "observed": "6 surfaces agree"
     },
     {
-      "id": "mcp-registry/ai.creationloop-creationloop",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
       "id": "mcp-registry/ai.creativescope-creative-intelligence",
       "pass": true,
       "observed": "6 surfaces agree"
@@ -22537,27 +22689,7 @@
       "observed": "6 surfaces agree"
     },
     {
-      "id": "mcp-registry/ai.dinglebear-apprise-rmcp",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
-      "id": "mcp-registry/ai.dinglebear-arcane-rmcp",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
       "id": "mcp-registry/ai.dinglebear-cortex",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
-      "id": "mcp-registry/ai.dinglebear-cortex-rmcp",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
-      "id": "mcp-registry/ai.dinglebear-gotify-rmcp",
       "pass": true,
       "observed": "6 surfaces agree"
     },
@@ -22607,21 +22739,6 @@
       "observed": "6 surfaces agree"
     },
     {
-      "id": "mcp-registry/ai.dinglebear-synapse-rmcp",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
-      "id": "mcp-registry/ai.dinglebear-tailscale-rmcp",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
-      "id": "mcp-registry/ai.dinglebear-unifi-rmcp",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
       "id": "mcp-registry/ai.dinglebear-unraid",
       "pass": true,
       "observed": "6 surfaces agree"
@@ -22632,22 +22749,7 @@
       "observed": "6 surfaces agree"
     },
     {
-      "id": "mcp-registry/ai.dinglebear-unraid-rmcp",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
       "id": "mcp-registry/ai.dinglebear-yarr",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
-      "id": "mcp-registry/ai.dinglebear-yarr-mcp",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
-      "id": "mcp-registry/ai.dinglebear-ytdl-rmcp",
       "pass": true,
       "observed": "6 surfaces agree"
     },
@@ -22658,11 +22760,6 @@
     },
     {
       "id": "mcp-registry/ai.divinci-divinci",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
-      "id": "mcp-registry/ai.djwizard-tvwizard",
       "pass": true,
       "observed": "6 surfaces agree"
     },
@@ -22698,11 +22795,6 @@
     },
     {
       "id": "mcp-registry/ai.doublespeed-mcp",
-      "pass": true,
-      "observed": "6 surfaces agree"
-    },
-    {
-      "id": "mcp-registry/ai.draconic-market-intelligence",
       "pass": true,
       "observed": "6 surfaces agree"
     },

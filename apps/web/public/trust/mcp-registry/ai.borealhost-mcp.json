@@ -1,19 +1,19 @@
 {
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ai.borealhost-mcp",
-  "artifactDigest": "sha256:6ab7bb9466249e74c42e7e452c21f416982f456852596f4c160603b5c069128f",
-  "pageDigest": "sha256:14f2c80f4d32c9fc3e04a55c7526818f97095e475f3c73e09fc2a13df585b8a9",
+  "artifactDigest": "sha256:d9d5ef30e1d35027f77c3a909d5d61d5dc8075881fc024c42d3d32a29e895c9b",
+  "pageDigest": "sha256:30dd007caa8d488a348b904bc849e96cbc2bb1d4c9a410447f6c41153c5ac105",
   "verdict": "REVIEW",
   "verdictLabel": "Review required",
-  "observedAt": "2026-11-02T01:27:20.000Z",
+  "observedAt": "2026-12-28T16:27:26.000Z",
   "completeness": "complete",
   "status": {
     "verdict": "REVIEW",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:14f2c80f4d32c9fc3e04a55c7526818f97095e475f3c73e09fc2a13df585b8a9",
-      "observedAt": "2026-11-02T01:27:20.000Z"
+      "pageDigest": "sha256:30dd007caa8d488a348b904bc849e96cbc2bb1d4c9a410447f6c41153c5ac105",
+      "observedAt": "2026-12-28T16:27:26.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -21,14 +21,14 @@
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
   "reproduction": {
     "command": "npx calllint scan official-mcp-registry:ai.borealhost/mcp",
-    "artifactDigest": "sha256:6ab7bb9466249e74c42e7e452c21f416982f456852596f4c160603b5c069128f",
+    "artifactDigest": "sha256:d9d5ef30e1d35027f77c3a909d5d61d5dc8075881fc024c42d3d32a29e895c9b",
     "note": "Re-running this scan reproduces the verdict observed at the pinned artifact digest. It is a point-in-time observation, not a guarantee of future behavior."
   },
   "scanHistory": [
     {
-      "observedAt": "2026-11-02T01:27:20.000Z",
-      "pageDigest": "sha256:14f2c80f4d32c9fc3e04a55c7526818f97095e475f3c73e09fc2a13df585b8a9",
-      "artifactDigest": "sha256:6ab7bb9466249e74c42e7e452c21f416982f456852596f4c160603b5c069128f"
+      "observedAt": "2026-12-28T16:27:26.000Z",
+      "pageDigest": "sha256:30dd007caa8d488a348b904bc849e96cbc2bb1d4c9a410447f6c41153c5ac105",
+      "artifactDigest": "sha256:d9d5ef30e1d35027f77c3a909d5d61d5dc8075881fc024c42d3d32a29e895c9b"
     }
   ],
   "preparation": {
@@ -38,16 +38,16 @@
       "sourceType": "mcp-config",
       "source": "official-mcp-registry:ai.borealhost/mcp",
       "requestedRef": null,
-      "resolvedRef": "sha256:6ab7bb9466249e74c42e7e452c21f416982f456852596f4c160603b5c069128f",
-      "digest": "sha256:6ab7bb9466249e74c42e7e452c21f416982f456852596f4c160603b5c069128f",
-      "resolvedAt": "2026-11-02T01:27:20.000Z",
+      "resolvedRef": "sha256:d9d5ef30e1d35027f77c3a909d5d61d5dc8075881fc024c42d3d32a29e895c9b",
+      "digest": "sha256:d9d5ef30e1d35027f77c3a909d5d61d5dc8075881fc024c42d3d32a29e895c9b",
+      "resolvedAt": "2026-12-28T16:27:26.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
     "authority": {
       "schema": "calllint.authority.v0",
       "subject": {
-        "artifactDigest": "sha256:6ab7bb9466249e74c42e7e452c21f416982f456852596f4c160603b5c069128f"
+        "artifactDigest": "sha256:d9d5ef30e1d35027f77c3a909d5d61d5dc8075881fc024c42d3d32a29e895c9b"
       },
       "capabilities": [
         {
@@ -89,7 +89,7 @@
       },
       "unknowns": [],
       "completeness": "complete",
-      "digest": "sha256:246c00b77b991f8183cfb27e0afb1e52083f4ecbf50af775d26fa52823f78ea2"
+      "digest": "sha256:dd9d62e0d779031110fddae7d06da106ccaa3a8120fbf9596fffa229b7beafa4"
     },
     "decision": null,
     "plan": null,
@@ -98,7 +98,7 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 2 capabilities, approvals required: external-network-access"
     ],
-    "preparedAt": "2026-11-02T01:27:20.000Z"
+    "preparedAt": "2026-12-28T16:27:26.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
@@ -120,7 +120,7 @@
           "name": "package",
           "kind": "mcp-servers",
           "source": "borealhost-mcp",
-          "version": "0.4.2",
+          "version": "0.6.0",
           "configPath": "official-mcp-registry:ai.borealhost/mcp"
         },
         "verdict": "SAFE",
@@ -144,13 +144,13 @@
           "sandbox": "none"
         },
         "fingerprints": {
-          "configHash": "sha256:c9ad3cc848fa87a0bf7d1e100c684af7efe38189306d51861dc640e7e02a23cc",
-          "targetSpecHash": "sha256:a06cf92272b98e306d77e0f186aadf034d8491f217220206e248972802f26707",
+          "configHash": "sha256:5d607f01c480b5bbc76c40fb3354ae681c449d94df95c1847721b9ed90a20305",
+          "targetSpecHash": "sha256:26bebdfdc725d5ae352fa4c5a96233934a33eca5c54a0bb99c63f0a28516e9f0",
           "riskSurfaceHash": "sha256:69aae84c996fe93d537b08d906cb339866bd43f10876be403a0f4793915bef33",
-          "packageSpecHash": "sha256:927fdba0bbf4362e0ab8d76f5f8e40f4363409f469e9db46cf81d691d188898b"
+          "packageSpecHash": "sha256:42972ca74c5ba4834ad6698a3d47361be6fd7f429a178fd1db50325d6c74764d"
         },
         "diagnostics": [],
-        "generatedAt": "2026-11-02T01:27:20.000Z"
+        "generatedAt": "2026-12-28T16:27:26.000Z"
       },
       {
         "schemaVersion": "calllint.report.v0",
@@ -273,10 +273,10 @@
             "message": "Remote endpoint identity verified; tool surface not analyzed (evidence: https://borealhost.ai/mcp/)"
           }
         ],
-        "generatedAt": "2026-11-02T01:27:20.000Z"
+        "generatedAt": "2026-12-28T16:27:26.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-11-02T01:27:20.000Z"
+    "generatedAt": "2026-12-28T16:27:26.000Z"
   }
 }

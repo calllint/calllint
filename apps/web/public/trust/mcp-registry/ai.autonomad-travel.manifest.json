@@ -2,7 +2,7 @@
   "schema": "calllint.evidence-manifest.v1",
   "subject": {
     "canonicalName": "mcp-registry/ai.autonomad-travel",
-    "artifactDigest": "sha256:248ed373db653be6e447db25f627af65525fc9045d36792d2d3eb1d71df85c94"
+    "artifactDigest": "sha256:c3831692566427a1355f65463523c491948196aed9f1d428a57531ef954365ba"
   },
   "verdict": "REVIEW",
   "verdictLabel": "Review required",
@@ -14,13 +14,13 @@
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:7a5ee18eee1175442b8da8539aa5d7351317064a96fc14989f5a45c888becdb7",
-      "observedAt": "2026-11-02T01:27:20.000Z"
+      "pageDigest": "sha256:39a5d1eacb1dd9bb4dacf4ec5d41281114aa9d909ce7786b89277066981e182e",
+      "observedAt": "2026-12-28T16:27:26.000Z"
     },
     "evidenceLevel": "E2"
   },
   "authority": {
-    "digest": "sha256:0304f37b102de400de1a300b734ed59ac9182352619caf7aa2bd8774880a06d6",
+    "digest": "sha256:437b75193f3df00614e6f5cb9c37c80a8ef5f77515f89ca084e2d16d86119815",
     "completeness": "complete",
     "capabilityCount": 2,
     "approvalRequired": [
@@ -45,13 +45,13 @@
   },
   "policyDigest": null,
   "reproducibility": {
-    "pageDigest": "sha256:7a5ee18eee1175442b8da8539aa5d7351317064a96fc14989f5a45c888becdb7",
-    "observedAt": "2026-11-02T01:27:20.000Z"
+    "pageDigest": "sha256:39a5d1eacb1dd9bb4dacf4ec5d41281114aa9d909ce7786b89277066981e182e",
+    "observedAt": "2026-12-28T16:27:26.000Z"
   },
   "engine": {
     "name": "calllint"
   },
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
-  "generatedAt": "2026-11-02T01:27:20.000Z",
+  "generatedAt": "2026-12-28T16:27:26.000Z",
   "signature": null
 }

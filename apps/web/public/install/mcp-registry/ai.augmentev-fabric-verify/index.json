@@ -1,20 +1,20 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:883cbc5a38750908cdcc5fc9c7d1bc34ab7800bf52a8afa451e31a3e4073a813",
-    "generatedAt": "2026-11-02T01:27:20.000Z",
+    "contractDigest": "sha256:c8b3a6f68916908988b135c4104c733f39122aafa3c4162c00c23fdc5b18b685",
+    "generatedAt": "2026-12-28T16:27:26.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d"
+    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.augmentev-fabric-verify",
     "canonicalSlug": "mcp-registry/ai.augmentev-fabric-verify",
     "packageType": "npm",
     "packageName": "@augmentev/fabric-verify-mcp",
-    "version": "0.2.1",
-    "artifactDigest": "sha256:1811cbc683e6b9b3bb0faa4354a9e790ed89e32469ce35faa09156dcca338d32",
-    "sourceLocator": "npm:@augmentev/fabric-verify-mcp@0.2.1"
+    "version": "0.2.8",
+    "artifactDigest": "sha256:a8d8d8f353a35c997c28d801cea586750b2f468d13af54c198f90557183a283a",
+    "sourceLocator": "npm:@augmentev/fabric-verify-mcp@0.2.8"
   },
   "publicObservation": {
     "verdict": "REVIEW",
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,8 +44,8 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
+    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
@@ -57,9 +57,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.augmentev-fabric-verify",
-      "expectedVersion": "0.2.1",
-      "expectedArtifactDigest": "sha256:1811cbc683e6b9b3bb0faa4354a9e790ed89e32469ce35faa09156dcca338d32",
-      "expectedContractDigest": "sha256:883cbc5a38750908cdcc5fc9c7d1bc34ab7800bf52a8afa451e31a3e4073a813",
+      "expectedVersion": "0.2.8",
+      "expectedArtifactDigest": "sha256:a8d8d8f353a35c997c28d801cea586750b2f468d13af54c198f90557183a283a",
+      "expectedContractDigest": "sha256:c8b3a6f68916908988b135c4104c733f39122aafa3c4162c00c23fdc5b18b685",
       "host": null
     }
   },

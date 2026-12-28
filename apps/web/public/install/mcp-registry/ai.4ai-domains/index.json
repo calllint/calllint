@@ -1,18 +1,18 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:33ffd6ae88704e74e56f6514ed087b91ccd9764455838bac084fe4242bc3e7aa",
-    "generatedAt": "2026-11-02T01:27:20.000Z",
+    "contractDigest": "sha256:c497eeddb2de0c39157f5dac3438e187daf45fb7edb46f57883cc11c6c3df3a4",
+    "generatedAt": "2026-12-28T16:27:26.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d"
+    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.4ai-domains",
     "canonicalSlug": "mcp-registry/ai.4ai-domains",
     "packageType": null,
     "packageName": null,
-    "version": "1.0.0",
+    "version": "1.2.0",
     "artifactDigest": "sha256:d8a74f735c9969737e9c86c5b7f0a6b100b8279b57d69c0a90dbd50a471d65ef",
     "sourceLocator": "https://4ai.ai/mcp"
   },
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,12 +44,12 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
+    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
-    "description": "Search 254 premium .ai domains for sale, get free .ai value estimates and real .ai sales data.",
+    "description": "Find a premium .ai domain for an AI startup: search names, value estimates, real sales, offers.",
     "usedForSafetyDecision": false
   },
   "recommendedNextAction": {
@@ -57,9 +57,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.4ai-domains",
-      "expectedVersion": "1.0.0",
+      "expectedVersion": "1.2.0",
       "expectedArtifactDigest": "sha256:d8a74f735c9969737e9c86c5b7f0a6b100b8279b57d69c0a90dbd50a471d65ef",
-      "expectedContractDigest": "sha256:33ffd6ae88704e74e56f6514ed087b91ccd9764455838bac084fe4242bc3e7aa",
+      "expectedContractDigest": "sha256:c497eeddb2de0c39157f5dac3438e187daf45fb7edb46f57883cc11c6c3df3a4",
       "host": null
     }
   },
