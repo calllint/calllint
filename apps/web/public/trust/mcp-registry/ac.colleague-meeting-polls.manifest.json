@@ -1,0 +1,50 @@
+{
+  "schema": "calllint.evidence-manifest.v1",
+  "subject": {
+    "canonicalName": "mcp-registry/ac.colleague-meeting-polls",
+    "artifactDigest": "sha256:78d71040ec767010d7a99aba7cc3d849aaedee5f63dbc160c2eb34973bd8ca75"
+  },
+  "verdict": "REVIEW",
+  "verdictLabel": "Review required",
+  "completeness": "complete",
+  "evidenceLevel": "E2",
+  "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page.",
+  "status": {
+    "verdict": "REVIEW",
+    "completeness": "complete",
+    "authorityClaimed": false,
+    "reproducibility": {
+      "pageDigest": "sha256:ddaeff4ee87474c3db5b6ed3ddb365073f3c6f1cd3655818df28b20bfe8e9e01",
+      "observedAt": "2026-12-28T16:27:26.000Z"
+    },
+    "evidenceLevel": "E2"
+  },
+  "authority": {
+    "digest": "sha256:09136b4b66f92b64e0e3bf962e25491f6daf84d906dc60e3dc9196d28f8315f2",
+    "completeness": "complete",
+    "capabilityCount": 1,
+    "approvalRequired": [
+      "external-network-access"
+    ],
+    "capabilities": [
+      {
+        "action": "connect",
+        "resource": "network",
+        "mutability": "mutating",
+        "reversibility": "irreversible",
+        "approvalRequirement": "review"
+      }
+    ]
+  },
+  "policyDigest": null,
+  "reproducibility": {
+    "pageDigest": "sha256:ddaeff4ee87474c3db5b6ed3ddb365073f3c6f1cd3655818df28b20bfe8e9e01",
+    "observedAt": "2026-12-28T16:27:26.000Z"
+  },
+  "engine": {
+    "name": "calllint"
+  },
+  "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
+  "generatedAt": "2026-12-28T16:27:26.000Z",
+  "signature": null
+}

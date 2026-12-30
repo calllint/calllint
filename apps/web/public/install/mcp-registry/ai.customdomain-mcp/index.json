@@ -1,18 +1,18 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:9e63978c3157487f0dafe6453dead9ccd1661d0af5c0fddf2362c230a1a5abd0",
-    "generatedAt": "2026-11-02T01:27:20.000Z",
+    "contractDigest": "sha256:cb262adc67296718cbfb9876b21426e73f17a8876c47f9ae9b930be3ad8fc848",
+    "generatedAt": "2026-12-28T16:27:26.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d"
+    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.customdomain-mcp",
     "canonicalSlug": "mcp-registry/ai.customdomain-mcp",
     "packageType": null,
     "packageName": null,
-    "version": "0.5.0",
+    "version": "0.9.0",
     "artifactDigest": "sha256:e46434966aa46b2b1aff016a67bccabcdbd1c23b4ac2edcabede3f1b659a8c1b",
     "sourceLocator": "https://mcp.customdomain.ai/mcp"
   },
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,12 +44,12 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
+    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
-    "description": "Custom domains for SaaS and AI agents: search, buy, connect DNS, verify ownership and issue HTTPS.",
+    "description": "Custom domains for SaaS and AI agents: apps, keys, widget, webhooks and connection status.",
     "usedForSafetyDecision": false
   },
   "recommendedNextAction": {
@@ -57,9 +57,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.customdomain-mcp",
-      "expectedVersion": "0.5.0",
+      "expectedVersion": "0.9.0",
       "expectedArtifactDigest": "sha256:e46434966aa46b2b1aff016a67bccabcdbd1c23b4ac2edcabede3f1b659a8c1b",
-      "expectedContractDigest": "sha256:9e63978c3157487f0dafe6453dead9ccd1661d0af5c0fddf2362c230a1a5abd0",
+      "expectedContractDigest": "sha256:cb262adc67296718cbfb9876b21426e73f17a8876c47f9ae9b930be3ad8fc848",
       "host": null
     }
   },

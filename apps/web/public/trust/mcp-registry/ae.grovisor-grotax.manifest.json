@@ -4,18 +4,18 @@
     "canonicalName": "mcp-registry/ae.grovisor-grotax",
     "artifactDigest": "sha256:6de85dff0bed2cdc05bddd95db0f51901ce65918b28a428b79672991ae738929"
   },
-  "verdict": "REVIEW",
-  "verdictLabel": "Review required",
+  "verdict": "UNKNOWN",
+  "verdictLabel": "Insufficient evidence",
   "completeness": "complete",
   "evidenceLevel": "E2",
   "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page.",
   "status": {
-    "verdict": "REVIEW",
+    "verdict": "UNKNOWN",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:5731aecbcb7e777cf8a9a7eb18809a7943f8a29537b338cfd0bd7410f1f54651",
-      "observedAt": "2026-11-02T01:27:20.000Z"
+      "pageDigest": "sha256:0fefdaccc48e03206ffbb29b7cb8d5a04346f02bb969aeab2703aff1a03d0e06",
+      "observedAt": "2026-12-28T16:27:26.000Z"
     },
     "evidenceLevel": "E2"
   },
@@ -38,13 +38,13 @@
   },
   "policyDigest": null,
   "reproducibility": {
-    "pageDigest": "sha256:5731aecbcb7e777cf8a9a7eb18809a7943f8a29537b338cfd0bd7410f1f54651",
-    "observedAt": "2026-11-02T01:27:20.000Z"
+    "pageDigest": "sha256:0fefdaccc48e03206ffbb29b7cb8d5a04346f02bb969aeab2703aff1a03d0e06",
+    "observedAt": "2026-12-28T16:27:26.000Z"
   },
   "engine": {
     "name": "calllint"
   },
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
-  "generatedAt": "2026-11-02T01:27:20.000Z",
+  "generatedAt": "2026-12-28T16:27:26.000Z",
   "signature": null
 }

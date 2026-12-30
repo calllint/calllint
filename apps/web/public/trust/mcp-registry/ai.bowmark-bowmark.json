@@ -1,19 +1,19 @@
 {
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ai.bowmark-bowmark",
-  "artifactDigest": "sha256:aee1f3c1f67b0c694e466ee1dd0d940320417344d93e2fcf97cab56d4c7f0224",
-  "pageDigest": "sha256:66c4632ee98b097c0640d650a1b1a06264c678291d01624f65990b275643880c",
+  "artifactDigest": "sha256:6e3d75d79c091b9b214380ba8f38a89d00e7358301376e8b2b5e5f3f5512d189",
+  "pageDigest": "sha256:3cf46a7472043bb9bddf4746d3bdbd4cd377af7413a84401396cd6382718ab68",
   "verdict": "REVIEW",
   "verdictLabel": "Review required",
-  "observedAt": "2026-11-02T01:27:20.000Z",
+  "observedAt": "2026-12-28T16:27:26.000Z",
   "completeness": "complete",
   "status": {
     "verdict": "REVIEW",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:66c4632ee98b097c0640d650a1b1a06264c678291d01624f65990b275643880c",
-      "observedAt": "2026-11-02T01:27:20.000Z"
+      "pageDigest": "sha256:3cf46a7472043bb9bddf4746d3bdbd4cd377af7413a84401396cd6382718ab68",
+      "observedAt": "2026-12-28T16:27:26.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -21,14 +21,14 @@
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
   "reproduction": {
     "command": "npx calllint scan official-mcp-registry:ai.bowmark/bowmark",
-    "artifactDigest": "sha256:aee1f3c1f67b0c694e466ee1dd0d940320417344d93e2fcf97cab56d4c7f0224",
+    "artifactDigest": "sha256:6e3d75d79c091b9b214380ba8f38a89d00e7358301376e8b2b5e5f3f5512d189",
     "note": "Re-running this scan reproduces the verdict observed at the pinned artifact digest. It is a point-in-time observation, not a guarantee of future behavior."
   },
   "scanHistory": [
     {
-      "observedAt": "2026-11-02T01:27:20.000Z",
-      "pageDigest": "sha256:66c4632ee98b097c0640d650a1b1a06264c678291d01624f65990b275643880c",
-      "artifactDigest": "sha256:aee1f3c1f67b0c694e466ee1dd0d940320417344d93e2fcf97cab56d4c7f0224"
+      "observedAt": "2026-12-28T16:27:26.000Z",
+      "pageDigest": "sha256:3cf46a7472043bb9bddf4746d3bdbd4cd377af7413a84401396cd6382718ab68",
+      "artifactDigest": "sha256:6e3d75d79c091b9b214380ba8f38a89d00e7358301376e8b2b5e5f3f5512d189"
     }
   ],
   "preparation": {
@@ -38,16 +38,16 @@
       "sourceType": "mcp-config",
       "source": "official-mcp-registry:ai.bowmark/bowmark",
       "requestedRef": null,
-      "resolvedRef": "sha256:aee1f3c1f67b0c694e466ee1dd0d940320417344d93e2fcf97cab56d4c7f0224",
-      "digest": "sha256:aee1f3c1f67b0c694e466ee1dd0d940320417344d93e2fcf97cab56d4c7f0224",
-      "resolvedAt": "2026-11-02T01:27:20.000Z",
+      "resolvedRef": "sha256:6e3d75d79c091b9b214380ba8f38a89d00e7358301376e8b2b5e5f3f5512d189",
+      "digest": "sha256:6e3d75d79c091b9b214380ba8f38a89d00e7358301376e8b2b5e5f3f5512d189",
+      "resolvedAt": "2026-12-28T16:27:26.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
     "authority": {
       "schema": "calllint.authority.v0",
       "subject": {
-        "artifactDigest": "sha256:aee1f3c1f67b0c694e466ee1dd0d940320417344d93e2fcf97cab56d4c7f0224"
+        "artifactDigest": "sha256:6e3d75d79c091b9b214380ba8f38a89d00e7358301376e8b2b5e5f3f5512d189"
       },
       "capabilities": [
         {
@@ -103,7 +103,7 @@
       },
       "unknowns": [],
       "completeness": "complete",
-      "digest": "sha256:a8a4ddcb0527c0c8d9bc09f265aee3e329dbdae68e8fa5e9bf56b5360de33bbd"
+      "digest": "sha256:0c4b37aacb3c73c39fabe15b571db7c11d57e3525caeacac681834deb6c0fec6"
     },
     "decision": null,
     "plan": null,
@@ -112,7 +112,7 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 3 capabilities, approvals required: external-network-access"
     ],
-    "preparedAt": "2026-11-02T01:27:20.000Z"
+    "preparedAt": "2026-12-28T16:27:26.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
@@ -134,7 +134,7 @@
           "name": "package-1",
           "kind": "mcp-servers",
           "source": "bowmark-mcp",
-          "version": "2.1.1",
+          "version": "2.1.3",
           "configPath": "official-mcp-registry:ai.bowmark/bowmark"
         },
         "verdict": "SAFE",
@@ -158,13 +158,13 @@
           "sandbox": "none"
         },
         "fingerprints": {
-          "configHash": "sha256:a81e3ef99ce1527604358b36c9ec9816b3978c3a6a718cd6c9b4a8c67ca6b079",
-          "targetSpecHash": "sha256:740f6a80b3e49edb874ace748d6fab0e657d19a01503c68779155fa9ba5535c1",
+          "configHash": "sha256:9d142df0819bd1d6decfffd14fabbba4a0e903e346642567e63c19a4db33f24b",
+          "targetSpecHash": "sha256:c5e784797bf6da0ec63815fe433bc5af762844b5aa1eb3dc57232d5828f808f3",
           "riskSurfaceHash": "sha256:69aae84c996fe93d537b08d906cb339866bd43f10876be403a0f4793915bef33",
-          "packageSpecHash": "sha256:7d0f943d1a9d4b7a26497b9f9ef1d0287c4ef2b25c3179d54b43e32714210d4e"
+          "packageSpecHash": "sha256:6a1e069abb7c3bc29d54b9e3497ad5c62998d2a182776935a4cb66d1b3179a65"
         },
         "diagnostics": [],
-        "generatedAt": "2026-11-02T01:27:20.000Z"
+        "generatedAt": "2026-12-28T16:27:26.000Z"
       },
       {
         "schemaVersion": "calllint.report.v0",
@@ -173,7 +173,7 @@
           "name": "package-2",
           "kind": "mcp-servers",
           "source": "@bowmark/mcp",
-          "version": "2.1.1",
+          "version": "2.1.3",
           "configPath": "official-mcp-registry:ai.bowmark/bowmark"
         },
         "verdict": "SAFE",
@@ -197,13 +197,13 @@
           "sandbox": "none"
         },
         "fingerprints": {
-          "configHash": "sha256:c7ce4f6658fde4fbc54ad3df4d080108359d111b6947ae96a030548e2d2d3c71",
-          "targetSpecHash": "sha256:dce3d357d91bc60d4fd33ea4840b84d2ee255e9a54c68ff0f6e186245a0eed23",
+          "configHash": "sha256:25fe6862dfda9a43bf882c95ad4e75179561eaee465f7f4aeeb6c1349dd5e355",
+          "targetSpecHash": "sha256:6937c59f10969e395ef507e8452b146f83ac5723f477c5eee369e22a7bf3b776",
           "riskSurfaceHash": "sha256:69aae84c996fe93d537b08d906cb339866bd43f10876be403a0f4793915bef33",
-          "packageSpecHash": "sha256:a0cf93e4561ea69c49b2eeeb6e28d1f4c4a3f4f3af6c9570b716224ae6d972f9"
+          "packageSpecHash": "sha256:61ba0493ee8f1b26f00921e4a817a972326f9ac656cdf25d11e419e39035caeb"
         },
         "diagnostics": [],
-        "generatedAt": "2026-11-02T01:27:20.000Z"
+        "generatedAt": "2026-12-28T16:27:26.000Z"
       },
       {
         "schemaVersion": "calllint.report.v0",
@@ -326,10 +326,10 @@
             "message": "Remote endpoint identity verified; tool surface not analyzed (evidence: https://api.bowmark.ai/mcp/registry)"
           }
         ],
-        "generatedAt": "2026-11-02T01:27:20.000Z"
+        "generatedAt": "2026-12-28T16:27:26.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-11-02T01:27:20.000Z"
+    "generatedAt": "2026-12-28T16:27:26.000Z"
   }
 }

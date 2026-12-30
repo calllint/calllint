@@ -1,19 +1,19 @@
 {
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ai.autonomad-travel",
-  "artifactDigest": "sha256:248ed373db653be6e447db25f627af65525fc9045d36792d2d3eb1d71df85c94",
-  "pageDigest": "sha256:7a5ee18eee1175442b8da8539aa5d7351317064a96fc14989f5a45c888becdb7",
+  "artifactDigest": "sha256:c3831692566427a1355f65463523c491948196aed9f1d428a57531ef954365ba",
+  "pageDigest": "sha256:39a5d1eacb1dd9bb4dacf4ec5d41281114aa9d909ce7786b89277066981e182e",
   "verdict": "REVIEW",
   "verdictLabel": "Review required",
-  "observedAt": "2026-11-02T01:27:20.000Z",
+  "observedAt": "2026-12-28T16:27:26.000Z",
   "completeness": "complete",
   "status": {
     "verdict": "REVIEW",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:7a5ee18eee1175442b8da8539aa5d7351317064a96fc14989f5a45c888becdb7",
-      "observedAt": "2026-11-02T01:27:20.000Z"
+      "pageDigest": "sha256:39a5d1eacb1dd9bb4dacf4ec5d41281114aa9d909ce7786b89277066981e182e",
+      "observedAt": "2026-12-28T16:27:26.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -21,14 +21,14 @@
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
   "reproduction": {
     "command": "npx calllint scan official-mcp-registry:ai.autonomad/travel",
-    "artifactDigest": "sha256:248ed373db653be6e447db25f627af65525fc9045d36792d2d3eb1d71df85c94",
+    "artifactDigest": "sha256:c3831692566427a1355f65463523c491948196aed9f1d428a57531ef954365ba",
     "note": "Re-running this scan reproduces the verdict observed at the pinned artifact digest. It is a point-in-time observation, not a guarantee of future behavior."
   },
   "scanHistory": [
     {
-      "observedAt": "2026-11-02T01:27:20.000Z",
-      "pageDigest": "sha256:7a5ee18eee1175442b8da8539aa5d7351317064a96fc14989f5a45c888becdb7",
-      "artifactDigest": "sha256:248ed373db653be6e447db25f627af65525fc9045d36792d2d3eb1d71df85c94"
+      "observedAt": "2026-12-28T16:27:26.000Z",
+      "pageDigest": "sha256:39a5d1eacb1dd9bb4dacf4ec5d41281114aa9d909ce7786b89277066981e182e",
+      "artifactDigest": "sha256:c3831692566427a1355f65463523c491948196aed9f1d428a57531ef954365ba"
     }
   ],
   "preparation": {
@@ -38,16 +38,16 @@
       "sourceType": "mcp-config",
       "source": "official-mcp-registry:ai.autonomad/travel",
       "requestedRef": null,
-      "resolvedRef": "sha256:248ed373db653be6e447db25f627af65525fc9045d36792d2d3eb1d71df85c94",
-      "digest": "sha256:248ed373db653be6e447db25f627af65525fc9045d36792d2d3eb1d71df85c94",
-      "resolvedAt": "2026-11-02T01:27:20.000Z",
+      "resolvedRef": "sha256:c3831692566427a1355f65463523c491948196aed9f1d428a57531ef954365ba",
+      "digest": "sha256:c3831692566427a1355f65463523c491948196aed9f1d428a57531ef954365ba",
+      "resolvedAt": "2026-12-28T16:27:26.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
     "authority": {
       "schema": "calllint.authority.v0",
       "subject": {
-        "artifactDigest": "sha256:248ed373db653be6e447db25f627af65525fc9045d36792d2d3eb1d71df85c94"
+        "artifactDigest": "sha256:c3831692566427a1355f65463523c491948196aed9f1d428a57531ef954365ba"
       },
       "capabilities": [
         {
@@ -89,7 +89,7 @@
       },
       "unknowns": [],
       "completeness": "complete",
-      "digest": "sha256:0304f37b102de400de1a300b734ed59ac9182352619caf7aa2bd8774880a06d6"
+      "digest": "sha256:437b75193f3df00614e6f5cb9c37c80a8ef5f77515f89ca084e2d16d86119815"
     },
     "decision": null,
     "plan": null,
@@ -98,7 +98,7 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 2 capabilities, approvals required: external-network-access"
     ],
-    "preparedAt": "2026-11-02T01:27:20.000Z"
+    "preparedAt": "2026-12-28T16:27:26.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
@@ -120,7 +120,7 @@
           "name": "package",
           "kind": "mcp-servers",
           "source": "autonomad-travel",
-          "version": "1.4.4",
+          "version": "1.6.9",
           "configPath": "official-mcp-registry:ai.autonomad/travel"
         },
         "verdict": "SAFE",
@@ -144,13 +144,13 @@
           "sandbox": "none"
         },
         "fingerprints": {
-          "configHash": "sha256:abd22fe744107a4ab38df73ab758b6980654d228c3f8bccd471d451c0a05e581",
-          "targetSpecHash": "sha256:e9aef910ba6c3ee05ebf3deaaa438d2edbb8cff1252dfe84e3a51e2e34262947",
+          "configHash": "sha256:de7fde2fd2441af00540fe09b1a866e4333195e2b6563cf86960b897b4c93b8b",
+          "targetSpecHash": "sha256:7350f25ce9dcf9761c4a000a27aa526b5ad4eca7eff9b7e2cc1d1f73f7e64ac3",
           "riskSurfaceHash": "sha256:69aae84c996fe93d537b08d906cb339866bd43f10876be403a0f4793915bef33",
-          "packageSpecHash": "sha256:899eec3b369b984e6b9c85aa7bff3914959dee68a9c1eccb1ccc6c93535a9588"
+          "packageSpecHash": "sha256:2de7d491719fa915da5a0452c4f03fd1dd5a1c3c0081d9c8dee1af26f4675dfe"
         },
         "diagnostics": [],
-        "generatedAt": "2026-11-02T01:27:20.000Z"
+        "generatedAt": "2026-12-28T16:27:26.000Z"
       },
       {
         "schemaVersion": "calllint.report.v0",
@@ -273,10 +273,10 @@
             "message": "Remote endpoint identity verified; tool surface not analyzed (evidence: https://mcp.autonomad.ai/mcp)"
           }
         ],
-        "generatedAt": "2026-11-02T01:27:20.000Z"
+        "generatedAt": "2026-12-28T16:27:26.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-11-02T01:27:20.000Z"
+    "generatedAt": "2026-12-28T16:27:26.000Z"
   }
 }

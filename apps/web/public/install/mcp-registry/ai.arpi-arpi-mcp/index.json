@@ -1,29 +1,29 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:1d4d5db537cb187ef435da8afa4cf017ccc973d5536ebb5694d28f1a576d7a7e",
-    "generatedAt": "2026-11-02T01:27:20.000Z",
+    "contractDigest": "sha256:f961b4a62bf3d206953c67684f4b635884b66a74c86cd41d8e8873acd9518893",
+    "generatedAt": "2026-12-28T16:27:26.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d"
+    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.arpi-arpi-mcp",
     "canonicalSlug": "mcp-registry/ai.arpi-arpi-mcp",
     "packageType": null,
     "packageName": null,
-    "version": "1.0.0",
+    "version": "2.0.0",
     "artifactDigest": "sha256:24188b7f32b356d41fded2fc3b8b738f01107f8444549941601baac73d868b38",
     "sourceLocator": "https://mcp.arpi.ai/mcp"
   },
   "publicObservation": {
-    "verdict": "UNKNOWN",
-    "publicLabel": "Insufficient evidence",
+    "verdict": "REVIEW",
+    "publicLabel": "Review required",
     "reasonCodes": [
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,17 +44,24 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
+    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
-    "description": "AI-powered ECG analysis: submit ECG images and receive diagnosis reports from ARPI's ECG AI.",
+    "description": "Research Use Only. AI analysis of 12-lead ECG images and device files. Not for clinical diagnosis.",
     "usedForSafetyDecision": false
   },
   "recommendedNextAction": {
-    "kind": "LOCAL_PREFLIGHT_REQUIRED",
-    "tool": "calllint_prepare_safe_install"
+    "kind": "PREPARE_LOCALLY",
+    "tool": "calllint_prepare_safe_install",
+    "arguments": {
+      "canonicalName": "mcp-registry/ai.arpi-arpi-mcp",
+      "expectedVersion": "2.0.0",
+      "expectedArtifactDigest": "sha256:24188b7f32b356d41fded2fc3b8b738f01107f8444549941601baac73d868b38",
+      "expectedContractDigest": "sha256:f961b4a62bf3d206953c67684f4b635884b66a74c86cd41d8e8873acd9518893",
+      "host": null
+    }
   },
   "agentGuidance": {
     "goal": "Add the requested Agent Tool with only locally approved authority.",

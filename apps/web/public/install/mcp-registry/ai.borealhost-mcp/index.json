@@ -1,20 +1,20 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:82139c82f8560571863d5d3ab67c8d56e984a3adff625b01cd31def4922e693e",
-    "generatedAt": "2026-11-02T01:27:20.000Z",
+    "contractDigest": "sha256:bb14b87be0a2f89fdca78846bab056c809c011682f4a7977488657de78c8a386",
+    "generatedAt": "2026-12-28T16:27:26.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d"
+    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.borealhost-mcp",
     "canonicalSlug": "mcp-registry/ai.borealhost-mcp",
     "packageType": "pypi",
     "packageName": "borealhost-mcp",
-    "version": "0.4.2",
-    "artifactDigest": "sha256:6ab7bb9466249e74c42e7e452c21f416982f456852596f4c160603b5c069128f",
-    "sourceLocator": "pypi:borealhost-mcp@0.4.2"
+    "version": "0.6.0",
+    "artifactDigest": "sha256:d9d5ef30e1d35027f77c3a909d5d61d5dc8075881fc024c42d3d32a29e895c9b",
+    "sourceLocator": "pypi:borealhost-mcp@0.6.0"
   },
   "publicObservation": {
     "verdict": "REVIEW",
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,8 +44,8 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
+    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
@@ -57,9 +57,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.borealhost-mcp",
-      "expectedVersion": "0.4.2",
-      "expectedArtifactDigest": "sha256:6ab7bb9466249e74c42e7e452c21f416982f456852596f4c160603b5c069128f",
-      "expectedContractDigest": "sha256:82139c82f8560571863d5d3ab67c8d56e984a3adff625b01cd31def4922e693e",
+      "expectedVersion": "0.6.0",
+      "expectedArtifactDigest": "sha256:d9d5ef30e1d35027f77c3a909d5d61d5dc8075881fc024c42d3d32a29e895c9b",
+      "expectedContractDigest": "sha256:bb14b87be0a2f89fdca78846bab056c809c011682f4a7977488657de78c8a386",
       "host": null
     }
   },

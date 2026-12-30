@@ -2,18 +2,18 @@
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ai.aetherya-mcp",
   "artifactDigest": "sha256:aa69932ebb933fc102df36f99b0dcbc7e02966b4a5c2aa0248155f0569772f65",
-  "pageDigest": "sha256:6d59fd2cbdf3669c625ff1e6b5b8e491708cb203b9ee61b02a72ba2d856e7f41",
-  "verdict": "REVIEW",
-  "verdictLabel": "Review required",
-  "observedAt": "2026-11-02T01:27:20.000Z",
+  "pageDigest": "sha256:9315738cd0af5a997875601114336561ecabb84215634ba8b3dd426e47c82a65",
+  "verdict": "UNKNOWN",
+  "verdictLabel": "Insufficient evidence",
+  "observedAt": "2026-12-28T16:27:26.000Z",
   "completeness": "complete",
   "status": {
-    "verdict": "REVIEW",
+    "verdict": "UNKNOWN",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:6d59fd2cbdf3669c625ff1e6b5b8e491708cb203b9ee61b02a72ba2d856e7f41",
-      "observedAt": "2026-11-02T01:27:20.000Z"
+      "pageDigest": "sha256:9315738cd0af5a997875601114336561ecabb84215634ba8b3dd426e47c82a65",
+      "observedAt": "2026-12-28T16:27:26.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -26,8 +26,8 @@
   },
   "scanHistory": [
     {
-      "observedAt": "2026-11-02T01:27:20.000Z",
-      "pageDigest": "sha256:6d59fd2cbdf3669c625ff1e6b5b8e491708cb203b9ee61b02a72ba2d856e7f41",
+      "observedAt": "2026-12-28T16:27:26.000Z",
+      "pageDigest": "sha256:9315738cd0af5a997875601114336561ecabb84215634ba8b3dd426e47c82a65",
       "artifactDigest": "sha256:aa69932ebb933fc102df36f99b0dcbc7e02966b4a5c2aa0248155f0569772f65"
     }
   ],
@@ -40,7 +40,7 @@
       "requestedRef": null,
       "resolvedRef": "sha256:aa69932ebb933fc102df36f99b0dcbc7e02966b4a5c2aa0248155f0569772f65",
       "digest": "sha256:aa69932ebb933fc102df36f99b0dcbc7e02966b4a5c2aa0248155f0569772f65",
-      "resolvedAt": "2026-11-02T01:27:20.000Z",
+      "resolvedAt": "2026-12-28T16:27:26.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
@@ -98,19 +98,19 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 2 capabilities, approvals required: external-network-access"
     ],
-    "preparedAt": "2026-11-02T01:27:20.000Z"
+    "preparedAt": "2026-12-28T16:27:26.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
     "reportKind": "config-summary",
     "configPath": "official-mcp-registry:ai.aetherya/mcp",
-    "verdict": "REVIEW",
-    "publicVerdictLabel": "Review required",
+    "verdict": "UNKNOWN",
+    "publicVerdictLabel": "Insufficient evidence",
     "counts": {
       "SAFE": 1,
-      "REVIEW": 1,
+      "REVIEW": 0,
       "BLOCK": 0,
-      "UNKNOWN": 0
+      "UNKNOWN": 1
     },
     "reports": [
       {
@@ -150,7 +150,7 @@
           "packageSpecHash": "sha256:284fc4d8179e5e01055967d7848b0a3eae3fa3019de236f6701fbfc41f042af5"
         },
         "diagnostics": [],
-        "generatedAt": "2026-11-02T01:27:20.000Z"
+        "generatedAt": "2026-12-28T16:27:26.000Z"
       },
       {
         "schemaVersion": "calllint.report.v0",
@@ -161,8 +161,8 @@
           "source": "https://mcp.aetherya.ai/mcp",
           "configPath": "official-mcp-registry:ai.aetherya/mcp"
         },
-        "verdict": "REVIEW",
-        "publicVerdictLabel": "Review required",
+        "verdict": "UNKNOWN",
+        "publicVerdictLabel": "Insufficient evidence",
         "policyApplied": false,
         "riskClass": "S1",
         "symbols": [
@@ -170,10 +170,9 @@
         ],
         "confidence": "high",
         "reproducibility": {
-          "level": "LOW",
+          "level": "MEDIUM",
           "reasons": [
-            "Remote endpoint domain ownership not verified",
-            "Remote endpoint identity verified; tool surface not analyzed"
+            "Remote endpoint could not be verified"
           ]
         },
         "summary": "\"remote\" could not be verified (insufficient evidence). Risk: Network (S1 Read-only utility).",
@@ -266,17 +265,11 @@
           "targetSpecHash": "sha256:3d47b267a52d500da62b2ff8ac1fa2d599617fa25cd7436213f7fa10f544767c",
           "riskSurfaceHash": "sha256:47e9d20255a346b95323c2cb9e092621521638b987bbcd036e68e4aee12dcaf3"
         },
-        "diagnostics": [
-          {
-            "level": "info",
-            "code": "evidence.remote-identity-verified",
-            "message": "Remote endpoint identity verified; tool surface not analyzed (evidence: https://mcp.aetherya.ai/mcp)"
-          }
-        ],
-        "generatedAt": "2026-11-02T01:27:20.000Z"
+        "diagnostics": [],
+        "generatedAt": "2026-12-28T16:27:26.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-11-02T01:27:20.000Z"
+    "generatedAt": "2026-12-28T16:27:26.000Z"
   }
 }
