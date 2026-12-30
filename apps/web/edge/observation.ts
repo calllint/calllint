@@ -60,7 +60,7 @@ export function projectIndex(text: string, now: number) {
   return JSON.stringify(index)
 }
 
-export function unavailable() {
+export function unavailable(): Response {
   return Response.json({ code: "freshness_unavailable" }, {
     status: 503,
     headers: { "cache-control": "no-store", "access-control-allow-origin": "*", "x-content-type-options": "nosniff" },
@@ -69,7 +69,7 @@ export function unavailable() {
 
 // Conditional requests must validate the representation served today, never
 // the unchanged asset ETag. Keep the asset's CORS and other security headers.
-export async function currentResponse(request: Request, body: string, source: ConstructorParameters<typeof Headers>[0]) {
+export async function currentResponse(request: Request, body: string, source: ConstructorParameters<typeof Headers>[0]): Promise<Response> {
   const headers = new Headers(source)
   for (const key of ["last-modified", "accept-ranges", "content-length", "content-range", "content-encoding", "age", "digest"])
     headers.delete(key)
