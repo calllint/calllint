@@ -70,12 +70,6 @@ concurrency:
 
 jobs:
   ingest:
-    outputs:
-      ready: ${{ steps.review.outputs.ready }}
-      tree: ${{ steps.review.outputs.tree }}
-      number: ${{ steps.refresh-pr.outputs.pull-request-number }}
-      head: ${{ steps.refresh-pr.outputs.pull-request-head-sha }}
-      operation: ${{ steps.refresh-pr.outputs.pull-request-operation }}
     runs-on: ubuntu-latest
     # PINNED, and it is a load-bearing number rather than hygiene.
     #
@@ -557,6 +551,12 @@ jobs:
             deploys** through `deploy-web.yml`.
           labels: trust-ingest, automated
           delete-branch: true
+    outputs:
+      ready: ${{ steps.review.outputs.ready }}
+      tree: ${{ steps.review.outputs.tree }}
+      number: ${{ steps.refresh-pr.outputs.pull-request-number }}
+      head: ${{ steps.refresh-pr.outputs.pull-request-head-sha }}
+      operation: ${{ steps.refresh-pr.outputs.pull-request-operation }}
 
   publish-routine:
     needs: ingest
