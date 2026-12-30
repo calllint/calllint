@@ -159,3 +159,8 @@ jobs:
             exit 1
           fi
           echo "verified: deployment serves the current logo."
+
+      - name: Read back Trust Index, API and installation contract on both hosts
+        env:
+          DEPLOY_URL: ${{ steps.deploy.outputs.deployment-url }}
+        run: node scripts/verify-trust-delivery.mjs
