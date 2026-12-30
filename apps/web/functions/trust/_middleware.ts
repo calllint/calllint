@@ -26,11 +26,12 @@
  * answer is invisible until a consumer hits it. Same reason the I2a adapter next door is thin, and
  * the same reason `acknowledgementClears` was lifted out of `gate-s0.ts` in D2.
  *
- * PASSTHROUGH IS THE DEFAULT AND THE COMMON CASE. All 300 baked pages exist; the overwhelming
- * majority of requests here hit a committed file and are returned verbatim, headers and all. This
- * middleware adds a decision only where the asset server had none to make.
+ * PASSTHROUGH IS THE DEFAULT AND THE COMMON CASE. The overwhelming
+ * majority of requests here hit a committed file and are returned verbatim, headers and all. The
+ * sole dynamic exception is the unsealed time projection in the machine index.
  */
 import { absentPathOutcome } from "@calllint/partner-api"
+import { currentResponse, projectIndex, unavailable } from "../../edge/observation.js"
 
 interface Env {
   ASSETS: { fetch: (input: Request | string | URL) => Promise<Response> }
@@ -49,7 +50,18 @@ export const onRequest = async (context: Ctx): Promise<Response> => {
   if (request.method !== "GET" && request.method !== "HEAD") return context.next()
 
   const url = new URL(request.url)
-  const asset = await env.ASSETS.fetch(request)
+  // Revalidate against current timestamps, including on HEAD, Range and conditional GET.
+  let index = false
+  try { index = decodeURIComponent(url.pathname) === "/trust/index.json" } catch { /* invalid path: platform 404 */ }
+  const asset = await env.ASSETS.fetch(index ? url.href : request)
+  if (index && asset.status === 200) {
+    try {
+      return await currentResponse(request, projectIndex(await asset.text(), Date.now()), asset.headers)
+    } catch {
+      const failure = unavailable()
+      return request.method === "HEAD" ? new Response(null, failure) : failure
+    }
+  }
 
   // A committed file exists — serve exactly what the asset server produced. The baked page's own
   // cache posture, content-type and ETag are correct and are not re-derived here.

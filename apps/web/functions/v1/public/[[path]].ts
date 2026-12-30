@@ -8,6 +8,7 @@
 // the ASSETS binding. It cannot resolve, fetch a target, or scan; "no scanner in
 // the serving deployable" (ADR 0038 §3) therefore holds by construction.
 import { handleApiRequest, type AssetReader } from "@calllint/partner-api"
+import { currentResponse, project, unavailable } from "../../../edge/observation.js"
 
 interface Env {
   ASSETS: { fetch: (input: Request | string | URL) => Promise<Response> }
@@ -30,8 +31,22 @@ export const onRequest = async (context: Ctx): Promise<Response> => {
   }
 
   const api = await handleApiRequest(
-    { method: request.method, path: url.pathname, headers: { "if-none-match": request.headers.get("if-none-match") ?? undefined } },
+    { method: request.method, path: url.pathname },
     read,
   )
-  return new Response(api.body, { status: api.status, headers: api.headers })
+  // The sealed sidecar is untouched. Its page digest cannot serve as the ETag
+  // for an envelope containing a changing age, even on a conditional request.
+  if (api.status === 200) {
+    try {
+      const envelope = JSON.parse(api.body)
+      project(envelope, Date.now())
+      return await currentResponse(request, JSON.stringify(envelope, null, 2) + "\n", api.headers)
+    } catch {
+      const failure = unavailable()
+      return request.method === "HEAD" ? new Response(null, failure) : failure
+    }
+  }
+  return new Response(api.status === 204 || request.method === "HEAD" ? null : api.body, {
+    status: api.status, headers: api.headers,
+  })
 }

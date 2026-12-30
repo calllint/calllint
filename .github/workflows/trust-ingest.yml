@@ -3,8 +3,8 @@
 # This is the SOLE scanner of the public Trust Index and is STRUCTURALLY decoupled
 # from serving: it fetches the Official MCP Registry, writes a retained snapshot
 # (ADR 0038 §1), re-bakes all cohorts into apps/web/public/trust, and opens a PR.
-# It NEVER deploys — deploy-web.yml runs only on merge to main. So Actions scans,
-# a human reviews the diff, and only then does Cloudflare Pages serve it. The two
+# It NEVER deploys — deploy-web.yml runs only on merge to main. Routine, guarded data-only changes may
+# merge after checks. Exceptions remain for a maintainer. The two
 # cannot share a deployable (design §4 decision 3).
 #
 # Network happens ONLY here (never at serve time, never in CI): CI on the resulting
@@ -70,6 +70,12 @@ concurrency:
 
 jobs:
   ingest:
+    outputs:
+      ready: ${{ steps.review.outputs.ready }}
+      tree: ${{ steps.review.outputs.tree }}
+      number: ${{ steps.refresh-pr.outputs.pull-request-number }}
+      head: ${{ steps.refresh-pr.outputs.pull-request-head-sha }}
+      operation: ${{ steps.refresh-pr.outputs.pull-request-operation }}
     runs-on: ubuntu-latest
     # PINNED, and it is a load-bearing number rather than hygiene.
     #
@@ -486,7 +492,15 @@ jobs:
 
           [ "$fail" = 0 ] || exit 1
 
+      - name: Record departures and classify the exact generated tree
+        id: review
+        if: ${{ steps.registry-download.outputs.complete != 'false' }}
+        run: |
+          node --test scripts/trust-refresh.test.mjs
+          node scripts/trust-refresh-review.mjs
+
       - name: Open a PR with the refreshed snapshot + pages
+        id: refresh-pr
         if: ${{ steps.registry-download.outputs.complete != 'false' }}
         # peter-evans/create-pull-request: widely used, actively maintained. It
         # commits the working-tree changes to a branch and opens/updates one PR.
@@ -505,6 +519,10 @@ jobs:
           commit-message: "chore(trust): scheduled registry ingestion (snapshot + bake)"
           body: |
             Automated Trust Index ingestion (I1b, ADR 0038 §3).
+
+            [Review the source changes and departure evidence](https://github.com/calllint/calllint/actions/runs/${{ github.run_id }}).
+            Routine data candidate before CI checks — ${{ steps.review.outputs.ready }}.
+            Membership and decision changes require maintainer review.
 
             - Refreshed the retained Official MCP Registry snapshot
               (`packages/trust-index/snapshots/official-mcp-registry.json`).
@@ -533,7 +551,37 @@ jobs:
 
             CI re-bakes from the committed snapshots and diffs (reproducibility gate),
             and the public-copy guard enforces the ADR 0038 language/PII/completeness
-            boundaries. Review the page diff, then merge — **merging deploys** via
-            `deploy-web.yml`. This workflow never deploys on its own.
+            boundaries. An unchanged cohort with stable identities, decisions and
+            configuration may merge after the scheduled job verifies checks and
+            source revisions. Other changes require a maintainer. **Merging
+            deploys** through `deploy-web.yml`.
           labels: trust-ingest, automated
           delete-branch: true
+
+  publish-routine:
+    needs: ingest
+    if: >-
+      github.repository == 'calllint/calllint' && github.event_name == 'schedule' &&
+      github.ref == 'refs/heads/main' && github.run_attempt == 1 &&
+      needs.ingest.result == 'success' && needs.ingest.outputs.ready == 'true' &&
+      (needs.ingest.outputs.operation == 'created' || needs.ingest.outputs.operation == 'updated')
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Merge only the reviewed tree after all PR checks
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TRUST_BOT_PAT: ${{ secrets.TRUST_BOT_PAT }}
+          REFRESH_READY: ${{ needs.ingest.outputs.ready }}
+          REFRESH_PR: ${{ needs.ingest.outputs.number }}
+          REFRESH_TREE: ${{ needs.ingest.outputs.tree }}
+          REFRESH_HEAD: ${{ needs.ingest.outputs.head }}
+        run: node scripts/trust-refresh-merge.mjs
