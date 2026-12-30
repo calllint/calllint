@@ -1,0 +1,50 @@
+{
+  "schema": "calllint.evidence-manifest.v1",
+  "subject": {
+    "canonicalName": "mcp-registry/ac.newscience-biotech-stock-screener",
+    "artifactDigest": "sha256:e4cab0d11b4303afd563c7b9a7ee45458a8e7826ac77b12d260e00000e7edb40"
+  },
+  "verdict": "REVIEW",
+  "verdictLabel": "Review required",
+  "completeness": "complete",
+  "evidenceLevel": "E2",
+  "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page.",
+  "status": {
+    "verdict": "REVIEW",
+    "completeness": "complete",
+    "authorityClaimed": false,
+    "reproducibility": {
+      "pageDigest": "sha256:23a5127db655802f1c86f1d4fd04606cf19c27ae5c350fc713d5e836fcfd74aa",
+      "observedAt": "2026-12-28T16:27:26.000Z"
+    },
+    "evidenceLevel": "E2"
+  },
+  "authority": {
+    "digest": "sha256:5071c2db46175c27f880896ca570fd8a821947f921c2e6470f942eeaa6daf0d3",
+    "completeness": "complete",
+    "capabilityCount": 1,
+    "approvalRequired": [
+      "external-network-access"
+    ],
+    "capabilities": [
+      {
+        "action": "connect",
+        "resource": "network",
+        "mutability": "mutating",
+        "reversibility": "irreversible",
+        "approvalRequirement": "review"
+      }
+    ]
+  },
+  "policyDigest": null,
+  "reproducibility": {
+    "pageDigest": "sha256:23a5127db655802f1c86f1d4fd04606cf19c27ae5c350fc713d5e836fcfd74aa",
+    "observedAt": "2026-12-28T16:27:26.000Z"
+  },
+  "engine": {
+    "name": "calllint"
+  },
+  "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
+  "generatedAt": "2026-12-28T16:27:26.000Z",
+  "signature": null
+}

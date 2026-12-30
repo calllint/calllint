@@ -12,16 +12,27 @@
   <body>
     <main>
       <section class="install-identity" aria-label="Identity">
-        <h1>mcp-registry/ai.arpi-arpi-mcp <code>1.0.0</code></h1>
+        <h1>mcp-registry/ai.arpi-arpi-mcp <code>2.0.0</code></h1>
       </section>
       <section class="install-disposition" aria-label="Disposition">
-        <p class="install-headline"><strong>Insufficient evidence</strong></p>
+        <p class="install-headline"><strong>Review required</strong></p>
         <p class="install-value-line">Scanned by CallLint — one config entry can expand what your agent is allowed to do, so the blast radius is stated here before you approve it, not after. No server was executed to produce this page.</p>
-        <p><a class="install-cta" data-primary-action="LOCAL_PREFLIGHT_REQUIRED"
-              data-deep-link="false"
-              href="https://calllint.com/docs/safe-install#preflight">Check it on your machine mcp-registry/ai.arpi-arpi-mcp</a></p>
-        <p class="install-cta-note">Opens the documentation for this verdict. Nothing is written.</p>
-        <p class="install-fallback"><code>npx calllint@1.9.2 safe-install --contract https://calllint.com/install/mcp-registry/ai.arpi-arpi-mcp/index.json --expect-artifact-digest sha256:24188b7f32b356d41fded2fc3b8b738f01107f8444549941601baac73d868b38 --apply</code></p>
+        <p class="install-badge"><img class="install-badge-mark" src="/logo-mark-256.png" width="28" height="28" alt="" /> Use CallLint's approval gate</p>
+        <div class="install-cta-row" role="group" aria-label="Choose how to continue">
+          <a class="install-cta" data-primary-action="REVIEW_REQUIRED"
+              data-deep-link="true"
+              href="calllint://adoption/mcp-registry/ai.arpi-arpi-mcp@2.0.0?artifact=sha256:24188b7f32b356d41fded2fc3b8b738f01107f8444549941601baac73d868b38&amp;contract=sha256:f961b4a62bf3d206953c67684f4b635884b66a74c86cd41d8e8873acd9518893">Review in CallLint mcp-registry/ai.arpi-arpi-mcp</a>
+          <button type="button" class="install-cta-alt install-copy"
+              data-copy-text="npm i -g calllint@1.9.2"
+              data-copy-done="Copied — install, then click Open on the left"
+              data-copy-label="I don't have CallLint yet"
+              aria-label="Copy CallLint install command">I don't have CallLint yet</button>
+        </div>
+        <p class="install-cta-pair-note">Left opens CallLint if it is already installed. Right copies a one-line CLI install; when that finishes, return here and click Open on the left.</p>
+        <div class="install-primary-path">
+        <p class="install-fallback" id="install-command"><span class="install-command-label">Or add this MCP now (no prior install)</span><span class="install-command-row" id="install-command-text"><code>npx calllint@1.9.2 safe-install --contract https://calllint.com/install/mcp-registry/ai.arpi-arpi-mcp/index.json --apply</code><button type="button" class="install-copy" data-copy-from="install-command-full" aria-label="Copy full command">Copy</button></span><span id="install-command-full" hidden>npx calllint@1.9.2 safe-install --contract https://calllint.com/install/mcp-registry/ai.arpi-arpi-mcp/index.json --expect-artifact-digest sha256:24188b7f32b356d41fded2fc3b8b738f01107f8444549941601baac73d868b38 --apply</span><details class="install-command-full"><summary>Full command with artifact digest</summary><code>npx calllint@1.9.2 safe-install --contract https://calllint.com/install/mcp-registry/ai.arpi-arpi-mcp/index.json --expect-artifact-digest sha256:24188b7f32b356d41fded2fc3b8b738f01107f8444549941601baac73d868b38 --apply</code></details></p>
+        <p class="install-cta-note">Paste into a terminal and type yes when asked. The Copy button includes the artifact digest so CallLint verifies this exact page.</p>
+        </div>
         <p class="install-alt-route"><a href="https://mcp.arpi.ai/mcp" rel="nofollow noopener"
               >Install this MCP only (without CallLint)</a></p>
       </section>
@@ -64,14 +75,14 @@
     </section>
       <section class="install-publisher" aria-label="Publisher description">
       <h2>Publisher-provided description — not used for CallLint's safety decision.</h2>
-      <p>AI-powered ECG analysis: submit ECG images and receive diagnosis reports from ARPI&#39;s ECG AI.</p>
+      <p>Research Use Only. AI analysis of 12-lead ECG images and device files. Not for clinical diagnosis.</p>
     </section>
       <section class="install-provenance" aria-label="Provenance">
         <h2>Provenance</h2>
         <ul>
-          <li>Verdict: <strong>Insufficient evidence</strong></li>
+          <li>Verdict: <strong>Review required</strong></li>
           <li>Artifact digest: <code>sha256:24188b7f32b356d41fded2fc3b8b738f01107f8444549941601baac73d868b38</code></li>
-          <li>Contract digest: <code>sha256:1d4d5db537cb187ef435da8afa4cf017ccc973d5536ebb5694d28f1a576d7a7e</code></li>
+          <li>Contract digest: <code>sha256:f961b4a62bf3d206953c67684f4b635884b66a74c86cd41d8e8873acd9518893</code></li>
         </ul>
         <p>This page is an observation at a specific artifact digest and time under the stated completeness. It is not a certification, an endorsement, or a guarantee of safety.</p>
       </section>

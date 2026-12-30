@@ -1,18 +1,18 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:d28c459c762f5cbefca0fdbca1b9233fd5ead7d3f9485082794467eb806c751b",
-    "generatedAt": "2026-11-02T01:27:20.000Z",
+    "contractDigest": "sha256:c77a319d1f2e31fbe94ae4d08b0a85bb350874885f5f3a870db0fa7bfe16be92",
+    "generatedAt": "2026-12-28T16:27:26.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d"
+    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.directcase-directcase",
     "canonicalSlug": "mcp-registry/ai.directcase-directcase",
     "packageType": null,
     "packageName": null,
-    "version": "1.0.0",
+    "version": "1.0.1",
     "artifactDigest": "sha256:131c15f9cd69d342008edf99477a8c7b0c1dc2ba78c71084e5af5d9005ec840b",
     "sourceLocator": "https://mcp.directcase.ai"
   },
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,12 +44,12 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
+    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
-    "description": "Search national and EU case law, legislation and regulation, with citations you can verify.",
+    "description": "Search 31M+ sources of national and EU case law and legislation, with citations you can verify.",
     "usedForSafetyDecision": false
   },
   "recommendedNextAction": {
@@ -57,9 +57,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.directcase-directcase",
-      "expectedVersion": "1.0.0",
+      "expectedVersion": "1.0.1",
       "expectedArtifactDigest": "sha256:131c15f9cd69d342008edf99477a8c7b0c1dc2ba78c71084e5af5d9005ec840b",
-      "expectedContractDigest": "sha256:d28c459c762f5cbefca0fdbca1b9233fd5ead7d3f9485082794467eb806c751b",
+      "expectedContractDigest": "sha256:c77a319d1f2e31fbe94ae4d08b0a85bb350874885f5f3a870db0fa7bfe16be92",
       "host": null
     }
   },

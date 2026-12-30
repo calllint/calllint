@@ -1,18 +1,18 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:5cca62ba9993b32b200e01c7a6ab6d91cbe63d69a797d3d81061de1a422a4f4c",
-    "generatedAt": "2026-11-02T01:27:20.000Z",
+    "contractDigest": "sha256:eeb5810ce3911e8d50b0b83fe424432f1ddf82b9508846bc18bed39d8268d368",
+    "generatedAt": "2026-12-28T16:27:26.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d"
+    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.chinamarketing-intelligence",
     "canonicalSlug": "mcp-registry/ai.chinamarketing-intelligence",
     "packageType": null,
     "packageName": null,
-    "version": "1.0.1",
+    "version": "1.4.0",
     "artifactDigest": "sha256:ebc16f1410be3a3d5bfa286f94688a87cd13729abeae7182c8cd8716c4321f2e",
     "sourceLocator": "https://api.chinamarketing.ai/mcp"
   },
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,12 +44,12 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:88a1d340b6b950849ecfad2693745c54117dea1bf388f28c8b7a89d2deab198d",
-    "evidenceDigest": "sha256:4decdd32f2f7e01d08e2303f2bdf3926a09d22c7517f9000c1c44fa8b4b5410b",
+    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
+    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
-    "description": "Remote MCP server for China brand visibility, destination demand, and KOL discovery workflows.",
+    "description": "China retail, imports, research, travel. 12 free tools and 15 paid tools at 0.05–0.25 USDC on Base.",
     "usedForSafetyDecision": false
   },
   "recommendedNextAction": {
@@ -57,9 +57,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.chinamarketing-intelligence",
-      "expectedVersion": "1.0.1",
+      "expectedVersion": "1.4.0",
       "expectedArtifactDigest": "sha256:ebc16f1410be3a3d5bfa286f94688a87cd13729abeae7182c8cd8716c4321f2e",
-      "expectedContractDigest": "sha256:5cca62ba9993b32b200e01c7a6ab6d91cbe63d69a797d3d81061de1a422a4f4c",
+      "expectedContractDigest": "sha256:eeb5810ce3911e8d50b0b83fe424432f1ddf82b9508846bc18bed39d8268d368",
       "host": null
     }
   },
