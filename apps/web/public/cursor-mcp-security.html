@@ -3,12 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Cursor MCP security: scan .cursor/mcp.json before enabling tools — CallLint</title>
-    <meta name="description" content="Scan .cursor/mcp.json with CallLint before enabling MCP tools in Cursor. It reads the config only — it does not run the server — and flags broad filesystem, shell, remote, prompt, money, action, and supply-chain surfaces." />
+    <title>Check .cursor/mcp.json before enabling an MCP server | CallLint</title>
+    <link rel="canonical" href="https://calllint.com/cursor-mcp-security" />
+    <meta name="description" content="Review Cursor MCP startup commands, package versions and remote destinations locally. Learn when to pause and ask for more evidence." />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://calllint.com/cursor-mcp-security" />
-    <meta property="og:title" content="Cursor MCP security — CallLint" />
+    <meta property="og:title" content="Check .cursor/mcp.json before enabling an MCP server | CallLint" />
+    <meta property="og:description" content="Review Cursor MCP startup commands, package versions and remote destinations locally. Learn when to pause and ask for more evidence." />
     <meta property="og:image" content="https://calllint.com/og-image.png" />
     <link rel="stylesheet" href="/styles.css" />
   </head>
@@ -29,9 +31,10 @@
     <main>
       <section class="section section-narrow topic">
         <p class="lede">Cursor MCP security</p>
-        <h1>Scan .cursor/mcp.json before enabling tools</h1>
-        <p class="prose">When you add an MCP server to Cursor, its permissions are declared in <code>.cursor/mcp.json</code>. CallLint reads that file before the server runs and tells you what the tool can reach — without executing it.</p>
-        <pre><code>npx calllint scan .cursor/mcp.json</code></pre>
+        <h1>Check .cursor/mcp.json before enabling a server</h1>
+        <p class="prose">Before enabling a server in Cursor, open a separate copy of <code>.cursor/mcp.json</code>. Check which program would start, which directory it can access and which credentials it references. With CallLint already installed, run this from the directory containing the copy.</p>
+        <pre><code>calllint scan .cursor/mcp.json</code></pre>
+        <p class="prose">Keep real tokens out of shared examples. If a destination changed, <a href="/agent-tool-risk">compare it with the last approved configuration</a> before sending credentials.</p>
 
         <h2>What CallLint checks</h2>
         <ul>

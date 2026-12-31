@@ -3,12 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>MCP security: review tool permissions before your agent runs them — CallLint</title>
-    <meta name="description" content="MCP servers can expose filesystem, shell, network, prompt, action, money, and supply-chain surface. CallLint is a static pre-run scanner that returns SAFE / REVIEW / BLOCK / UNKNOWN with evidence — without executing the server." />
+    <title>How to check an MCP server configuration offline | CallLint</title>
+    <link rel="canonical" href="https://calllint.com/mcp-security" />
+    <meta name="description" content="Inspect an MCP installation example without starting the server. See what a floating version and an unverified endpoint mean for approval." />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://calllint.com/mcp-security" />
-    <meta property="og:title" content="MCP security — CallLint" />
+    <meta property="og:title" content="How to check an MCP server configuration offline | CallLint" />
+    <meta property="og:description" content="Inspect an MCP installation example without starting the server. See what a floating version and an unverified endpoint mean for approval." />
     <meta property="og:image" content="https://calllint.com/og-image.png" />
     <link rel="stylesheet" href="/styles.css" />
   </head>
@@ -29,9 +31,12 @@
     <main>
       <section class="section section-narrow topic">
         <p class="lede">MCP security</p>
-        <h1>Review tool permissions before your agent runs them</h1>
-        <p class="prose">An MCP server is a set of permissions, not just a plugin. A single config can grant filesystem paths, shell commands, network access, prompt-surface instructions, external actions, money movement, and supply-chain reach — all before you have read a line of the server's code.</p>
-        <p class="prose">CallLint is a static pre-run scanner for MCP and agent-tool configs. It reads the configuration only. It does not execute, install, or connect to the server. It returns SAFE, REVIEW, BLOCK, or UNKNOWN with evidence for each finding.</p>
+        <h1>Can I check an MCP configuration without starting the server?</h1>
+        <p class="prose">Yes. Save your example as <code>.mcp.json</code> in a separate directory. With CallLint 1.9.2 already installed, scan it locally without launching the server or contacting the destination.</p>
+        <pre><code>calllint scan .mcp.json --json --receipt
+calllint receipt verify calllint-receipt.json</code></pre>
+        <p class="prose">In a local test with a synthetic configuration, an npm package using <code>@latest</code> produced REVIEW. A second entry with an unverified HTTPS endpoint produced UNKNOWN. The combined verdict was UNKNOWN. Check the exact package version, endpoint owner and token scope before approval.</p>
+        <p class="prose">The default receipt is unsigned. It records a scan and cannot identify an approver. Check the file for sensitive details before sharing. <a href="/agent-tool-risk">Review later changes against a baseline</a>.</p>
 
         <h2>Surfaces CallLint looks at</h2>
         <ul>

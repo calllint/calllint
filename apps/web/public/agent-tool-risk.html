@@ -3,12 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Agent tool risk: know what a tool can do before it runs — CallLint</title>
-    <meta name="description" content="Agent tools are permissions, not plugins. A tool config can grant access to files, shells, remote services, secrets, model-directed instructions, or irreversible actions. CallLint reviews those surfaces before autonomous execution." />
+    <title>Review MCP configuration changes in a pull request | CallLint</title>
+    <link rel="canonical" href="https://calllint.com/agent-tool-risk" />
+    <meta name="description" content="Compare a proposed MCP configuration with an approved baseline. Keep a local scan receipt and check which changes deserve a new review." />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://calllint.com/agent-tool-risk" />
-    <meta property="og:title" content="Agent tool risk — CallLint" />
+    <meta property="og:title" content="Review MCP configuration changes in a pull request | CallLint" />
+    <meta property="og:description" content="Compare a proposed MCP configuration with an approved baseline. Keep a local scan receipt and check which changes deserve a new review." />
     <meta property="og:image" content="https://calllint.com/og-image.png" />
     <link rel="stylesheet" href="/styles.css" />
   </head>
@@ -29,9 +31,12 @@
     <main>
       <section class="section section-narrow topic">
         <p class="lede">Agent tool risk</p>
-        <h1>Know what a tool can do before it runs</h1>
-        <p class="prose">Agent tools are permissions, not plugins. A tool configuration can grant access to files, shells, remote services, secrets, model-directed instructions, or irreversible actions. The risk is decided at config time — before the agent ever calls the tool.</p>
-        <p class="prose">CallLint helps review those surfaces before autonomous execution. It is deterministic and offline by default, returns SAFE, REVIEW, BLOCK, or UNKNOWN, and backs every verdict with evidence.</p>
+        <h1>Does this MCP change need another review?</h1>
+        <p class="prose">Compare the command, package version, paths, endpoint and credential references with the last approved configuration. A new destination for an existing token deserves review even when the server name stays the same.</p>
+        <p class="prose">With the CLI installed, run the first command once on the approved copy. Keep the baseline under reviewer control. At the same path, replace the configuration with the proposal and run the second command.</p>
+        <pre><code>calllint baseline .mcp.json
+calllint verify .mcp.json --ci --json</code></pre>
+        <p class="prose">A difference can also mean access was removed. Check the actual diff before deciding. Never regenerate the trusted baseline from a proposed change. <a href="/mcp-security">Save a scan receipt</a> with your review notes. For a check on each change, review the <a href="https://github.com/calllint/calllint/blob/16d9f44849b210ff9a09f87ccc185ca2b96493ad/action.yml">GitHub Action</a> and pin an approved revision.</p>
 
         <h2>Why config-time review matters</h2>
         <ul>

@@ -3,12 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Claude Desktop MCP security: review claude_desktop_config.json — CallLint</title>
-    <meta name="description" content="Review claude_desktop_config.json with CallLint before running MCP servers in Claude Desktop. It reads the config only, never executes the server, and returns SAFE / REVIEW / BLOCK / UNKNOWN with evidence." />
+    <title>Check Claude Desktop MCP settings offline | CallLint</title>
+    <link rel="canonical" href="https://calllint.com/claude-desktop-mcp-security" />
+    <meta name="description" content="Inspect claude_desktop_config.json locally without starting a server. Review commands, paths and credential references before granting access." />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://calllint.com/claude-desktop-mcp-security" />
-    <meta property="og:title" content="Claude Desktop MCP security — CallLint" />
+    <meta property="og:title" content="Check Claude Desktop MCP settings offline | CallLint" />
+    <meta property="og:description" content="Inspect claude_desktop_config.json locally without starting a server. Review commands, paths and credential references before granting access." />
     <meta property="og:image" content="https://calllint.com/og-image.png" />
     <link rel="stylesheet" href="/styles.css" />
   </head>
@@ -29,9 +31,10 @@
     <main>
       <section class="section section-narrow topic">
         <p class="lede">Claude Desktop MCP security</p>
-        <h1>Review claude_desktop_config.json before running servers</h1>
-        <p class="prose">Claude Desktop declares its MCP servers in <code>claude_desktop_config.json</code> (the location varies by operating system — for example, an app support directory on macOS or an app data directory on Windows). CallLint reads that config before the servers run.</p>
-        <pre><code>npx calllint scan claude_desktop_config.json</code></pre>
+        <h1>Check claude_desktop_config.json before granting access</h1>
+        <p class="prose">Before enabling a server in Claude Desktop, open a separate copy of <code>claude_desktop_config.json</code>. Check which program would start, which directory it can access and which credentials it references. With CallLint already installed, run this from the directory containing the copy.</p>
+        <pre><code>calllint scan claude_desktop_config.json</code></pre>
+        <p class="prose">Keep real tokens out of shared examples. If a destination changed, <a href="/agent-tool-risk">compare it with the last approved configuration</a> before sending credentials.</p>
 
         <h2>What CallLint reviews</h2>
         <ul>
