@@ -1,6 +1,6 @@
 import { it } from "vitest"
 import assert from "node:assert/strict"
-import { readFileSync } from "node:fs"
+import { readdirSync, readFileSync } from "node:fs"
 import { onRequest as install } from "../functions/install/_middleware.js"
 import { onRequest as trust } from "../functions/trust/_middleware.js"
 import { onRequest as api } from "../functions/v1/public/[[path]].js"
@@ -153,4 +153,57 @@ it("fails closed on missing, invalid, expired or mismatched metadata, and retain
     assert.equal((await install(ctx(path, { method: "POST" }))).status, 405)
     assert.equal((await trust(ctx("/trust/index.json", {}, { "/trust/index.json": "{}" }))).status, 503)
   })
+})
+
+it("matches the bundled install inventory to both files in every published directory", () => {
+  const lookup = JSON.parse(file("trust/lookup-index.json"))
+  const published = lookup.entries.filter((e: any) => e.installUrl).map((e: any) => {
+    assert.equal(e.installUrl, "/install/" + e.canonicalName + "/")
+    assert.equal(e.contractUrl, e.installUrl + "index.json")
+    return e.canonicalName
+  })
+  const root = new URL("../public/install/mcp-registry/", import.meta.url)
+  const actual = readdirSync(root, { withFileTypes: true }).filter(d => d.isDirectory()).map(d => {
+    const files = readdirSync(new URL(d.name + "/", root))
+    assert.ok(files.includes("index.html") && files.includes("index.json"), d.name)
+    return "mcp-registry/" + d.name
+  })
+  assert.deepEqual(published.sort(), actual.sort())
+})
+
+it("keeps absent addresses at 404 even with old assets, redirects or a failed read", async () => {
+  const gone = "/install/mcp-registry/absent.example-withdrawn"
+  for (const method of ["GET", "HEAD"]) {
+    for (const suffix of ["", "/", "/index.html", "/index.json"]) {
+      const p = gone + suffix
+      for (const status of [200, 308, 404, 0]) {
+        const input = ctx(p, { method })
+        input.env.ASSETS.fetch = async () => {
+          if (!status) throw new Error("asset unavailable")
+          if (status === 308) return Response.redirect("https://calllint.com" + path, status)
+          return new Response(status === 404 ? "normal 404" : "--apply", { status })
+        }
+        const res = await install(input)
+        assert.equal(res.status, 404)
+        assert.equal(res.headers.get("location"), null)
+        const body = await res.text()
+        assert.doesNotMatch(body, /--apply|calllint:\/\/|contractDigest/)
+        if (method === "HEAD") assert.equal(body, "")
+        else if (status === 404) assert.equal(body, "normal 404")
+        else if (suffix === "/index.json") assert.equal(JSON.parse(body).code, "not_found")
+      }
+    }
+  }
+})
+
+it("canonicalizes a listed directory without serving actions or hiding a failed read", async () => {
+  for (const method of ["GET", "HEAD"]) {
+    const res = await install(ctx(path.slice(0, -1) + "?a=1", { method }))
+    assert.equal(res.status, 308)
+    assert.equal(res.headers.get("location"), path + "?a=1")
+    assert.equal(await res.text(), "")
+    const input = ctx(path, { method })
+    input.env.ASSETS.fetch = async () => { throw new Error("asset unavailable") }
+    assert.equal((await install(input)).status, 503)
+  }
 })
