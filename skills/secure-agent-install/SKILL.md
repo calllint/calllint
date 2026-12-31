@@ -1,6 +1,6 @@
 ---
 name: secure-agent-install
-description: Before installing an agent skill or MCP server, scan its content with SkillSpector and check whether the authority it requests is acceptable with CallLint, then install only after human approval. Installs nothing by default.
+description: Review an MCP server or agent skill before installation. Check its configuration locally with CallLint, review content separately with SkillSpector and require human approval before installing. Installs nothing by default.
 license: Apache-2.0
 ---
 

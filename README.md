@@ -4,18 +4,25 @@
 
 # CallLint
 
-**Your agent can run tools faster than you can review them.**
+**Review an MCP configuration before you enable it.**
 
-CallLint is a pre-flight risk linter for MCP and agent-tool configs. It checks
-the blast radius before the tool runs: what each tool can read, write, execute,
-connect to, send, or mutate — then returns an evidence-backed verdict
-(**SAFE / REVIEW / BLOCK / UNKNOWN**) before your agent ever loads the server.
-
-It never executes, installs, or connects to the servers it judges.
+CallLint checks startup commands, package versions and remote destinations
+without starting the target server. With the CLI installed, run a local scan
+and keep a receipt for the next reviewer.
 
 ```bash
-npx calllint scan .cursor/mcp.json
+calllint scan .mcp.json --json --receipt
+calllint receipt verify calllint-receipt.json
 ```
+
+See [installation options](#install) if you need the CLI first. Installing it
+may contact npm. Review the release and dependencies before installation. A default receipt is unsigned. It records
+the scan and does not establish who approved the configuration.
+
+- [Check an installation example](https://calllint.com/mcp-security).
+- [Compare a proposed change with an approved baseline](https://calllint.com/agent-tool-risk).
+- [Review the optional installation skill](skills/secure-agent-install/SKILL.md).
+  Its separate content check uses SkillSpector. The basic scan above works on its own.
 
 > Status: 1.9.2 stable CLI release. Actively hardened. Verdicts are heuristic
 > decision support, not a safety guarantee. Read [Limitations](#limitations)

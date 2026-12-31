@@ -17,8 +17,8 @@
  *   7. No stale `npx calllint@preview|@next scan` commands in public copy.
  *   8. No stale status phrases ("public preview", "release candidate",
  *      "After 0.3.0 ships", "0.3.0-rc.0", "pre-1.0") in public current-status copy.
- *   9. The homepage hero headline "Before your agent acts, check the blast
- *      radius" is present.
+ *   9. The homepage hero headline "Review an MCP configuration before you
+ *      run it." is present.
  *   9b. The homepage presents `scan --auto` (auto-discovery, v1.1.0) as a
  *      primary command — not a manual-path-only quickstart.
  *  10. The homepage corpus section states "dangerous false-SAFE = 0".
@@ -141,7 +141,7 @@ const staleStatusPatterns = [
   /\bcurrently.*release candidate\b/i,
 ]
 /** The hero headline the homepage must carry. */
-const heroHeadline = "Before your agent acts, check the blast radius"
+const heroHeadline = "Review an MCP configuration before you run it."
 /** The public GitHub App claim funnel (mirrors CLAIM_APP_URL in @calllint/trust-index).
  *  An UNCLAIMED Trust Page must invite a claim via this URL; a CLAIMED page must not
  *  show the funnel (it shows the Verified Publisher overlay instead) — check 19. */

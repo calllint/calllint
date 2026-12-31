@@ -115,10 +115,10 @@ describe("public copy guard", () => {
     expect(offenders.map((f) => f.rel)).toEqual([])
   })
 
-  it("homepage hero headline is \"Before your agent acts, check the blast radius\"", () => {
+  it("homepage hero headline is \"Review an MCP configuration before you run it.\"", () => {
     const site = files.find((f) => f.rel === "apps/web/public/index.html")
     expect(site).toBeTruthy()
-    expect(site!.text).toContain("Before your agent acts, check the blast radius")
+    expect(site!.text).toContain("Review an MCP configuration before you run it.")
   })
 
   it("homepage corpus section states dangerous false-SAFE = 0", () => {

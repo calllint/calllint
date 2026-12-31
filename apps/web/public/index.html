@@ -3,19 +3,20 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>CallLint — before your agent acts, check the blast radius</title>
+    <title>Review MCP configurations offline before installation | CallLint</title>
+    <link rel="canonical" href="https://calllint.com/" />
     <meta
       name="description"
-      content="CallLint statically scans MCP and agent-tool configs and returns SAFE / REVIEW / BLOCK / UNKNOWN with evidence. Offline by default, deterministic, never executes the server it judges."
+      content="Check an MCP configuration before enabling it. Review startup commands and endpoints, save a local scan receipt and compare later changes with an approved baseline."
     />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/logo-mark-256.png" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://calllint.com/" />
-    <meta property="og:title" content="CallLint — before your agent acts, check the blast radius" />
+    <meta property="og:title" content="Review MCP configurations offline before installation | CallLint" />
     <meta
       property="og:description"
-      content="Pre-flight risk linting for MCP and agent tools — know the blast radius before your agent runs them."
+      content="Check an MCP configuration before enabling it. Review startup commands and endpoints, save a local scan receipt and compare later changes with an approved baseline."
     />
     <meta property="og:image" content="https://calllint.com/og-image.png" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -48,26 +49,24 @@
             <img class="hero-logo" src="/logo.png" width="256" height="256" alt="CallLint shield logo" />
           </div>
           <div class="hero-copy">
-            <span class="tag">Pre-flight risk linting for agent tools</span>
-            <h1>Before your agent acts, check the blast radius.</h1>
+            <span class="tag">Offline MCP configuration review</span>
+            <h1>Review an MCP configuration before you run it.</h1>
             <p class="lede">
-              CallLint statically scans MCP and agent-tool configs before they run,
-              showing what each tool can read, write, execute, connect to, send, or
-              mutate — with evidence-backed <strong>SAFE / REVIEW / BLOCK / UNKNOWN</strong>
-              verdicts. Offline by default. Deterministic. Never executes the server
-              it judges. SAFE means no blockers observed, not a proof of runtime safety.
+              CallLint checks startup commands, package versions and remote destinations
+              without launching the server. It returns <strong>SAFE / REVIEW / BLOCK / UNKNOWN</strong>
+              with evidence. A static scan cannot guarantee runtime safety.
             </p>
             <p class="lede lede-secondary">
-              A deterministic authority and policy gate for agent tools: it decides
-              whether the authority a tool would be granted is acceptable — and leaves
-              evidence you can verify later.
+              <a href="/mcp-security">Check a copied install example</a> or
+              <a href="/agent-tool-risk">compare a change with an approved baseline</a>.
+              Save a local scan receipt for the next reviewer.
             </p>
             <div class="hero-install" aria-label="Install command">
-<pre><code>npx calllint scan --auto</code></pre>
+<pre><code>npx calllint@1.9.2 scan .mcp.json</code></pre>
             </div>
             <p class="hero-install-note">
-              Zero-config: auto-discovers Cursor, Claude Code, Claude Desktop, VS Code,
-              and Windsurf. Or pass an explicit path: <code>npx calllint scan .cursor/mcp.json</code>.
+              Use your own config path. The first npx run may download the CLI.
+              For offline use, install the reviewed CLI in advance and run <code>calllint scan .mcp.json</code>.
             </p>
             <div class="cta-row">
               <a class="btn btn-primary" href="#install">Get started</a>
