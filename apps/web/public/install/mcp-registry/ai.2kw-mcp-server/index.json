@@ -1,27 +1,27 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:cacd7acf22907f043fe2e2fd5173cacbd434b6c814068f725ae330d83e3d12bb",
-    "generatedAt": "2026-12-28T16:27:26.000Z",
+    "contractDigest": "sha256:81204eea6b43897c928017836824fb7acac3c31a33f750975715afc90008b85d",
+    "generatedAt": "2027-01-01T14:56:46.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
+    "snapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.2kw-mcp-server",
     "canonicalSlug": "mcp-registry/ai.2kw-mcp-server",
     "packageType": "npm",
     "packageName": "@2kw/ai-mcp-server",
-    "version": "8.5.3",
-    "artifactDigest": "sha256:915e371df7cbdcfef46974dcca5840da8e99419e1690b74e877a0ca3d8343551",
-    "sourceLocator": "npm:@2kw/ai-mcp-server@8.5.3"
+    "version": "8.11.1",
+    "artifactDigest": "sha256:b81ed324f1c0ee7d8759567b0f3826a2ed4942db1a6b16e3d0381527468ee209",
+    "sourceLocator": "npm:@2kw/ai-mcp-server@8.11.1"
   },
   "publicObservation": {
     "verdict": "SAFE",
     "publicLabel": "No blockers observed",
     "reasonCodes": [],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -39,12 +39,12 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "registrySnapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
-    "description": "EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.",
+    "description": "AI platform for companies, operated in the EU: GPT and Claude, agents, approvals before sending.",
     "usedForSafetyDecision": false
   },
   "recommendedNextAction": {
@@ -52,9 +52,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.2kw-mcp-server",
-      "expectedVersion": "8.5.3",
-      "expectedArtifactDigest": "sha256:915e371df7cbdcfef46974dcca5840da8e99419e1690b74e877a0ca3d8343551",
-      "expectedContractDigest": "sha256:cacd7acf22907f043fe2e2fd5173cacbd434b6c814068f725ae330d83e3d12bb",
+      "expectedVersion": "8.11.1",
+      "expectedArtifactDigest": "sha256:b81ed324f1c0ee7d8759567b0f3826a2ed4942db1a6b16e3d0381527468ee209",
+      "expectedContractDigest": "sha256:81204eea6b43897c928017836824fb7acac3c31a33f750975715afc90008b85d",
       "host": null
     }
   },

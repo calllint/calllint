@@ -2,7 +2,7 @@
   "schema": "calllint.evidence-manifest.v1",
   "subject": {
     "canonicalName": "mcp-registry/ai.aquex-reasonbook",
-    "artifactDigest": "sha256:ed32097655d526074521984513c96ce8d144d3ec79e569185aad18bf1e6d6dde"
+    "artifactDigest": "sha256:4f7bbd48d583ae76b5552e472966ddec5e8518646280877057c98c0a113a3301"
   },
   "verdict": "SAFE",
   "verdictLabel": "No blockers observed",
@@ -14,13 +14,13 @@
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:715bb7039166c0a4b984377c75f20885f18ae9e411c1d9e193490c2bd9fba39d",
-      "observedAt": "2026-12-28T16:27:26.000Z"
+      "pageDigest": "sha256:69fe5b71057727cc2fd6042fab35f3eff1a12f33db04f146ab8b2886df8e5a73",
+      "observedAt": "2027-01-01T14:56:46.000Z"
     },
     "evidenceLevel": "E2"
   },
   "authority": {
-    "digest": "sha256:2434f3f9c58c223649883bcd470d165466f742bb78b34c7e080cd40b99814c61",
+    "digest": "sha256:f5e9dca48cb5846f6edbe54cd91ac063bc0e11f0fca61fbe79dc597a3a87c98a",
     "completeness": "complete",
     "capabilityCount": 1,
     "approvalRequired": [],
@@ -36,13 +36,13 @@
   },
   "policyDigest": null,
   "reproducibility": {
-    "pageDigest": "sha256:715bb7039166c0a4b984377c75f20885f18ae9e411c1d9e193490c2bd9fba39d",
-    "observedAt": "2026-12-28T16:27:26.000Z"
+    "pageDigest": "sha256:69fe5b71057727cc2fd6042fab35f3eff1a12f33db04f146ab8b2886df8e5a73",
+    "observedAt": "2027-01-01T14:56:46.000Z"
   },
   "engine": {
     "name": "calllint"
   },
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
-  "generatedAt": "2026-12-28T16:27:26.000Z",
+  "generatedAt": "2027-01-01T14:56:46.000Z",
   "signature": null
 }

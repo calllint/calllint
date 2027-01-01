@@ -4,18 +4,18 @@
     "canonicalName": "mcp-registry/ai.dryos-dryos",
     "artifactDigest": "sha256:7e4783fa7207f60b7dc6ce2c9c87e983e1e82bf883fd6f33ea12bf4a8ebb5e11"
   },
-  "verdict": "REVIEW",
-  "verdictLabel": "Review required",
+  "verdict": "UNKNOWN",
+  "verdictLabel": "Insufficient evidence",
   "completeness": "complete",
   "evidenceLevel": "E2",
   "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page.",
   "status": {
-    "verdict": "REVIEW",
+    "verdict": "UNKNOWN",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:503ff2f20c6a430d5a8c42e4eae810ff8d3c118e2823b7d4f7d5b94be77c4a68",
-      "observedAt": "2026-12-28T16:27:26.000Z"
+      "pageDigest": "sha256:22b54285b0064aac955125e3c8b2319eec41357e546faaa135f84e8de2cda22c",
+      "observedAt": "2027-01-01T14:56:46.000Z"
     },
     "evidenceLevel": "E2"
   },
@@ -38,13 +38,13 @@
   },
   "policyDigest": null,
   "reproducibility": {
-    "pageDigest": "sha256:503ff2f20c6a430d5a8c42e4eae810ff8d3c118e2823b7d4f7d5b94be77c4a68",
-    "observedAt": "2026-12-28T16:27:26.000Z"
+    "pageDigest": "sha256:22b54285b0064aac955125e3c8b2319eec41357e546faaa135f84e8de2cda22c",
+    "observedAt": "2027-01-01T14:56:46.000Z"
   },
   "engine": {
     "name": "calllint"
   },
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
-  "generatedAt": "2026-12-28T16:27:26.000Z",
+  "generatedAt": "2027-01-01T14:56:46.000Z",
   "signature": null
 }

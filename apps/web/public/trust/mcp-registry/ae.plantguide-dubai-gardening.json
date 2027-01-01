@@ -2,18 +2,18 @@
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ae.plantguide-dubai-gardening",
   "artifactDigest": "sha256:90eab0bad19599885859e1ae16bc79d2f72073ca65405a573f6236b8e268378e",
-  "pageDigest": "sha256:7be558cb7bbf289e111da8709a2af474c1ced06f332e7fd19b2879f8bf0b6761",
+  "pageDigest": "sha256:dde4be31bd247e2755e90e9b2e99b680639dc60a272bc1cb92d367eb678e572c",
   "verdict": "REVIEW",
   "verdictLabel": "Review required",
-  "observedAt": "2026-12-28T16:27:26.000Z",
+  "observedAt": "2027-01-01T14:56:46.000Z",
   "completeness": "complete",
   "status": {
     "verdict": "REVIEW",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:7be558cb7bbf289e111da8709a2af474c1ced06f332e7fd19b2879f8bf0b6761",
-      "observedAt": "2026-12-28T16:27:26.000Z"
+      "pageDigest": "sha256:dde4be31bd247e2755e90e9b2e99b680639dc60a272bc1cb92d367eb678e572c",
+      "observedAt": "2027-01-01T14:56:46.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -26,8 +26,8 @@
   },
   "scanHistory": [
     {
-      "observedAt": "2026-12-28T16:27:26.000Z",
-      "pageDigest": "sha256:7be558cb7bbf289e111da8709a2af474c1ced06f332e7fd19b2879f8bf0b6761",
+      "observedAt": "2027-01-01T14:56:46.000Z",
+      "pageDigest": "sha256:dde4be31bd247e2755e90e9b2e99b680639dc60a272bc1cb92d367eb678e572c",
       "artifactDigest": "sha256:90eab0bad19599885859e1ae16bc79d2f72073ca65405a573f6236b8e268378e"
     }
   ],
@@ -40,7 +40,7 @@
       "requestedRef": null,
       "resolvedRef": "sha256:90eab0bad19599885859e1ae16bc79d2f72073ca65405a573f6236b8e268378e",
       "digest": "sha256:90eab0bad19599885859e1ae16bc79d2f72073ca65405a573f6236b8e268378e",
-      "resolvedAt": "2026-12-28T16:27:26.000Z",
+      "resolvedAt": "2027-01-01T14:56:46.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
@@ -84,7 +84,7 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 1 capability, approvals required: external-network-access"
     ],
-    "preparedAt": "2026-12-28T16:27:26.000Z"
+    "preparedAt": "2027-01-01T14:56:46.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
@@ -220,10 +220,10 @@
             "message": "Remote endpoint identity verified; tool surface not analyzed (evidence: https://plantguide.ae/mcp)"
           }
         ],
-        "generatedAt": "2026-12-28T16:27:26.000Z"
+        "generatedAt": "2027-01-01T14:56:46.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-12-28T16:27:26.000Z"
+    "generatedAt": "2027-01-01T14:56:46.000Z"
   }
 }

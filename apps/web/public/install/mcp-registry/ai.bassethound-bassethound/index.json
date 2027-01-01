@@ -1,18 +1,18 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:0a9c6735632b788bd1b0d46a302cf31d7b3871f646ff425efdf493f661ef2c4f",
-    "generatedAt": "2026-12-28T16:27:26.000Z",
+    "contractDigest": "sha256:214eae3db3a1e9cd0e33ecc15b6baf93b91e159b3c08d402f0a7fdc69d60fdbc",
+    "generatedAt": "2027-01-01T14:56:46.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
+    "snapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.bassethound-bassethound",
     "canonicalSlug": "mcp-registry/ai.bassethound-bassethound",
     "packageType": null,
     "packageName": null,
-    "version": "0.12.0",
+    "version": "0.12.1",
     "artifactDigest": "sha256:353fa7d94f5a65fa88f339831ef88fe69092b96b81f36621e104cbf2da656f03",
     "sourceLocator": "https://mcp.bassethound.ai/mcp"
   },
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,8 +44,8 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "registrySnapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
@@ -57,9 +57,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.bassethound-bassethound",
-      "expectedVersion": "0.12.0",
+      "expectedVersion": "0.12.1",
       "expectedArtifactDigest": "sha256:353fa7d94f5a65fa88f339831ef88fe69092b96b81f36621e104cbf2da656f03",
-      "expectedContractDigest": "sha256:0a9c6735632b788bd1b0d46a302cf31d7b3871f646ff425efdf493f661ef2c4f",
+      "expectedContractDigest": "sha256:214eae3db3a1e9cd0e33ecc15b6baf93b91e159b3c08d402f0a7fdc69d60fdbc",
       "host": null
     }
   },

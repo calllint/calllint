@@ -1,11 +1,11 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:aedc0ad39abe7d4c6fcdcd8e757f54cef8e2b429cb82941e8a39b6220b53b29a",
-    "generatedAt": "2026-12-28T16:27:26.000Z",
+    "contractDigest": "sha256:6bee11c4a5f5d155709ad8b59383752009776f747f9b77eab1b6fd48d977d11c",
+    "generatedAt": "2027-01-01T14:56:46.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
+    "snapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa"
   },
   "subject": {
     "canonicalName": "mcp-registry/ac.colleague-meeting-polls",
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,8 +44,8 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "registrySnapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
@@ -59,7 +59,7 @@
       "canonicalName": "mcp-registry/ac.colleague-meeting-polls",
       "expectedVersion": "0.2.0",
       "expectedArtifactDigest": "sha256:78d71040ec767010d7a99aba7cc3d849aaedee5f63dbc160c2eb34973bd8ca75",
-      "expectedContractDigest": "sha256:aedc0ad39abe7d4c6fcdcd8e757f54cef8e2b429cb82941e8a39b6220b53b29a",
+      "expectedContractDigest": "sha256:6bee11c4a5f5d155709ad8b59383752009776f747f9b77eab1b6fd48d977d11c",
       "host": null
     }
   },

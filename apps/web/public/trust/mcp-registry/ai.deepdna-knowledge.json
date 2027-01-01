@@ -2,18 +2,18 @@
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ai.deepdna-knowledge",
   "artifactDigest": "sha256:a3ffd53eef187afac4578dc6fb4000731fd042f2d1dce8dfe5e25ff2ebcbf0ca",
-  "pageDigest": "sha256:96536ca8bbe3ef98105dc1c9b7384d6de02c38ce335e895577a216f3fecef735",
+  "pageDigest": "sha256:22d6d49c92c8df31ed98b882a458924171458fa7123b299db205603ee5ce4ad5",
   "verdict": "REVIEW",
   "verdictLabel": "Review required",
-  "observedAt": "2026-12-28T16:27:26.000Z",
+  "observedAt": "2027-01-01T14:56:46.000Z",
   "completeness": "complete",
   "status": {
     "verdict": "REVIEW",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:96536ca8bbe3ef98105dc1c9b7384d6de02c38ce335e895577a216f3fecef735",
-      "observedAt": "2026-12-28T16:27:26.000Z"
+      "pageDigest": "sha256:22d6d49c92c8df31ed98b882a458924171458fa7123b299db205603ee5ce4ad5",
+      "observedAt": "2027-01-01T14:56:46.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -26,8 +26,8 @@
   },
   "scanHistory": [
     {
-      "observedAt": "2026-12-28T16:27:26.000Z",
-      "pageDigest": "sha256:96536ca8bbe3ef98105dc1c9b7384d6de02c38ce335e895577a216f3fecef735",
+      "observedAt": "2027-01-01T14:56:46.000Z",
+      "pageDigest": "sha256:22d6d49c92c8df31ed98b882a458924171458fa7123b299db205603ee5ce4ad5",
       "artifactDigest": "sha256:a3ffd53eef187afac4578dc6fb4000731fd042f2d1dce8dfe5e25ff2ebcbf0ca"
     }
   ],
@@ -40,7 +40,7 @@
       "requestedRef": null,
       "resolvedRef": "sha256:a3ffd53eef187afac4578dc6fb4000731fd042f2d1dce8dfe5e25ff2ebcbf0ca",
       "digest": "sha256:a3ffd53eef187afac4578dc6fb4000731fd042f2d1dce8dfe5e25ff2ebcbf0ca",
-      "resolvedAt": "2026-12-28T16:27:26.000Z",
+      "resolvedAt": "2027-01-01T14:56:46.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
@@ -84,7 +84,7 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 1 capability, approvals required: external-network-access"
     ],
-    "preparedAt": "2026-12-28T16:27:26.000Z"
+    "preparedAt": "2027-01-01T14:56:46.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
@@ -220,10 +220,10 @@
             "message": "Remote endpoint identity verified; tool surface not analyzed (evidence: https://deepdna.ai/mcp)"
           }
         ],
-        "generatedAt": "2026-12-28T16:27:26.000Z"
+        "generatedAt": "2027-01-01T14:56:46.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-12-28T16:27:26.000Z"
+    "generatedAt": "2027-01-01T14:56:46.000Z"
   }
 }

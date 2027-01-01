@@ -1,19 +1,19 @@
 {
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ai.decimal-registry",
-  "artifactDigest": "sha256:c2376698f312a5d789c40fa470a6430cbc6e77d02585522e5cb611a7ab9169cc",
-  "pageDigest": "sha256:e25ab983bccf8fda9dd4b226e54023aef194cb8929ac2157d235e7fcc2799942",
+  "artifactDigest": "sha256:1e33d2e1a087d77ccc3610d4ba3e4ff8960e0233d930b937fc27737204582975",
+  "pageDigest": "sha256:44c7cd72c2501fc567bb0ef0ab49324de74f470833b3f9bc8105a75df60e4598",
   "verdict": "SAFE",
   "verdictLabel": "No blockers observed",
-  "observedAt": "2026-12-28T16:27:26.000Z",
+  "observedAt": "2027-01-01T14:56:46.000Z",
   "completeness": "complete",
   "status": {
     "verdict": "SAFE",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:e25ab983bccf8fda9dd4b226e54023aef194cb8929ac2157d235e7fcc2799942",
-      "observedAt": "2026-12-28T16:27:26.000Z"
+      "pageDigest": "sha256:44c7cd72c2501fc567bb0ef0ab49324de74f470833b3f9bc8105a75df60e4598",
+      "observedAt": "2027-01-01T14:56:46.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -21,14 +21,14 @@
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
   "reproduction": {
     "command": "npx calllint scan official-mcp-registry:ai.decimal/registry",
-    "artifactDigest": "sha256:c2376698f312a5d789c40fa470a6430cbc6e77d02585522e5cb611a7ab9169cc",
+    "artifactDigest": "sha256:1e33d2e1a087d77ccc3610d4ba3e4ff8960e0233d930b937fc27737204582975",
     "note": "Re-running this scan reproduces the verdict observed at the pinned artifact digest. It is a point-in-time observation, not a guarantee of future behavior."
   },
   "scanHistory": [
     {
-      "observedAt": "2026-12-28T16:27:26.000Z",
-      "pageDigest": "sha256:e25ab983bccf8fda9dd4b226e54023aef194cb8929ac2157d235e7fcc2799942",
-      "artifactDigest": "sha256:c2376698f312a5d789c40fa470a6430cbc6e77d02585522e5cb611a7ab9169cc"
+      "observedAt": "2027-01-01T14:56:46.000Z",
+      "pageDigest": "sha256:44c7cd72c2501fc567bb0ef0ab49324de74f470833b3f9bc8105a75df60e4598",
+      "artifactDigest": "sha256:1e33d2e1a087d77ccc3610d4ba3e4ff8960e0233d930b937fc27737204582975"
     }
   ],
   "preparation": {
@@ -38,16 +38,16 @@
       "sourceType": "mcp-config",
       "source": "official-mcp-registry:ai.decimal/registry",
       "requestedRef": null,
-      "resolvedRef": "sha256:c2376698f312a5d789c40fa470a6430cbc6e77d02585522e5cb611a7ab9169cc",
-      "digest": "sha256:c2376698f312a5d789c40fa470a6430cbc6e77d02585522e5cb611a7ab9169cc",
-      "resolvedAt": "2026-12-28T16:27:26.000Z",
+      "resolvedRef": "sha256:1e33d2e1a087d77ccc3610d4ba3e4ff8960e0233d930b937fc27737204582975",
+      "digest": "sha256:1e33d2e1a087d77ccc3610d4ba3e4ff8960e0233d930b937fc27737204582975",
+      "resolvedAt": "2027-01-01T14:56:46.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
     "authority": {
       "schema": "calllint.authority.v0",
       "subject": {
-        "artifactDigest": "sha256:c2376698f312a5d789c40fa470a6430cbc6e77d02585522e5cb611a7ab9169cc"
+        "artifactDigest": "sha256:1e33d2e1a087d77ccc3610d4ba3e4ff8960e0233d930b937fc27737204582975"
       },
       "capabilities": [
         {
@@ -74,7 +74,7 @@
       },
       "unknowns": [],
       "completeness": "complete",
-      "digest": "sha256:6298d696bdb1d514171054e87cba6ff9e791b7990509622262be77821c0d0e22"
+      "digest": "sha256:bf801a43d79801ba830eb265912775e417ab0e1f19e1de2f12331e51860cd73e"
     },
     "decision": null,
     "plan": null,
@@ -83,7 +83,7 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 1 capability"
     ],
-    "preparedAt": "2026-12-28T16:27:26.000Z"
+    "preparedAt": "2027-01-01T14:56:46.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
@@ -105,7 +105,7 @@
           "name": "package",
           "kind": "mcp-servers",
           "source": "decimalai-mcp",
-          "version": "0.3.0",
+          "version": "0.3.1",
           "configPath": "official-mcp-registry:ai.decimal/registry"
         },
         "verdict": "SAFE",
@@ -129,16 +129,16 @@
           "sandbox": "none"
         },
         "fingerprints": {
-          "configHash": "sha256:b7d0863102aef9a3fadf079dc385858ac6835271e8d9ad2c6fb15e3a9d24586b",
-          "targetSpecHash": "sha256:68d2b0d7baa865e03f41c954de9eb869a9ad7f839f36795c1379d7823721627c",
+          "configHash": "sha256:93db467a930bfa87f1e0271138e139d4df2a1d18ae5932ad4ed06337824ca4d8",
+          "targetSpecHash": "sha256:255286fadf2f952f89a395fe8d36d40cdf7ccd7b98ccaf21ff425032e858fda1",
           "riskSurfaceHash": "sha256:69aae84c996fe93d537b08d906cb339866bd43f10876be403a0f4793915bef33",
-          "packageSpecHash": "sha256:dee00fe26fe0f633c6e951e6163695ef3783651564a23e98a8bb88151e750b83"
+          "packageSpecHash": "sha256:fd597c929043db024af76e4b684a9bfdbb91d127ad69bd47b3fc3e092e4e35e4"
         },
         "diagnostics": [],
-        "generatedAt": "2026-12-28T16:27:26.000Z"
+        "generatedAt": "2027-01-01T14:56:46.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-12-28T16:27:26.000Z"
+    "generatedAt": "2027-01-01T14:56:46.000Z"
   }
 }

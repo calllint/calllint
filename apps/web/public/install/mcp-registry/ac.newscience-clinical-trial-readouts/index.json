@@ -1,11 +1,11 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:57d12fe6018d7a297ee2afe778d639d556c6bae48c747876e7aedfd140370615",
-    "generatedAt": "2026-12-28T16:27:26.000Z",
+    "contractDigest": "sha256:c18b4d41d072991cb309fbca8087ee0af866e4ec09b24c13dbb651e4b3e618e7",
+    "generatedAt": "2027-01-01T14:56:46.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
+    "snapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa"
   },
   "subject": {
     "canonicalName": "mcp-registry/ac.newscience-clinical-trial-readouts",
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,8 +44,8 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "registrySnapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
@@ -59,7 +59,7 @@
       "canonicalName": "mcp-registry/ac.newscience-clinical-trial-readouts",
       "expectedVersion": "1.0.0",
       "expectedArtifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
-      "expectedContractDigest": "sha256:57d12fe6018d7a297ee2afe778d639d556c6bae48c747876e7aedfd140370615",
+      "expectedContractDigest": "sha256:c18b4d41d072991cb309fbca8087ee0af866e4ec09b24c13dbb651e4b3e618e7",
       "host": null
     }
   },

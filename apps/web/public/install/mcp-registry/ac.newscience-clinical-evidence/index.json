@@ -1,18 +1,18 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:cca86ba029f311389233a1afe680ff6bd436d13253497850566d6df9dfcbbbd2",
-    "generatedAt": "2026-12-28T16:27:26.000Z",
+    "contractDigest": "sha256:2eaf942bf49ecf3fde9bcfb6ac0e93387c8ac4d3a464172e41c894c54865d508",
+    "generatedAt": "2027-01-01T14:56:46.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
+    "snapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa"
   },
   "subject": {
     "canonicalName": "mcp-registry/ac.newscience-clinical-evidence",
     "canonicalSlug": "mcp-registry/ac.newscience-clinical-evidence",
     "packageType": null,
     "packageName": null,
-    "version": "1.11.0",
+    "version": "1.15.0",
     "artifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
     "sourceLocator": "https://newscience.ac/api/mcp"
   },
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,12 +44,12 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "registrySnapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
-    "description": "Trial results, PubMed papers, FDA dates, delays, company cash, deals and J.P. Morgan 2027 talks.",
+    "description": "Live DOI/arXiv paper evaluation, 8-discipline AI discovery lineage, trial results and FDA dates.",
     "usedForSafetyDecision": false
   },
   "recommendedNextAction": {
@@ -57,9 +57,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ac.newscience-clinical-evidence",
-      "expectedVersion": "1.11.0",
+      "expectedVersion": "1.15.0",
       "expectedArtifactDigest": "sha256:fc035c58f141a979caeeb79b4960acdd23f11e0e2aeee521089e44b74b460cb0",
-      "expectedContractDigest": "sha256:cca86ba029f311389233a1afe680ff6bd436d13253497850566d6df9dfcbbbd2",
+      "expectedContractDigest": "sha256:2eaf942bf49ecf3fde9bcfb6ac0e93387c8ac4d3a464172e41c894c54865d508",
       "host": null
     }
   },
