@@ -1,6 +1,6 @@
 {
   "schema": "calllint.evidence-snapshot.v0",
-  "resolvedAt": "2026-12-28T16:27:26.000Z",
+  "resolvedAt": "2027-01-01T14:56:46.000Z",
   "count": 435,
   "bundles": [
     {
@@ -1676,7 +1676,7 @@
         "subjectType": "remote-endpoint",
         "id": "https://apexai.academy/mcp"
       },
-      "state": "PARTIAL",
+      "state": "RETRYABLE_FAILURE",
       "items": [
         {
           "field": "endpoint.host",
@@ -1700,10 +1700,10 @@
       "gaps": [
         {
           "schema": "calllint.evidence-gap.v0",
-          "code": "REMOTE_OWNER_UNVERIFIED",
-          "detail": "apexai.academy descriptor declares no owner",
+          "code": "NETWORK_UNAVAILABLE",
+          "detail": "could not reach apexai.academy over HTTPS",
           "missingFields": [
-            "endpoint.owner"
+            "endpoint.authModel"
           ],
           "triedResolvers": [
             "R6:remote"
@@ -3991,7 +3991,7 @@
         "subjectType": "remote-endpoint",
         "id": "https://api.dryos.ai/mcp"
       },
-      "state": "PARTIAL",
+      "state": "RETRYABLE_FAILURE",
       "items": [
         {
           "field": "endpoint.host",
@@ -4015,11 +4015,10 @@
       "gaps": [
         {
           "schema": "calllint.evidence-gap.v0",
-          "code": "REMOTE_OWNER_UNVERIFIED",
-          "detail": "api.dryos.ai serves no .well-known/mcp.json descriptor",
+          "code": "NETWORK_UNAVAILABLE",
+          "detail": "could not reach api.dryos.ai over HTTPS",
           "missingFields": [
-            "endpoint.authModel",
-            "endpoint.owner"
+            "endpoint.authModel"
           ],
           "triedResolvers": [
             "R6:remote"
@@ -13135,7 +13134,7 @@
         "subjectType": "remote-endpoint",
         "id": "https://mcp.byteray.ai/mcp"
       },
-      "state": "PARTIAL",
+      "state": "RETRYABLE_FAILURE",
       "items": [
         {
           "field": "endpoint.host",
@@ -13159,11 +13158,10 @@
       "gaps": [
         {
           "schema": "calllint.evidence-gap.v0",
-          "code": "REMOTE_OWNER_UNVERIFIED",
-          "detail": "mcp.byteray.ai serves no .well-known/mcp.json descriptor",
+          "code": "NETWORK_UNAVAILABLE",
+          "detail": "could not reach mcp.byteray.ai over HTTPS",
           "missingFields": [
-            "endpoint.authModel",
-            "endpoint.owner"
+            "endpoint.authModel"
           ],
           "triedResolvers": [
             "R6:remote"

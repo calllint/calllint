@@ -1,18 +1,18 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:cc77313c3322705aa5bb9a8b67f0fa76fd6f8e8ae912a9ef70da1f7369d72a61",
-    "generatedAt": "2026-12-28T16:27:26.000Z",
+    "contractDigest": "sha256:0f87d16daa783167e0ac0d72d3cd1a7799fbb286c7555b0d0022b15ee009a34c",
+    "generatedAt": "2027-01-01T14:56:46.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
+    "snapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa"
   },
   "subject": {
     "canonicalName": "mcp-registry/ac.newscience-drugs-in-development",
     "canonicalSlug": "mcp-registry/ac.newscience-drugs-in-development",
     "packageType": null,
     "packageName": null,
-    "version": "1.0.0",
+    "version": "1.2.0",
     "artifactDigest": "sha256:5482b198f063e72107b1ed03d40b01acc946c6cd3aff9190a1609b654641ff6a",
     "sourceLocator": "https://newscience.ac/api/mcp/drugs-in-development"
   },
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,12 +44,12 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "registrySnapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
-    "description": "Every drug a company tests in people now, by disease: phase, company, trial numbers, what is next.",
+    "description": "Search every drug in company trials by disease, target, phase, company, FDA date or first trial.",
     "usedForSafetyDecision": false
   },
   "recommendedNextAction": {
@@ -57,9 +57,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ac.newscience-drugs-in-development",
-      "expectedVersion": "1.0.0",
+      "expectedVersion": "1.2.0",
       "expectedArtifactDigest": "sha256:5482b198f063e72107b1ed03d40b01acc946c6cd3aff9190a1609b654641ff6a",
-      "expectedContractDigest": "sha256:cc77313c3322705aa5bb9a8b67f0fa76fd6f8e8ae912a9ef70da1f7369d72a61",
+      "expectedContractDigest": "sha256:0f87d16daa783167e0ac0d72d3cd1a7799fbb286c7555b0d0022b15ee009a34c",
       "host": null
     }
   },

@@ -1,20 +1,20 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:06d36d1968cd6052cb8fbcd9f13b066ea7e28befb5ac83715fb6e10beb0ee9d3",
-    "generatedAt": "2026-12-28T16:27:26.000Z",
+    "contractDigest": "sha256:4661c426f4342fc0fd8a190c05e27590234f1729253afc93dd0346cfa5b205d7",
+    "generatedAt": "2027-01-01T14:56:46.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
+    "snapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.certscore-mcp",
     "canonicalSlug": "mcp-registry/ai.certscore-mcp",
     "packageType": "npm",
     "packageName": "@certscore/mcp",
-    "version": "0.2.32",
-    "artifactDigest": "sha256:eb8f58af1e161fd9ae1350ba8b472a14c35d3534be224bc6ae972fedad2dbc5c",
-    "sourceLocator": "npm:@certscore/mcp@0.2.32"
+    "version": "0.2.40",
+    "artifactDigest": "sha256:f3c3f0dda266309acb4062c5c55492d0b2c5cbefd3e6dcdf36f0a4f292d89a03",
+    "sourceLocator": "npm:@certscore/mcp@0.2.40"
   },
   "publicObservation": {
     "verdict": "REVIEW",
@@ -23,7 +23,7 @@
       "UNKNOWN_REMOTE"
     ],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -44,8 +44,8 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "registrySnapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
@@ -57,9 +57,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.certscore-mcp",
-      "expectedVersion": "0.2.32",
-      "expectedArtifactDigest": "sha256:eb8f58af1e161fd9ae1350ba8b472a14c35d3534be224bc6ae972fedad2dbc5c",
-      "expectedContractDigest": "sha256:06d36d1968cd6052cb8fbcd9f13b066ea7e28befb5ac83715fb6e10beb0ee9d3",
+      "expectedVersion": "0.2.40",
+      "expectedArtifactDigest": "sha256:f3c3f0dda266309acb4062c5c55492d0b2c5cbefd3e6dcdf36f0a4f292d89a03",
+      "expectedContractDigest": "sha256:4661c426f4342fc0fd8a190c05e27590234f1729253afc93dd0346cfa5b205d7",
       "host": null
     }
   },

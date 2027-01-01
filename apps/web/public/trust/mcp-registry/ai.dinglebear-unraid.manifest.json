@@ -2,7 +2,7 @@
   "schema": "calllint.evidence-manifest.v1",
   "subject": {
     "canonicalName": "mcp-registry/ai.dinglebear-unraid",
-    "artifactDigest": "sha256:46fb85e45188a992c10eaaff5a4bc1f5ce0033b41ea2f5f91749b8dc8c10e76c"
+    "artifactDigest": "sha256:09133c5116f85f84248be2f67896280e7dd2827a0ca19637743336cb600c583f"
   },
   "verdict": "SAFE",
   "verdictLabel": "No blockers observed",
@@ -14,13 +14,13 @@
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:f494d1d6b389c0d60902899ca400fad0d652ce01de1db2cc3f59a561bc78c289",
-      "observedAt": "2026-12-28T16:27:26.000Z"
+      "pageDigest": "sha256:b94d5902de891aaccbd68602b40491e050d2259f04b08a52243258b579d36c12",
+      "observedAt": "2027-01-01T14:56:46.000Z"
     },
     "evidenceLevel": "E2"
   },
   "authority": {
-    "digest": "sha256:17aca4a96b63d014894c70b5b92d4285c0eca0ed5ed9fac061ce5a70df6ffdae",
+    "digest": "sha256:da2c23bcbc3211518816981e7370804c878308e7d3d8ce4ad783fcd42de14217",
     "completeness": "complete",
     "capabilityCount": 1,
     "approvalRequired": [],
@@ -36,13 +36,13 @@
   },
   "policyDigest": null,
   "reproducibility": {
-    "pageDigest": "sha256:f494d1d6b389c0d60902899ca400fad0d652ce01de1db2cc3f59a561bc78c289",
-    "observedAt": "2026-12-28T16:27:26.000Z"
+    "pageDigest": "sha256:b94d5902de891aaccbd68602b40491e050d2259f04b08a52243258b579d36c12",
+    "observedAt": "2027-01-01T14:56:46.000Z"
   },
   "engine": {
     "name": "calllint"
   },
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
-  "generatedAt": "2026-12-28T16:27:26.000Z",
+  "generatedAt": "2027-01-01T14:56:46.000Z",
   "signature": null
 }

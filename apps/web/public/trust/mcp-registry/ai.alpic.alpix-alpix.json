@@ -2,18 +2,18 @@
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ai.alpic.alpix-alpix",
   "artifactDigest": "sha256:e22076c479234ac52ab4acebda8d09c7be6057327ffa8563b5af1fcc55b0e4df",
-  "pageDigest": "sha256:7dbc4d4c844007792cb57bf2dc7c8c9aa93cd6bb6d6d03c25d99f8e5eb44bcf3",
+  "pageDigest": "sha256:161c451b83d9274161de92ea1f09b582a41da2cc60c739f6e6a2e17ad62ba46c",
   "verdict": "REVIEW",
   "verdictLabel": "Review required",
-  "observedAt": "2026-12-28T16:27:26.000Z",
+  "observedAt": "2027-01-01T14:56:46.000Z",
   "completeness": "complete",
   "status": {
     "verdict": "REVIEW",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:7dbc4d4c844007792cb57bf2dc7c8c9aa93cd6bb6d6d03c25d99f8e5eb44bcf3",
-      "observedAt": "2026-12-28T16:27:26.000Z"
+      "pageDigest": "sha256:161c451b83d9274161de92ea1f09b582a41da2cc60c739f6e6a2e17ad62ba46c",
+      "observedAt": "2027-01-01T14:56:46.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -26,8 +26,8 @@
   },
   "scanHistory": [
     {
-      "observedAt": "2026-12-28T16:27:26.000Z",
-      "pageDigest": "sha256:7dbc4d4c844007792cb57bf2dc7c8c9aa93cd6bb6d6d03c25d99f8e5eb44bcf3",
+      "observedAt": "2027-01-01T14:56:46.000Z",
+      "pageDigest": "sha256:161c451b83d9274161de92ea1f09b582a41da2cc60c739f6e6a2e17ad62ba46c",
       "artifactDigest": "sha256:e22076c479234ac52ab4acebda8d09c7be6057327ffa8563b5af1fcc55b0e4df"
     }
   ],
@@ -40,7 +40,7 @@
       "requestedRef": null,
       "resolvedRef": "sha256:e22076c479234ac52ab4acebda8d09c7be6057327ffa8563b5af1fcc55b0e4df",
       "digest": "sha256:e22076c479234ac52ab4acebda8d09c7be6057327ffa8563b5af1fcc55b0e4df",
-      "resolvedAt": "2026-12-28T16:27:26.000Z",
+      "resolvedAt": "2027-01-01T14:56:46.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
@@ -97,7 +97,7 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 2 capabilities, approvals required: external-network-access"
     ],
-    "preparedAt": "2026-12-28T16:27:26.000Z"
+    "preparedAt": "2027-01-01T14:56:46.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
@@ -233,7 +233,7 @@
             "message": "Remote endpoint identity verified; tool surface not analyzed (evidence: https://alpix.alpic.ai)"
           }
         ],
-        "generatedAt": "2026-12-28T16:27:26.000Z"
+        "generatedAt": "2027-01-01T14:56:46.000Z"
       },
       {
         "schemaVersion": "calllint.report.v0",
@@ -356,10 +356,10 @@
             "message": "Remote endpoint identity verified; tool surface not analyzed (evidence: https://alpix.alpic.ai)"
           }
         ],
-        "generatedAt": "2026-12-28T16:27:26.000Z"
+        "generatedAt": "2027-01-01T14:56:46.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-12-28T16:27:26.000Z"
+    "generatedAt": "2027-01-01T14:56:46.000Z"
   }
 }

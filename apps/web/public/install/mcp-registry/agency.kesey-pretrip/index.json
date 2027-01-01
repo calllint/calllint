@@ -1,11 +1,11 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:889fa791d39611cea42841bf8851784125343d4a6842448fc97deb21d97bdc66",
-    "generatedAt": "2026-12-28T16:27:26.000Z",
+    "contractDigest": "sha256:92b7896df20998eedca28cfbbac917a1558d6e7fb906a45a05485c055b07d754",
+    "generatedAt": "2027-01-01T14:56:46.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
+    "snapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa"
   },
   "subject": {
     "canonicalName": "mcp-registry/agency.kesey-pretrip",
@@ -21,7 +21,7 @@
     "publicLabel": "No blockers observed",
     "reasonCodes": [],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -39,8 +39,8 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "registrySnapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
@@ -54,7 +54,7 @@
       "canonicalName": "mcp-registry/agency.kesey-pretrip",
       "expectedVersion": "1.0.1",
       "expectedArtifactDigest": "sha256:48180f8f9eab49664310736b3b4841a78fd013f5ec1e11230cad6ceaa95f8217",
-      "expectedContractDigest": "sha256:889fa791d39611cea42841bf8851784125343d4a6842448fc97deb21d97bdc66",
+      "expectedContractDigest": "sha256:92b7896df20998eedca28cfbbac917a1558d6e7fb906a45a05485c055b07d754",
       "host": null
     }
   },

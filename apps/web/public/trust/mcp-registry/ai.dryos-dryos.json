@@ -2,18 +2,18 @@
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ai.dryos-dryos",
   "artifactDigest": "sha256:7e4783fa7207f60b7dc6ce2c9c87e983e1e82bf883fd6f33ea12bf4a8ebb5e11",
-  "pageDigest": "sha256:503ff2f20c6a430d5a8c42e4eae810ff8d3c118e2823b7d4f7d5b94be77c4a68",
-  "verdict": "REVIEW",
-  "verdictLabel": "Review required",
-  "observedAt": "2026-12-28T16:27:26.000Z",
+  "pageDigest": "sha256:22b54285b0064aac955125e3c8b2319eec41357e546faaa135f84e8de2cda22c",
+  "verdict": "UNKNOWN",
+  "verdictLabel": "Insufficient evidence",
+  "observedAt": "2027-01-01T14:56:46.000Z",
   "completeness": "complete",
   "status": {
-    "verdict": "REVIEW",
+    "verdict": "UNKNOWN",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:503ff2f20c6a430d5a8c42e4eae810ff8d3c118e2823b7d4f7d5b94be77c4a68",
-      "observedAt": "2026-12-28T16:27:26.000Z"
+      "pageDigest": "sha256:22b54285b0064aac955125e3c8b2319eec41357e546faaa135f84e8de2cda22c",
+      "observedAt": "2027-01-01T14:56:46.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -26,8 +26,8 @@
   },
   "scanHistory": [
     {
-      "observedAt": "2026-12-28T16:27:26.000Z",
-      "pageDigest": "sha256:503ff2f20c6a430d5a8c42e4eae810ff8d3c118e2823b7d4f7d5b94be77c4a68",
+      "observedAt": "2027-01-01T14:56:46.000Z",
+      "pageDigest": "sha256:22b54285b0064aac955125e3c8b2319eec41357e546faaa135f84e8de2cda22c",
       "artifactDigest": "sha256:7e4783fa7207f60b7dc6ce2c9c87e983e1e82bf883fd6f33ea12bf4a8ebb5e11"
     }
   ],
@@ -40,7 +40,7 @@
       "requestedRef": null,
       "resolvedRef": "sha256:7e4783fa7207f60b7dc6ce2c9c87e983e1e82bf883fd6f33ea12bf4a8ebb5e11",
       "digest": "sha256:7e4783fa7207f60b7dc6ce2c9c87e983e1e82bf883fd6f33ea12bf4a8ebb5e11",
-      "resolvedAt": "2026-12-28T16:27:26.000Z",
+      "resolvedAt": "2027-01-01T14:56:46.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
@@ -84,19 +84,19 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 1 capability, approvals required: external-network-access"
     ],
-    "preparedAt": "2026-12-28T16:27:26.000Z"
+    "preparedAt": "2027-01-01T14:56:46.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
     "reportKind": "config-summary",
     "configPath": "official-mcp-registry:ai.dryos/dryos",
-    "verdict": "REVIEW",
-    "publicVerdictLabel": "Review required",
+    "verdict": "UNKNOWN",
+    "publicVerdictLabel": "Insufficient evidence",
     "counts": {
       "SAFE": 0,
-      "REVIEW": 1,
+      "REVIEW": 0,
       "BLOCK": 0,
-      "UNKNOWN": 0
+      "UNKNOWN": 1
     },
     "reports": [
       {
@@ -108,8 +108,8 @@
           "source": "https://api.dryos.ai/mcp",
           "configPath": "official-mcp-registry:ai.dryos/dryos"
         },
-        "verdict": "REVIEW",
-        "publicVerdictLabel": "Review required",
+        "verdict": "UNKNOWN",
+        "publicVerdictLabel": "Insufficient evidence",
         "policyApplied": false,
         "riskClass": "S1",
         "symbols": [
@@ -117,10 +117,9 @@
         ],
         "confidence": "high",
         "reproducibility": {
-          "level": "LOW",
+          "level": "MEDIUM",
           "reasons": [
-            "Remote endpoint domain ownership not verified",
-            "Remote endpoint identity verified; tool surface not analyzed"
+            "Remote endpoint could not be verified"
           ]
         },
         "summary": "\"remote\" could not be verified (insufficient evidence). Risk: Network (S1 Read-only utility).",
@@ -213,17 +212,11 @@
           "targetSpecHash": "sha256:e04cc001101db785e17ca8c51f50506f5536827b5f3c1efa34ed4105880ea6de",
           "riskSurfaceHash": "sha256:47e9d20255a346b95323c2cb9e092621521638b987bbcd036e68e4aee12dcaf3"
         },
-        "diagnostics": [
-          {
-            "level": "info",
-            "code": "evidence.remote-identity-verified",
-            "message": "Remote endpoint identity verified; tool surface not analyzed (evidence: https://api.dryos.ai/mcp)"
-          }
-        ],
-        "generatedAt": "2026-12-28T16:27:26.000Z"
+        "diagnostics": [],
+        "generatedAt": "2027-01-01T14:56:46.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-12-28T16:27:26.000Z"
+    "generatedAt": "2027-01-01T14:56:46.000Z"
   }
 }

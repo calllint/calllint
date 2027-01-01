@@ -1,11 +1,11 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:5e55d8f078564fb8840af23e8527717d1652e5e7b5b9887430dea5069f092c65",
-    "generatedAt": "2026-12-28T16:27:26.000Z",
+    "contractDigest": "sha256:2af708fe55a4eadfb1da24bb2d2965027d7eb3dfa9c9e97cc7069cdfcf0485da",
+    "generatedAt": "2027-01-01T14:56:46.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
+    "snapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.agentutility-mcp-model-router",
@@ -21,7 +21,7 @@
     "publicLabel": "No blockers observed",
     "reasonCodes": [],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -39,8 +39,8 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "registrySnapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
@@ -54,7 +54,7 @@
       "canonicalName": "mcp-registry/ai.agentutility-mcp-model-router",
       "expectedVersion": "0.1.1",
       "expectedArtifactDigest": "sha256:4cb6d626b50d2c4e8e6f75f0d7dc843205137530419f011f87feef462c0418ea",
-      "expectedContractDigest": "sha256:5e55d8f078564fb8840af23e8527717d1652e5e7b5b9887430dea5069f092c65",
+      "expectedContractDigest": "sha256:2af708fe55a4eadfb1da24bb2d2965027d7eb3dfa9c9e97cc7069cdfcf0485da",
       "host": null
     }
   },

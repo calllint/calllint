@@ -2,7 +2,7 @@
   "schema": "calllint.trust-snapshot.v0",
   "source": "official-mcp-registry",
   "endpoint": "https://registry.modelcontextprotocol.io/v0/servers",
-  "fetchedAt": "2026-12-28T16:27:26.000Z",
+  "fetchedAt": "2027-01-01T14:56:46.000Z",
   "count": 500,
   "entries": [
     {
@@ -22,8 +22,8 @@
     },
     {
       "name": "ac.compare/air-conditioners",
-      "description": "43 HVAC tools: quote check, 2027 rebates, match quiz, heat pumps, diesel heaters & live AC prices.",
-      "version": "1.14.0",
+      "description": "46 HVAC tools: live BTU/kW AC sizing (US/AU/NZ/EU), noise dB, 2027 rebates, quote check & prices.",
+      "version": "1.15.0",
       "repositoryUrl": null,
       "packages": [],
       "remotes": [
@@ -33,7 +33,7 @@
         }
       ],
       "status": "active",
-      "publishedAt": "2026-12-26T16:26:22.018494Z"
+      "publishedAt": "2026-12-31T07:00:04.033546Z"
     },
     {
       "name": "ac.inference.sh/mcp",
@@ -142,9 +142,9 @@
     },
     {
       "name": "ac.newscience/clinical-evidence",
-      "description": "Trial results, PubMed papers, FDA dates, delays, company cash, deals and J.P. Morgan 2027 talks.",
-      "version": "1.11.0",
-      "repositoryUrl": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+      "description": "Live DOI/arXiv paper evaluation, 8-discipline AI discovery lineage, trial results and FDA dates.",
+      "version": "1.15.0",
+      "repositoryUrl": null,
       "packages": [],
       "remotes": [
         {
@@ -153,7 +153,7 @@
         }
       ],
       "status": "active",
-      "publishedAt": "2026-12-28T11:45:05.574181Z"
+      "publishedAt": "2026-12-30T22:33:10.291086Z"
     },
     {
       "name": "ac.newscience/clinical-trial-failures-2026",
@@ -187,9 +187,9 @@
     },
     {
       "name": "ac.newscience/drugs-in-development",
-      "description": "Every drug a company tests in people now, by disease: phase, company, trial numbers, what is next.",
-      "version": "1.0.0",
-      "repositoryUrl": "https://github.com/founden-bot/drugs-in-development",
+      "description": "Search every drug in company trials by disease, target, phase, company, FDA date or first trial.",
+      "version": "1.2.0",
+      "repositoryUrl": null,
       "packages": [],
       "remotes": [
         {
@@ -198,7 +198,7 @@
         }
       ],
       "status": "active",
-      "publishedAt": "2026-12-28T02:55:50.744907Z"
+      "publishedAt": "2026-12-29T13:03:47.287201Z"
     },
     {
       "name": "ac.newscience/expected-trial-results",
@@ -232,8 +232,8 @@
     },
     {
       "name": "ac.newscience/jpm-healthcare-conference-2027",
-      "description": "Who speaks when at the J.P. Morgan Healthcare Conference 2027, from each company's announcement.",
-      "version": "1.0.0",
+      "description": "JPM 2027 talks and side events in one editable agenda with overlap checks, CSV and calendar files.",
+      "version": "1.1.0",
       "repositoryUrl": "https://github.com/founden-bot/jpm-healthcare-conference-2027",
       "packages": [],
       "remotes": [
@@ -243,12 +243,12 @@
         }
       ],
       "status": "active",
-      "publishedAt": "2026-12-27T16:33:39.926027Z"
+      "publishedAt": "2026-12-29T07:26:48.012856Z"
     },
     {
       "name": "ac.newscience/nct-to-pubmed",
-      "description": "Find PubMed papers, DOIs and registry results dates for clinical trials by NCT number.",
-      "version": "1.0.0",
+      "description": "Match NCT numbers to PubMed papers or DOIs. Check trial results by group and recent citing papers.",
+      "version": "1.2.0",
       "repositoryUrl": "https://github.com/founden-bot/clinical-trial-readouts",
       "packages": [],
       "remotes": [
@@ -258,7 +258,7 @@
         }
       ],
       "status": "active",
-      "publishedAt": "2026-12-28T11:45:05.23904Z"
+      "publishedAt": "2026-12-29T01:49:43.689706Z"
     },
     {
       "name": "ac.newscience/pdufa-calendar",
@@ -804,20 +804,20 @@
     },
     {
       "name": "ai.2kw/mcp-server",
-      "description": "EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.",
-      "version": "8.5.3",
+      "description": "AI platform for companies, operated in the EU: GPT and Claude, agents, approvals before sending.",
+      "version": "8.11.1",
       "repositoryUrl": null,
       "packages": [
         {
           "registryType": "npm",
           "identifier": "@2kw/ai-mcp-server",
-          "version": "8.5.3",
+          "version": "8.11.1",
           "transport": null
         }
       ],
       "remotes": [],
       "status": "active",
-      "publishedAt": "2026-12-02T10:07:52.806129Z"
+      "publishedAt": "2026-12-30T23:32:35.142877Z"
     },
     {
       "name": "ai.4ai/domains",
@@ -2265,7 +2265,7 @@
     {
       "name": "ai.aistlabs/aistlabs",
       "description": "Video, image and audio generation on top AI models for agents, with an AI director built in.",
-      "version": "1.119.0",
+      "version": "1.123.0",
       "repositoryUrl": "https://github.com/aistlabs-ai/aistlabs-mcp",
       "packages": [],
       "remotes": [
@@ -2275,7 +2275,7 @@
         }
       ],
       "status": "active",
-      "publishedAt": "2026-12-28T15:06:22.418712Z"
+      "publishedAt": "2026-12-29T13:52:44.102122Z"
     },
     {
       "name": "ai.aitopia/aitopia",
@@ -2609,7 +2609,7 @@
     {
       "name": "ai.analyticslegends/sap-analytics",
       "description": "SAP AI & analytics market data for agents: SAP firms, day rates, jobs, Joule & BDC news",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "repositoryUrl": "https://github.com/analyticslegends/analytics-legends-mcp",
       "packages": [],
       "remotes": [
@@ -2619,7 +2619,7 @@
         }
       ],
       "status": "active",
-      "publishedAt": "2026-11-11T03:36:09.633011Z"
+      "publishedAt": "2026-12-28T18:40:56.529672Z"
     },
     {
       "name": "ai.anha/resolver",
@@ -2884,19 +2884,19 @@
     {
       "name": "ai.aquex/reasonbook",
       "description": "Reasonbook: decisions that survive the session, in a local record AI agents keep.",
-      "version": "4.19.0",
+      "version": "4.20.0",
       "repositoryUrl": "https://github.com/kneelinghorse/reasonbook",
       "packages": [
         {
           "registryType": "npm",
           "identifier": "@aquex/reasonbook",
-          "version": "4.19.0",
+          "version": "4.20.0",
           "transport": null
         }
       ],
       "remotes": [],
       "status": "active",
-      "publishedAt": "2026-12-13T05:57:49.914504Z"
+      "publishedAt": "2026-12-31T00:03:43.867591Z"
     },
     {
       "name": "ai.aquex/stage1",
@@ -3597,8 +3597,8 @@
     },
     {
       "name": "ai.audo/audo",
-      "description": "Audio and video tools for your AI assistant: remove noise, enhance voices, transcribe, and more.",
-      "version": "1.0.1",
+      "description": "51 audio and video tools for noise removal, transcription, captions, AI dubbing, and editing.",
+      "version": "1.2.0",
       "repositoryUrl": "https://github.com/audo-ai/audo-mcp",
       "packages": [],
       "remotes": [
@@ -3608,7 +3608,7 @@
         }
       ],
       "status": "active",
-      "publishedAt": "2026-10-20T01:19:35.954433Z"
+      "publishedAt": "2026-12-29T05:31:27.839902Z"
     },
     {
       "name": "ai.augenix/build",
@@ -4470,7 +4470,7 @@
     {
       "name": "ai.bassethound/bassethound",
       "description": "Company intelligence for AI agents: a five-layer domain dossier in one sniff_domain call.",
-      "version": "0.12.0",
+      "version": "0.12.1",
       "repositoryUrl": null,
       "packages": [],
       "remotes": [
@@ -4480,7 +4480,7 @@
         }
       ],
       "status": "active",
-      "publishedAt": "2026-12-22T15:55:23.232052Z"
+      "publishedAt": "2026-12-30T20:03:49.485776Z"
     },
     {
       "name": "ai.bcited/bcited",
@@ -4922,30 +4922,30 @@
     {
       "name": "ai.bourdon/bourdon",
       "description": "Recognition-first cross-agent memory federation. One shared memory across all your agents.",
-      "version": "0.32.10",
+      "version": "0.32.12",
       "repositoryUrl": null,
       "packages": [
         {
           "registryType": "pypi",
           "identifier": "bourdon",
-          "version": "0.32.10",
+          "version": "0.32.12",
           "transport": null
         },
         {
           "registryType": "npm",
           "identifier": "@getbourdon/mcp-server",
-          "version": "0.19.0",
+          "version": "0.20.0",
           "transport": null
         }
       ],
       "remotes": [],
       "status": "active",
-      "publishedAt": "2026-12-25T15:01:50.627081Z"
+      "publishedAt": "2026-12-30T02:22:04.393145Z"
     },
     {
       "name": "ai.bowmark/bowmark",
       "description": "Web scraping and automation for AI agents: live prices, quotes, bookings, anything behind a login.",
-      "version": "8.261.0",
+      "version": "8.267.0",
       "repositoryUrl": "https://github.com/bowmark-ai/skill",
       "packages": [
         {
@@ -4968,7 +4968,7 @@
         }
       ],
       "status": "active",
-      "publishedAt": "2026-12-28T08:09:41.466921Z"
+      "publishedAt": "2026-12-31T23:52:39.67817Z"
     },
     {
       "name": "ai.brainattic/knowledge-base",
@@ -5355,13 +5355,13 @@
     {
       "name": "ai.certscore/mcp",
       "description": "MCP server for CertScore.ai public website risk-signal workflows.",
-      "version": "0.2.32",
+      "version": "0.2.40",
       "repositoryUrl": "https://github.com/ergoveritas1-alt/certscore.ai",
       "packages": [
         {
           "registryType": "npm",
           "identifier": "@certscore/mcp",
-          "version": "0.2.32",
+          "version": "0.2.40",
           "transport": null
         }
       ],
@@ -5372,12 +5372,12 @@
         }
       ],
       "status": "active",
-      "publishedAt": "2026-11-02T19:02:08.464955Z"
+      "publishedAt": "2026-12-30T01:31:21.22726Z"
     },
     {
       "name": "ai.certscore/mcp-light",
       "description": "Free website privacy scanner for pre-consent cookies, trackers, consent, policy, and HTTPS/TLS.",
-      "version": "0.2.32",
+      "version": "0.2.40",
       "repositoryUrl": "https://github.com/ergoveritas1-alt/certscore.ai",
       "packages": [],
       "remotes": [
@@ -5387,7 +5387,7 @@
         }
       ],
       "status": "active",
-      "publishedAt": "2026-11-02T19:02:08.983348Z"
+      "publishedAt": "2026-12-30T01:31:22.324982Z"
     },
     {
       "name": "ai.chatthing/chat-thing",
@@ -6636,7 +6636,7 @@
     {
       "name": "ai.dataparrot/data-parrot",
       "description": "Data Parrot brings AI revenue analysis of your HubSpot data into your AI tools.",
-      "version": "5.0.6",
+      "version": "5.0.8",
       "repositoryUrl": null,
       "packages": [],
       "remotes": [
@@ -6646,7 +6646,7 @@
         }
       ],
       "status": "active",
-      "publishedAt": "2026-12-24T04:35:03.721658Z"
+      "publishedAt": "2026-12-31T14:51:24.430887Z"
     },
     {
       "name": "ai.datavidence/datavidence-financials",
@@ -6698,19 +6698,19 @@
     {
       "name": "ai.decimal/registry",
       "description": "Search agent skills ranked by measured lift vs a no-skill baseline, with safety and rankings.",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "repositoryUrl": "https://github.com/decimal-labs/decimalai-mcp",
       "packages": [
         {
           "registryType": "pypi",
           "identifier": "decimalai-mcp",
-          "version": "0.3.0",
+          "version": "0.3.1",
           "transport": null
         }
       ],
       "remotes": [],
       "status": "active",
-      "publishedAt": "2026-12-10T07:51:33.952301Z"
+      "publishedAt": "2026-12-31T09:02:08.964416Z"
     },
     {
       "name": "ai.decisionlog/mcp",
@@ -6896,7 +6896,7 @@
     {
       "name": "ai.diagramzu/mcp",
       "description": "Your AI draws Mermaid diagrams and saves them where your team can open, comment on and share them.",
-      "version": "0.1.2",
+      "version": "0.1.4",
       "repositoryUrl": "https://github.com/yenchieh/diagramzu-mcp",
       "packages": [],
       "remotes": [
@@ -6906,7 +6906,7 @@
         }
       ],
       "status": "active",
-      "publishedAt": "2026-12-26T17:45:30.126632Z"
+      "publishedAt": "2026-12-29T16:43:31.443956Z"
     },
     {
       "name": "ai.diezx/diezx",
@@ -7139,36 +7139,36 @@
     {
       "name": "ai.dinglebear/unraid",
       "description": "Rust MCP server and CLI for Unraid GraphQL operations across NAS, Docker, VM, and storage workflows.",
-      "version": "0.6.3",
+      "version": "0.7.1",
       "repositoryUrl": "https://github.com/dinglebear-ai/unraid",
       "packages": [
         {
           "registryType": "npm",
           "identifier": "@dinglebear/unraid",
-          "version": "0.6.3",
+          "version": "0.7.1",
           "transport": null
         }
       ],
       "remotes": [],
       "status": "active",
-      "publishedAt": "2026-10-24T20:11:35.205899Z"
+      "publishedAt": "2026-12-29T14:20:30.541935Z"
     },
     {
       "name": "ai.dinglebear/unraid-mcp",
       "description": "MCP server for Unraid API — provides tools to interact with an Unraid server's GraphQL API.",
-      "version": "2.10.3",
+      "version": "2.10.4",
       "repositoryUrl": "https://github.com/dinglebear-ai/unraid",
       "packages": [
         {
           "registryType": "pypi",
           "identifier": "unraid-mcp",
-          "version": "2.10.3",
+          "version": "2.10.4",
           "transport": null
         }
       ],
       "remotes": [],
       "status": "active",
-      "publishedAt": "2026-10-20T04:33:46.527606Z"
+      "publishedAt": "2027-01-01T11:47:10.056981Z"
     },
     {
       "name": "ai.dinglebear/yarr",

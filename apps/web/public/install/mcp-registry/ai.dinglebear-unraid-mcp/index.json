@@ -1,27 +1,27 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:65f3a069e90d5d26f69abe0eaf28edda18102ed00f643a9424d55d3c5e229668",
-    "generatedAt": "2026-12-28T16:27:26.000Z",
+    "contractDigest": "sha256:9784d7b05fb69eb3f8b589ea3c506cb3e064f4dbddce360ddba90dc815e787b9",
+    "generatedAt": "2027-01-01T14:56:46.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
+    "snapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.dinglebear-unraid-mcp",
     "canonicalSlug": "mcp-registry/ai.dinglebear-unraid-mcp",
     "packageType": "pypi",
     "packageName": "unraid-mcp",
-    "version": "2.10.3",
-    "artifactDigest": "sha256:0b5fcef0628b95f23397590abce8968b6a0a5f0c8a375d60620790cfb162847d",
-    "sourceLocator": "pypi:unraid-mcp@2.10.3"
+    "version": "2.10.4",
+    "artifactDigest": "sha256:9cf6b3a143755acfd2ff13f48fd5a374be0bb429462a66fed5019d735ad9f915",
+    "sourceLocator": "pypi:unraid-mcp@2.10.4"
   },
   "publicObservation": {
     "verdict": "SAFE",
     "publicLabel": "No blockers observed",
     "reasonCodes": [],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -39,8 +39,8 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "registrySnapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
@@ -52,9 +52,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.dinglebear-unraid-mcp",
-      "expectedVersion": "2.10.3",
-      "expectedArtifactDigest": "sha256:0b5fcef0628b95f23397590abce8968b6a0a5f0c8a375d60620790cfb162847d",
-      "expectedContractDigest": "sha256:65f3a069e90d5d26f69abe0eaf28edda18102ed00f643a9424d55d3c5e229668",
+      "expectedVersion": "2.10.4",
+      "expectedArtifactDigest": "sha256:9cf6b3a143755acfd2ff13f48fd5a374be0bb429462a66fed5019d735ad9f915",
+      "expectedContractDigest": "sha256:9784d7b05fb69eb3f8b589ea3c506cb3e064f4dbddce360ddba90dc815e787b9",
       "host": null
     }
   },

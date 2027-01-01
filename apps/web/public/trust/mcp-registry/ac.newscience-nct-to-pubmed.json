@@ -2,18 +2,18 @@
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ac.newscience-nct-to-pubmed",
   "artifactDigest": "sha256:6013b6ea38772578321f6f75314e44e56987d0a9b27343ee19c7493bed939d9b",
-  "pageDigest": "sha256:a0d566ccb2856906a8fb9f097b5d7d7383790df0074a7263b30c88c6593d02c9",
+  "pageDigest": "sha256:d1690b947c2ebf6f92fc37612b5d3ecdd7b26b1ee2f6ca48e17d14696de65a9f",
   "verdict": "REVIEW",
   "verdictLabel": "Review required",
-  "observedAt": "2026-12-28T16:27:26.000Z",
+  "observedAt": "2027-01-01T14:56:46.000Z",
   "completeness": "complete",
   "status": {
     "verdict": "REVIEW",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:a0d566ccb2856906a8fb9f097b5d7d7383790df0074a7263b30c88c6593d02c9",
-      "observedAt": "2026-12-28T16:27:26.000Z"
+      "pageDigest": "sha256:d1690b947c2ebf6f92fc37612b5d3ecdd7b26b1ee2f6ca48e17d14696de65a9f",
+      "observedAt": "2027-01-01T14:56:46.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -26,8 +26,8 @@
   },
   "scanHistory": [
     {
-      "observedAt": "2026-12-28T16:27:26.000Z",
-      "pageDigest": "sha256:a0d566ccb2856906a8fb9f097b5d7d7383790df0074a7263b30c88c6593d02c9",
+      "observedAt": "2027-01-01T14:56:46.000Z",
+      "pageDigest": "sha256:d1690b947c2ebf6f92fc37612b5d3ecdd7b26b1ee2f6ca48e17d14696de65a9f",
       "artifactDigest": "sha256:6013b6ea38772578321f6f75314e44e56987d0a9b27343ee19c7493bed939d9b"
     }
   ],
@@ -40,7 +40,7 @@
       "requestedRef": null,
       "resolvedRef": "sha256:6013b6ea38772578321f6f75314e44e56987d0a9b27343ee19c7493bed939d9b",
       "digest": "sha256:6013b6ea38772578321f6f75314e44e56987d0a9b27343ee19c7493bed939d9b",
-      "resolvedAt": "2026-12-28T16:27:26.000Z",
+      "resolvedAt": "2027-01-01T14:56:46.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
@@ -84,7 +84,7 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 1 capability, approvals required: external-network-access"
     ],
-    "preparedAt": "2026-12-28T16:27:26.000Z"
+    "preparedAt": "2027-01-01T14:56:46.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
@@ -220,10 +220,10 @@
             "message": "Remote endpoint identity verified; tool surface not analyzed (evidence: https://newscience.ac/api/mcp/trial-publications)"
           }
         ],
-        "generatedAt": "2026-12-28T16:27:26.000Z"
+        "generatedAt": "2027-01-01T14:56:46.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-12-28T16:27:26.000Z"
+    "generatedAt": "2027-01-01T14:56:46.000Z"
   }
 }

@@ -1,27 +1,27 @@
 {
   "schema": "calllint.agent-adoption-contract.v1",
   "contract": {
-    "contractDigest": "sha256:3e7b90329d209a8d5e034a14f0676b36fcd832ca94a203263360d47327ab6f54",
-    "generatedAt": "2026-12-28T16:27:26.000Z",
+    "contractDigest": "sha256:70ca030a4665ce73d9a89c9d8db9791e4195c626e8e2d9dcc9e3f6de34172495",
+    "generatedAt": "2027-01-01T14:56:46.000Z",
     "expiresAt": null,
     "generatorVersion": "0.1.0",
-    "snapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8"
+    "snapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa"
   },
   "subject": {
     "canonicalName": "mcp-registry/ai.bourdon-bourdon",
     "canonicalSlug": "mcp-registry/ai.bourdon-bourdon",
     "packageType": "pypi",
     "packageName": "bourdon",
-    "version": "0.32.10",
-    "artifactDigest": "sha256:feb6621280e07ad63e5464e0b192a1c3e74b29a94892c449908ee7c234e34299",
-    "sourceLocator": "pypi:bourdon@0.32.10"
+    "version": "0.32.12",
+    "artifactDigest": "sha256:50ff516a82a3ffef7597236fe37dcd185923e2fa559251d58c3438f0b2402bb8",
+    "sourceLocator": "pypi:bourdon@0.32.12"
   },
   "publicObservation": {
     "verdict": "SAFE",
     "publicLabel": "No blockers observed",
     "reasonCodes": [],
     "evidenceLevel": "E2",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "completeness": "complete"
   },
   "authorityDelta": {
@@ -39,8 +39,8 @@
     ]
   },
   "trustedSources": {
-    "registrySnapshotDigest": "sha256:013cc08da414cdc5eb247e556c034eed1e9568bd8bd589baa3312ddf4a08bdc8",
-    "evidenceDigest": "sha256:3c3a5142f40965437a6e16f22d320ffaef39514c347508cb08d6a52bb7e51597",
+    "registrySnapshotDigest": "sha256:732b67a484679c2f2593407fa039d9ed501737678ddd1d16380ee319314760aa",
+    "evidenceDigest": "sha256:59e0448ac07aa811bdcbd604d475e43b54a70adcdc0913fb8d7fd02df32ae046",
     "engineVersion": "0.1.0"
   },
   "untrustedPublisherContent": {
@@ -52,9 +52,9 @@
     "tool": "calllint_prepare_safe_install",
     "arguments": {
       "canonicalName": "mcp-registry/ai.bourdon-bourdon",
-      "expectedVersion": "0.32.10",
-      "expectedArtifactDigest": "sha256:feb6621280e07ad63e5464e0b192a1c3e74b29a94892c449908ee7c234e34299",
-      "expectedContractDigest": "sha256:3e7b90329d209a8d5e034a14f0676b36fcd832ca94a203263360d47327ab6f54",
+      "expectedVersion": "0.32.12",
+      "expectedArtifactDigest": "sha256:50ff516a82a3ffef7597236fe37dcd185923e2fa559251d58c3438f0b2402bb8",
+      "expectedContractDigest": "sha256:70ca030a4665ce73d9a89c9d8db9791e4195c626e8e2d9dcc9e3f6de34172495",
       "host": null
     }
   },

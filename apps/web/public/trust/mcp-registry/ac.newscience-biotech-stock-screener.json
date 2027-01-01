@@ -2,18 +2,18 @@
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ac.newscience-biotech-stock-screener",
   "artifactDigest": "sha256:e4cab0d11b4303afd563c7b9a7ee45458a8e7826ac77b12d260e00000e7edb40",
-  "pageDigest": "sha256:23a5127db655802f1c86f1d4fd04606cf19c27ae5c350fc713d5e836fcfd74aa",
+  "pageDigest": "sha256:e7e88124872b2c30c0db2d4d70502d56afb1028cdc63d6a9001527c231266bd3",
   "verdict": "REVIEW",
   "verdictLabel": "Review required",
-  "observedAt": "2026-12-28T16:27:26.000Z",
+  "observedAt": "2027-01-01T14:56:46.000Z",
   "completeness": "complete",
   "status": {
     "verdict": "REVIEW",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:23a5127db655802f1c86f1d4fd04606cf19c27ae5c350fc713d5e836fcfd74aa",
-      "observedAt": "2026-12-28T16:27:26.000Z"
+      "pageDigest": "sha256:e7e88124872b2c30c0db2d4d70502d56afb1028cdc63d6a9001527c231266bd3",
+      "observedAt": "2027-01-01T14:56:46.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -26,8 +26,8 @@
   },
   "scanHistory": [
     {
-      "observedAt": "2026-12-28T16:27:26.000Z",
-      "pageDigest": "sha256:23a5127db655802f1c86f1d4fd04606cf19c27ae5c350fc713d5e836fcfd74aa",
+      "observedAt": "2027-01-01T14:56:46.000Z",
+      "pageDigest": "sha256:e7e88124872b2c30c0db2d4d70502d56afb1028cdc63d6a9001527c231266bd3",
       "artifactDigest": "sha256:e4cab0d11b4303afd563c7b9a7ee45458a8e7826ac77b12d260e00000e7edb40"
     }
   ],
@@ -40,7 +40,7 @@
       "requestedRef": null,
       "resolvedRef": "sha256:e4cab0d11b4303afd563c7b9a7ee45458a8e7826ac77b12d260e00000e7edb40",
       "digest": "sha256:e4cab0d11b4303afd563c7b9a7ee45458a8e7826ac77b12d260e00000e7edb40",
-      "resolvedAt": "2026-12-28T16:27:26.000Z",
+      "resolvedAt": "2027-01-01T14:56:46.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
@@ -84,7 +84,7 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 1 capability, approvals required: external-network-access"
     ],
-    "preparedAt": "2026-12-28T16:27:26.000Z"
+    "preparedAt": "2027-01-01T14:56:46.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
@@ -220,10 +220,10 @@
             "message": "Remote endpoint identity verified; tool surface not analyzed (evidence: https://newscience.ac/api/mcp/biotech-stock-screener)"
           }
         ],
-        "generatedAt": "2026-12-28T16:27:26.000Z"
+        "generatedAt": "2027-01-01T14:56:46.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-12-28T16:27:26.000Z"
+    "generatedAt": "2027-01-01T14:56:46.000Z"
   }
 }

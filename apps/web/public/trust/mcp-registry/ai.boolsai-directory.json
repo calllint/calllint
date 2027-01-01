@@ -2,18 +2,18 @@
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ai.boolsai-directory",
   "artifactDigest": "sha256:a48d1554987c3d074b5467f9caf76d4b3670951330b2016593726343fc580d88",
-  "pageDigest": "sha256:c95a9d797e8e2da4547b71ba1913de61ff686f8955b934b57c620eaab98c0141",
+  "pageDigest": "sha256:71c85d3abb051ea3f0df9d3b4309526315a079434633004047bcf14e307abfae",
   "verdict": "UNKNOWN",
   "verdictLabel": "Insufficient evidence",
-  "observedAt": "2026-12-28T16:27:26.000Z",
+  "observedAt": "2027-01-01T14:56:46.000Z",
   "completeness": "complete",
   "status": {
     "verdict": "UNKNOWN",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:c95a9d797e8e2da4547b71ba1913de61ff686f8955b934b57c620eaab98c0141",
-      "observedAt": "2026-12-28T16:27:26.000Z"
+      "pageDigest": "sha256:71c85d3abb051ea3f0df9d3b4309526315a079434633004047bcf14e307abfae",
+      "observedAt": "2027-01-01T14:56:46.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -26,8 +26,8 @@
   },
   "scanHistory": [
     {
-      "observedAt": "2026-12-28T16:27:26.000Z",
-      "pageDigest": "sha256:c95a9d797e8e2da4547b71ba1913de61ff686f8955b934b57c620eaab98c0141",
+      "observedAt": "2027-01-01T14:56:46.000Z",
+      "pageDigest": "sha256:71c85d3abb051ea3f0df9d3b4309526315a079434633004047bcf14e307abfae",
       "artifactDigest": "sha256:a48d1554987c3d074b5467f9caf76d4b3670951330b2016593726343fc580d88"
     }
   ],
@@ -40,7 +40,7 @@
       "requestedRef": null,
       "resolvedRef": "sha256:a48d1554987c3d074b5467f9caf76d4b3670951330b2016593726343fc580d88",
       "digest": "sha256:a48d1554987c3d074b5467f9caf76d4b3670951330b2016593726343fc580d88",
-      "resolvedAt": "2026-12-28T16:27:26.000Z",
+      "resolvedAt": "2027-01-01T14:56:46.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
@@ -84,7 +84,7 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 1 capability, approvals required: external-network-access"
     ],
-    "preparedAt": "2026-12-28T16:27:26.000Z"
+    "preparedAt": "2027-01-01T14:56:46.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
@@ -213,10 +213,10 @@
           "riskSurfaceHash": "sha256:47e9d20255a346b95323c2cb9e092621521638b987bbcd036e68e4aee12dcaf3"
         },
         "diagnostics": [],
-        "generatedAt": "2026-12-28T16:27:26.000Z"
+        "generatedAt": "2027-01-01T14:56:46.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-12-28T16:27:26.000Z"
+    "generatedAt": "2027-01-01T14:56:46.000Z"
   }
 }

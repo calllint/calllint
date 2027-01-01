@@ -1,19 +1,19 @@
 {
   "schema": "calllint.trust-page.v0",
   "canonicalName": "mcp-registry/ai.dinglebear-unraid",
-  "artifactDigest": "sha256:46fb85e45188a992c10eaaff5a4bc1f5ce0033b41ea2f5f91749b8dc8c10e76c",
-  "pageDigest": "sha256:f494d1d6b389c0d60902899ca400fad0d652ce01de1db2cc3f59a561bc78c289",
+  "artifactDigest": "sha256:09133c5116f85f84248be2f67896280e7dd2827a0ca19637743336cb600c583f",
+  "pageDigest": "sha256:b94d5902de891aaccbd68602b40491e050d2259f04b08a52243258b579d36c12",
   "verdict": "SAFE",
   "verdictLabel": "No blockers observed",
-  "observedAt": "2026-12-28T16:27:26.000Z",
+  "observedAt": "2027-01-01T14:56:46.000Z",
   "completeness": "complete",
   "status": {
     "verdict": "SAFE",
     "completeness": "complete",
     "authorityClaimed": false,
     "reproducibility": {
-      "pageDigest": "sha256:f494d1d6b389c0d60902899ca400fad0d652ce01de1db2cc3f59a561bc78c289",
-      "observedAt": "2026-12-28T16:27:26.000Z"
+      "pageDigest": "sha256:b94d5902de891aaccbd68602b40491e050d2259f04b08a52243258b579d36c12",
+      "observedAt": "2027-01-01T14:56:46.000Z"
     },
     "evidenceLevel": "E2",
     "evidenceRationale": "install config observed → static blast radius normalized into an authority inventory. Higher levels (E3 tool schema, E4 maintainer receipt, E5 sandbox) are not carried by a static page."
@@ -21,14 +21,14 @@
   "correctionUrl": "https://github.com/calllint/calllint/issues/new?labels=trust-page-correction",
   "reproduction": {
     "command": "npx calllint scan official-mcp-registry:ai.dinglebear/unraid",
-    "artifactDigest": "sha256:46fb85e45188a992c10eaaff5a4bc1f5ce0033b41ea2f5f91749b8dc8c10e76c",
+    "artifactDigest": "sha256:09133c5116f85f84248be2f67896280e7dd2827a0ca19637743336cb600c583f",
     "note": "Re-running this scan reproduces the verdict observed at the pinned artifact digest. It is a point-in-time observation, not a guarantee of future behavior."
   },
   "scanHistory": [
     {
-      "observedAt": "2026-12-28T16:27:26.000Z",
-      "pageDigest": "sha256:f494d1d6b389c0d60902899ca400fad0d652ce01de1db2cc3f59a561bc78c289",
-      "artifactDigest": "sha256:46fb85e45188a992c10eaaff5a4bc1f5ce0033b41ea2f5f91749b8dc8c10e76c"
+      "observedAt": "2027-01-01T14:56:46.000Z",
+      "pageDigest": "sha256:b94d5902de891aaccbd68602b40491e050d2259f04b08a52243258b579d36c12",
+      "artifactDigest": "sha256:09133c5116f85f84248be2f67896280e7dd2827a0ca19637743336cb600c583f"
     }
   ],
   "preparation": {
@@ -38,16 +38,16 @@
       "sourceType": "mcp-config",
       "source": "official-mcp-registry:ai.dinglebear/unraid",
       "requestedRef": null,
-      "resolvedRef": "sha256:46fb85e45188a992c10eaaff5a4bc1f5ce0033b41ea2f5f91749b8dc8c10e76c",
-      "digest": "sha256:46fb85e45188a992c10eaaff5a4bc1f5ce0033b41ea2f5f91749b8dc8c10e76c",
-      "resolvedAt": "2026-12-28T16:27:26.000Z",
+      "resolvedRef": "sha256:09133c5116f85f84248be2f67896280e7dd2827a0ca19637743336cb600c583f",
+      "digest": "sha256:09133c5116f85f84248be2f67896280e7dd2827a0ca19637743336cb600c583f",
+      "resolvedAt": "2027-01-01T14:56:46.000Z",
       "resolution": "resolved"
     },
     "evidence": null,
     "authority": {
       "schema": "calllint.authority.v0",
       "subject": {
-        "artifactDigest": "sha256:46fb85e45188a992c10eaaff5a4bc1f5ce0033b41ea2f5f91749b8dc8c10e76c"
+        "artifactDigest": "sha256:09133c5116f85f84248be2f67896280e7dd2827a0ca19637743336cb600c583f"
       },
       "capabilities": [
         {
@@ -74,7 +74,7 @@
       },
       "unknowns": [],
       "completeness": "complete",
-      "digest": "sha256:17aca4a96b63d014894c70b5b92d4285c0eca0ed5ed9fac061ce5a70df6ffdae"
+      "digest": "sha256:da2c23bcbc3211518816981e7370804c878308e7d3d8ce4ad783fcd42de14217"
     },
     "decision": null,
     "plan": null,
@@ -83,7 +83,7 @@
       "no external evidence attached (optional); decision will rely on CallLint's own analysis",
       "authority normalized: 1 capability"
     ],
-    "preparedAt": "2026-12-28T16:27:26.000Z"
+    "preparedAt": "2027-01-01T14:56:46.000Z"
   },
   "scan": {
     "schemaVersion": "calllint.report.v0",
@@ -105,7 +105,7 @@
           "name": "package",
           "kind": "mcp-servers",
           "source": "@dinglebear/unraid",
-          "version": "0.6.3",
+          "version": "0.7.1",
           "configPath": "official-mcp-registry:ai.dinglebear/unraid"
         },
         "verdict": "SAFE",
@@ -129,16 +129,16 @@
           "sandbox": "none"
         },
         "fingerprints": {
-          "configHash": "sha256:4655e20bd1132edd43caff99fe1b9bf6c70877ec004679717402368880c93818",
-          "targetSpecHash": "sha256:a3d7542a7b76b1f35daa1bc39f80cc5cc7afb77b886bd7c5badae844170efdf2",
+          "configHash": "sha256:9d15159b085654941b9bda3618108540c64b42195c04ed7da62bfaa8486e2fe2",
+          "targetSpecHash": "sha256:a6c1741c6157bf1441dd5b7f56c2bc256e2b1507a76d441fa4ac2a0a2e441085",
           "riskSurfaceHash": "sha256:69aae84c996fe93d537b08d906cb339866bd43f10876be403a0f4793915bef33",
-          "packageSpecHash": "sha256:13f29145516ee2c3f02c243b19377321f01e4ece0ad38c9fc182897f62025e7d"
+          "packageSpecHash": "sha256:5c3d366a8b7b62178edf3470ca5fd3bd2b724fa61b45b88a2d86aec9c658c965"
         },
         "diagnostics": [],
-        "generatedAt": "2026-12-28T16:27:26.000Z"
+        "generatedAt": "2027-01-01T14:56:46.000Z"
       }
     ],
     "diagnostics": [],
-    "generatedAt": "2026-12-28T16:27:26.000Z"
+    "generatedAt": "2027-01-01T14:56:46.000Z"
   }
 }
